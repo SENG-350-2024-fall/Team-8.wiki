@@ -49,7 +49,7 @@
 | Title          | Content        |
 |----------------|----------------|
 | Use Case       | UC05 - View current ED load|
-| Description    | People who feel that they need to visit an ED will be able to use Mister Ed to understand the current load of EDs in their area. <br>__Sources__ [Project Idea]|
+| Description    | People who feel that they need to visit an ED will be able to use the "Mister Ed" System to understand the current load of EDs in their area. <br>__Sources__ [Project Idea]|
 | Actors         | Patient (Primary)<br>ED Database (Secondary)|
 | Assumptions    | The database is successfully updated when a patient has an ED appointment<br>The patient enters a valid ED location<br>The ED location supports showing the current load|
 | Steps          | <ol><li>The patient clicks the “Capacity” tab on the “Mister ED” interface</li><li>The patient enters the location of a valid ED into “Mister ED”</li><li>The database sends capacity information to “Mister ED” </li><li>“Mister ED” displays the current load as an estimated wait time.</li></ol> |
@@ -61,10 +61,10 @@
 | Title          | Content        |
 |----------------|----------------|
 | Use Case       | UC06 - Notify Patient|
-| Description    | Patients who can safely be triaged virtually but still need to visit the ED can wait from the comfort of their home and will be notified to come in when it is time to see them. Patients who need to be triaged in person are asked to attend but can then return to their homes until it is time to see them.<br>__Sources__ [Project Idea]|
+| Description    | Patients who can safely be triaged virtually but still need to visit the ED can wait from the comfort of their home and will be notified to come in when it is time to see them by the "Mister ED" system. Patients who need to be triaged in person are asked to attend but can then return to their homes until it is time to see them.<br>__Sources__ [Project Idea]|
 | Actors         | Patient (Primary)<br>Clinician (Secondary)|
 | Assumptions    | The patient has created a “Mister ED” account.<br>The patient is signed into their “Mister ED” account.<br>The appointment is booked correctly.|
-| Steps          | <ol><li>Patient completes triage</li><li>IF in person THEN<ol><li>The clinician enters an available appointment time into the database</li><li>ELSE The patient opens “Mister ED”</li><li>The patient selects an available appointment time via “Mister ED”</li></ol></li><li>At 60 minutes, 30 minutes, and 10 minutes before the appointment time, “Mister ED” notifies the patient of their appointment</li></ol> |
+| Steps          | <ol><li>Patient completes triage</li><li>IF in person THEN<ol><li>The clinician enters an available appointment time into the database</li><li>ELSE The patient opens “Mister ED” application</li><li>The patient selects an available appointment time via “Mister ED”</li></ol></li><li>At 60 minutes, 30 minutes, and 10 minutes before the appointment time, the system notifies the patient of their appointment</li></ol> |
 | Variations     | __1#__ The patient may complete a triage in-person (to return later for their appointment) __or__ the patient may complete a triage online|
 | Non-Functional | __Portability:__ this feature must be available on Android and iOS.<br>__Configurability:__ The frequency of notifications must be configurable from the suggested 60, 30, and 10 minutes before an appointment.<br>__Configurability:__ The type of notification must be configurable (e.g. as a push notification or alert on mobile devices)|
 | Issues         | How will patients be alerted for missed appointments?<br>How will the appointment booking work?|
