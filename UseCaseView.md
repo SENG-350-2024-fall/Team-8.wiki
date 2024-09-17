@@ -65,7 +65,7 @@
 | Actors         | Patient (Primary)<br>ED Database (Secondary)|
 | Assumptions    | The patient has created a “Mister ED” account.<br>The patient is signed into their “Mister ED” account.<br>The patient has completed their triage.|
 | Steps          | <ol><li>The Database sends the appointment info to the application</li><li>IF the notification time is passed __and__ a notification for that notification time has not been sent<ol><li>the application notifies the patient of their appointment</li></ol></li></ol> |
-| Variations     | __1#__ The patient may complete a triage in-person (to return later for their appointment) __or__ the patient may complete a triage online|
+| Variations     | N/A|
 | Non-Functional | __Portability:__ This feature must be available on Android and iOS.<br>__Configurability:__ The system must be able to handle sending more than one notification (i.e. the number of notifications must be configurable)<br>__Configurability:__ The notification times must be configurable from 24 hours before to 10 minutes before an appointment.<br>__Configurability:__ The type of notification must be configurable (e.g. as a push notification or alert on mobile devices)<br>__Performance:__ The database must be polled at least once every minute|
 | Issues         | How will patients be alerted for missed appointments?<br>How will the appointment booking work?|
 
