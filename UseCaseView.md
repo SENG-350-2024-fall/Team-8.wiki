@@ -6,6 +6,36 @@
 ## Use Case Diagram
 *"Identify and model the use cases in a use case diagram."*
 
+```
+@startuml
+left to right direction
+actor "Patient" as p
+actor "Medical Staff" as m
+actor "ED Database" as d
+
+rectangle "Mister ED" {
+  usecase "Register" as UC1
+  usecase "Log In" as UC2
+  usecase "Triage" as UC3
+  usecase "View Current Load" as UC4
+  usecase "Notify Patient" as UC5
+  usecase "Contact Nurse Hotline" as UC6
+  usecase "Patient History" as UC7
+  usecase "Log Out" as UC8
+}
+
+p --> UC1
+p --> UC2
+p --> UC3
+p --> UC4
+p --> UC5
+p --> UC6
+p --> UC7
+p --> UC8
+UC3 <-- m
+@enduml
+```
+
 ## Use Case Descriptions
 *"Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)"*
 
