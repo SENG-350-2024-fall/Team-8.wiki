@@ -10,37 +10,40 @@
 *"Identify and model the use cases in a use case diagram. Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)"*
 
 ### Register
-| Use Case      | Column 2       |
+| Title          | Content        |
 |----------------|----------------|
-| Use Case| Row 3, Column 2|
-| Description| Row 1, Column 2|
-| Actors| Row 2, Column 2|
-| Assumptions| Row 3, Column 2|
-| Steps| Row 3, Column 2|
-| Variations| Row 3, Column 2|
-| Non-Functional| Row 3, Column 2|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | Assumption1<br>Assumption2|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
 
 ### Log In
-| Use Case      | Column 2       |
+| Title          | Content        |
 |----------------|----------------|
-| Use Case| Row 3, Column 2|
-| Description| Row 1, Column 2|
-| Actors| Row 2, Column 2|
-| Assumptions| Row 3, Column 2|
-| Steps| Row 3, Column 2|
-| Variations| Row 3, Column 2|
-| Non-Functional| Row 3, Column 2|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | Assumption1<br>Assumption2|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
 
 ### Triage
-| Use Case      | Column 2       |
+| Title          | Content        |
 |----------------|----------------|
-| Use Case| Row 3, Column 2|
-| Description| Row 1, Column 2|
-| Actors| Row 2, Column 2|
-| Assumptions| Row 3, Column 2|
-| Steps| Row 3, Column 2|
-| Variations| Row 3, Column 2|
-| Non-Functional| Row 3, Column 2|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | Assumption1<br>Assumption2|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
 
 ### View Current Load
 | Title          | Content        |
@@ -63,27 +66,29 @@
 | Assumptions    | The patient has created a “Mister ED” account.<br>The patient is signed into their “Mister ED” account.<br>The appointment is booked correctly.|
 | Steps          | <ol><li>Patient completes triage</li><li>IF in person THEN<ol><li>The clinician enters an available appointment time into the database</li><li>ELSE The patient opens “Mister ED”</li><li>The patient selects an available appointment time via “Mister ED”</li></ol></li><li>At 60 minutes, 30 minutes, and 10 minutes before the appointment time, “Mister ED” notifies the patient of their appointment</li></ol> |
 | Variations     | __1#__ The patient may complete a triage in-person (to return later for their appointment) __or__ the patient may complete a triage online|
-| Non-Functional | Portability: this feature must be available on Android and iOS.<br>__Configurability:__ The frequency of notifications must be configurable from the suggested 60, 30, and 10 minutes before an appointment.<br>__Configurability:__ The type of notification must be configurable (e.g. as a push notification or alert on mobile devices)|
+| Non-Functional | __Portability:__ this feature must be available on Android and iOS.<br>__Configurability:__ The frequency of notifications must be configurable from the suggested 60, 30, and 10 minutes before an appointment.<br>__Configurability:__ The type of notification must be configurable (e.g. as a push notification or alert on mobile devices)|
 | Issues         | How will patients be alerted for missed appointments?<br>How will the appointment booking work?|
 
 ### Contact Nurse Hotline
-| Use Case      | Column 2       |
+| Title          | Content        |
 |----------------|----------------|
-| Use Case| Row 3, Column 2|
-| Description| Row 1, Column 2|
-| Actors| Row 2, Column 2|
-| Assumptions| Row 3, Column 2|
-| Steps| Row 3, Column 2|
-| Variations| Row 3, Column 2|
-| Non-Functional| Row 3, Column 2|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | Assumption1<br>Assumption2|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
 
 ### Patient History
-| Use Case      | Column 2       |
+| Title          | Content        |
 |----------------|----------------|
-| Use Case| Row 3, Column 2|
-| Description| Row 1, Column 2|
-| Actors| Row 2, Column 2|
-| Assumptions| Row 3, Column 2|
-| Steps| Row 3, Column 2|
-| Variations| Row 3, Column 2|
-| Non-Functional| Row 3, Column 2|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | Assumption1<br>Assumption2|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
