@@ -51,7 +51,7 @@
 | Use Case       | UC05 - View current ED load|
 | Description    | People who feel that they need to visit an ED will be able to use the "Mister ED" system to understand the current load of EDs in their area. <br>__Sources__ [Project Idea]|
 | Actors         | Patient (Primary)<br>ED Database (Secondary)|
-| Assumptions    | The database is successfully updated when a patient has an ED appointment<br>The patient enters a valid ED location<br>The ED location supports showing the current load|
+| Assumptions    | The database is successfully updated when a patient has an ED appointment<br>The ED location supports showing the current load|
 | Steps          | <ol><li>The patient clicks the “Capacity” tab on the “Mister ED” interface</li><li>The patient enters the location of a valid ED into “Mister ED”</li><li>The database sends capacity information to “Mister ED” </li><li>“Mister ED” displays the current load as an estimated wait time.</li></ol> |
 | Variations     | __#1.__ “Mister ED” may be accessed as a website or a mobile phone application|
 | Non-Functional | __Performance:__ the system must return an estimated wait time within 500 milliseconds of receiving a request from a patient<br>__Portability:__ this feature must be available on Android and iOS.<br>__Usability:__ the “capacity” page must be visible from the homepage of the website/app.<br>__Availability:__ the check availability feature must be available 99.90% of the year|
