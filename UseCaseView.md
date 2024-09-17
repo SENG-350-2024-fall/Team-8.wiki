@@ -62,11 +62,11 @@
 |----------------|----------------|
 | Use Case       | UC06 - Notify Patient|
 | Description    | Patients who can safely be triaged virtually but still need to visit the ED can wait from the comfort of their home and will be notified to come in when it is time to see them by the "Mister ED" system. Patients who need to be triaged in person are asked to attend but can then return to their homes until it is time to see them.<br>__Sources__ [Project Idea]|
-| Actors         | Patient (Primary)<br>Clinician (Secondary)|
-| Assumptions    | The patient has created a “Mister ED” account.<br>The patient is signed into their “Mister ED” account.<br>The appointment is booked correctly.|
-| Steps          | <ol><li>Patient completes triage</li><li>IF in person THEN<ol><li>The clinician enters an available appointment time into the database</li><li>ELSE The patient opens “Mister ED” application</li><li>The patient selects an available appointment time via “Mister ED”</li></ol></li><li>At 60 minutes, 30 minutes, and 10 minutes before the appointment time, the system notifies the patient of their appointment</li></ol> |
+| Actors         | Patient (Primary)<br>ED Database (Secondary)|
+| Assumptions    | The patient has created a “Mister ED” account.<br>The patient is signed into their “Mister ED” account.<br>The patient has completed their triage.|
+| Steps          | <ol><li>The signs into the “Mister ED” application</li><li>The Database sends the appointment info to the application</li><li>Before the appointment time, the application notifies the patient of their appointment</li></ol> |
 | Variations     | __1#__ The patient may complete a triage in-person (to return later for their appointment) __or__ the patient may complete a triage online|
-| Non-Functional | __Portability:__ this feature must be available on Android and iOS.<br>__Configurability:__ The frequency of notifications must be configurable from the suggested 60, 30, and 10 minutes before an appointment.<br>__Configurability:__ The type of notification must be configurable (e.g. as a push notification or alert on mobile devices)|
+| Non-Functional | __Portability:__ this feature must be available on Android and iOS.<br>__Configurability:__ The system must be able to handle sending more than one notification (i.e. the number of notifications must be configurable)<br>__Configurability:__ The notification times must be configurable from 24 hours before to 10 minutes before.<br>__Configurability:__ The type of notification must be configurable (e.g. as a push notification or alert on mobile devices)|
 | Issues         | How will patients be alerted for missed appointments?<br>How will the appointment booking work?|
 
 ### Contact Nurse Hotline
