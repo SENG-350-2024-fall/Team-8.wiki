@@ -10,7 +10,7 @@
 
 ![Patient Use Case Diagram](https://www.plantuml.com/plantuml/png/LP11IyGm48NlyoiUlKVGnOiiihfwK_7WUW_jR1ti9cKoHKJzxwPnhV4MtlVDp2ERP5vjEWmqyDvW4IhzYw4JvTOa1lAjHKNpw4quM0EVCFwyVz4kiPPyoW-YUT27Vc0qzvAC5RSt3Ju8CszzolcJYk-vpEosfpLvY2RxTrJNid5M6y_2RzXEgfdZBlhkAArgwJh6LroDOvHWXxz5v_H5T6oFzQShZPV0kSjIPn6SAyV_ynLb1-kJUHqk8A4TfeuJRJXq-H-_0G00)
 
-![Administrator Use Case Diagram](https://www.plantuml.com/plantuml/png/RP7DQiCm48JlUeh5TnSQDp-KK6BIIm-XXzBU5scT26GfI6lQqlRTQpissM1VZ6VcOnXMkyGOkQcTSbGnS81eZoS6OoDfji4hr1mYPAMfhRU98xOo0qo0dJF61p9MeuCtnghguzJzgQu5_T4HPAzyeWYbrg7nd3BuKG1D8esf3VUHa6bC-uBt_RqaFYnzZZcy-2eCq492p-HeKlCWYKCmjlgM1KlrfsPsdi_1Ugv9RXLBP3uK5H8gZP7CWApcnawezSpWARLfT_Tl0DlV_7BkGUVvKtyzgHOtgb2j0zkxxZhm2FJ5v4swciiRixYOgpbpFMTkXBbhlqtj_W40)
+![Administrator Use Case Diagram](https://www.plantuml.com/plantuml/png/RP31JiCm44Jl_efLxa6YeQs4AjGIBXnwGkM-SjR5mh4hUoD0mB_Zf8dOg3qbC_Ey6iqsCKRkMgSS6GOE4EtnZQ6naJJRu1Lg3X6ANTDQRnD7pB80J82zCyLxQgn61o-CnWnnwlzKVmNzqH4KXqGHTbg7pdCgu5i1T8aqffpLaP1fIeVtX_fM4g-MFgOSdhq98xIGq1CvkZXp9ubzQApvaWUMwbTTrZoTWlNSagmgYuXyl5D9w364TmcDp4eoDNfDxWgrpes6SM7pKvvt77LPFWoxIBMOgMgcLYhdiBdfLu1xe4yctwH_SpapgxEv5gRQva_NkZy0)
 
 ## Use Case Descriptions
 *"Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)"*
