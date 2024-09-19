@@ -6,7 +6,9 @@
 ## Use Case Diagram
 *"Identify and model the use cases in a use case diagram."*
 
-![Administrator Use Case Diagram](https://www.plantuml.com/plantuml/png/RP0zQyCm48Pt_Oh3kmjDcWzAA37fqg5qIdSXdHE1B0NfJ5lQ_lVALamlM9Dzp_leUBbz91cexwoms1AGXs1EPm9j0YeotWcfo0Ue6jqPPo85cSOAP0Gva2a-HioqJpzYU2lToI9KRtJ608rIldSKA_WMC3XAnXGU0ah2AHtV7m_tt7Wt-37byE9QVvKMN7f6YxCr3znuzTgqNtp1IloAGi_BnHj77VAkl0dFyw8bbngjkNDLrlEo1MipBromjgdtU7dO_TJvsdciwwVnU7nQy2arJGHsTyDnu17maz3f-0zNDt2PuRe4DoMuPL3iqwVlx1y0)
+![User Use Case Diagram](https://www.plantuml.com/plantuml/png/RP1DIyD048Rl-ok6t2lQs8-AI4kz28gdUbzs9t5XirjsPr4H_xiJZ7LgSWcPztaop9jj9fseT5vvR0WeGdBjAu5r2Gsv69Gs51DKXuof0fsXy8lgeGwjHwXsniGIg89F1JqqEdEwJwW9uGJvmyF-IXel3jz-EJo49WxIN4htw76qvbeQJz6wvaCkM4Zy65jc0zdy9y_bTDgb-b9djOx7w09r62Xpjz7baWyxQYdjh9NEe2p7vIQirRZWXBNcYzbAC9lTzGtaC9T3BOUD7BWrkt1xqVzLk05y9mms_uMBix3-2PTJuMegN8jmoy_I-My0)
+
+![Administrator Use Case Diagram](https://www.plantuml.com/plantuml/png/RP7DQiCm48JlUeh5TnSQDp-KK6BIIm-XXzBU5scT26GfI6lQqlRTQpissM1VZ6VcOnXMkyGOkQcTSbGnS81eZoS6OoDfji4hr1mYPAMfhRU98xOo0qo0dJF61p9MeuCtnghguzJzgQu5_T4HPAzyeWYbrg7nd3BuKG1D8esf3VUHa6bC-uBt_RqaFYnzZZcy-2eCq492p-HeKlCWYKCmjlgM1KlrfsPsdi_1Ugv9RXLBP3uK5H8gZP7CWApcnawezSpWARLfT_Tl0DlV_7BkGUVvKtyzgHOtgb2j0zkxxZhm2FJ5v4swciiRixYOgpbpFMTkXBbhlqtj_W40)
 
 ## Use Case Descriptions
 *"Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)"*
