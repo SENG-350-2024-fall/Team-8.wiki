@@ -14,6 +14,8 @@
 
 ![Administrator Use Case Diagram](https://www.plantuml.com/plantuml/png/RP51Qm8n48Nl-HN3tYrKgqAHejLB3u8WxNrCPcqmcqWoIokj_xtPx5etjfTbtykNbyVCF31whYiZ39KCxC3h_Jk3qfuaQsV54UK1zmGRholq9_WI02ZPUIWMgj9M1_OOPG4O01ld2gn9QOa6jenbcO3G_8dpR-gMfBFg9dU5Z3iCb6weNSIRCcZtXg3O86ko36WLPFdGN2jIJWzVIEbgow4z0AW3oHWDnT8JCa5tdfvwNTxdp9kcZmi1BxPq7JRCiHKP-XFra3DhftHvweUC8t0MDssFHwSjLvGrpjfaH0eQvTYpSuS-rb6Jd5gYbMJ-uQQfrbcaLSBiUz3jhDM3mLCQKryDCpNAr4HS5X2DPfVz_fqL4s1srumC7e4-cQmALtEScQFMdFRCUVpMbVa1)
 
+![Databse Use Case Diagram](//www.plantuml.com/plantuml/png/NO_12i8m38RlVOgVtdlmBZ9m7fM1-01PcytYreusEmpntQqJXdW89E7x4lug2oMPnq4Dt0aa8ld-Bd0-iHKVWvh8FgXdDCcFb1Oy5K1MOeAkIQYbp1gKuLhrsk0hsnZS7zwGU0woqjEtByhd3uL-OEYppy89frglsfpPKYxxInJVBVZrRyTTSPLhOSnXdKfXRynsMLKSN0ds1W00)
+
 ## Use Case Descriptions
 *"Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)"*
 
