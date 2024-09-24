@@ -8,6 +8,37 @@
 
 ![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/RP9DQm8n48Rl-HN3tctnMtieYlLGQ444Um_9k0xi9f2Pr4FfVszSt2Qj7W9FU9_v26J5eeF4jb4D7WN4Gw3w960fe17oJcaZFa2rjYsv2ZI3jkgIQLSt2DKxiM20hQtWIm54HgCPeTe4r8AmDiP79znL7ZR3Kdb1dKPy9krnt-DDnQYiUFCrkMim_XVuADTaKYOVX6SuC0RO1N-a1ll6qp_Rdj9pVcV33aDBpEHTRyzAUsj9xlQStqnEY_NXeWpto2WGknwQ-Uo3xRsb-bRQmc3md2x3ZAECuuoJZDECiunpbGuyT08ymQipJRJ8MLXaN2grGcSlt-47)
 
+admin code
+@startuml
+left to right direction
+actor "Admin" as ad
+rectangle "Mister Ed" {
+  usecase "Create Accounts" as UC1
+  usecase "Deactivate/Reactivate Accounts" as UC2
+  usecase "Login" as UC3
+  usecase "Logout" as UC4
+  usecase "View User Profiles" as UC5
+  usecase "Change Account Permissions" as UC6
+  usecase "Edit User Profiles" as UC7
+  usecase "View Logs" as UC8
+  usecase "Reset user Passwords" as UC9
+}
+ad --> UC1
+ad --> UC2
+ad --> UC3
+ad --> UC4
+ad --> UC5
+ad --> UC6
+ad --> UC7
+UC7 .> UC5 : Includes
+ad --> UC8
+ad --> UC9
+
+@enduml
+
+
+
+
 ![Doctor Use Case Diagram](http://www.plantuml.com/plantuml/png/ZP5HIyCm58NVyoikVPy_G4RPS0E5YIBYQmdDNNSbIyRDpNI8_zsieQwr7VYKzfppXPDx5q4qIznRPN4h81wOcfs08SPQo3kb07Gjdg5O-VDPW0vWsa-bpY7j6ejGF58GP5Yl2lXAJ0nOwv3qDy8FU6Q_9OijUqn2TSX2FxWs98CW9c4gkF4DFBWsOdrJaVjhFaNvTNsKKPjN9jqWl628LiAbbBHwnLdlOqlp7aDgfuNGfPF9CycfHNNhLOVifSBP6-27z8mZmjBiAGJoBeDPhNIdZehUHMPq0XklpQLcdTNA9dM4T1NlAOZdquNg-ksoeTItKdcDC9kLmwtqV-2c76pY5kPp_1Hq9fHbxuPk5_b8L3V-Qy3ap2UqTDMr6G-ldcR7O_uFDJcpgoyPhsMHGd5lVm00)
 
 ![User Use Case Diagram](https://www.plantuml.com/plantuml/png/RP11JyCm38Nl-HLMxqDZOvk641fi5oGGI6ZSlTGhqT9aIbp1XFZl9AmKTt2fQh_FByzUHCR0JMsLfIq3UmYcUcKeJI3DnZkbzgXtM14y1LDZEC270a3DFa2nZXGAm0XD-b6V7VfCshlo15uXumOZVG-KcuJd9z1Lbg2uqTetZeiyaDrq0g5O1a8cwCGqk5wUI-B5qDkF3dTkwrje9A4LMVfZSo691r-QxK4QJAHyxwkajShyL7bikcZ3j5LlhVtU6ySrEOvojowvq5kFiOHklTz9g6MclIEXqsJ_eMOvJC8230RNEPqiHh8OosBUcndAQghQ6wOQoWqecV_OKyaQhixoWU4Iw9t9bV6tEUarnyVcJ3GNwTlKzWi0)
