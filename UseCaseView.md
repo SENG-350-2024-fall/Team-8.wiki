@@ -130,3 +130,15 @@ ad --> UC9
 | Variations     | __1#__ Variation of Step1|
 | Non-Functional | __Keyword:__ Description|
 | Issues         | Issue1?<br>Issue2?|
+
+### View Schedule
+| Title          | Content        |
+|----------------|----------------|
+| Use Case       | UC22 - View Schedule|
+| Description    | The doctor must be able to view the schedule of upcoming patients who have been determined to need immediate care through the triage process, in order to understand the situation of the patient. |
+| Actors         | Doctor (Primary)<br> Database (Secondary)<br> System (Secondary)|
+| Assumptions    | <ol><li>The patient is registered</li><li>If the patient has a medical history or triage results, that information is available in the database</li></ol>|
+| Steps          | <ol><li>The doctor navigates to the page to view the schedule</li><li>The doctor selects a patient from the schedule</li><li>The system checks if the patient has a medical history</li><li>The system displays the medical history</li><li>The system checks if the patient has triage results</li><li>The system displays the triage results</li></ol>|
+| Variations     | __4#__ The system informs the doctor that no medical history is available<br>__6#__ The system informs the doctor that no triage results are available|
+| Non-Functional | __Response Time:__ The system must display the patient schedule and related information (medical history, triage results) within 2 seconds of a request<br>__Performance:__ The system must be able to handle up to 100 concurrent users accessing the schedule without performance degradation<br>__Security:__ Only authorized users should be able to access the schedule and view patient medical history or triage results<br>__Privacy:__ The system must maintain the privacy of patient data, complying with healthcare regulations (PIPA, FIPPA, etc.)|
+| Issues         | Medical history or triage results may not always be available for all patients, which will slow down the decision-making process|
