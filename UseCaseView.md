@@ -6,22 +6,27 @@
 ## Use Case Diagram
 *"Identify and model the use cases in a use case diagram."*
 
-![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/RP9DQm8n48Rl-HN3tctnMtieYlLGQ444Um_9k0xi9f2Pr4FfVszSt2Qj7W9FU9_v26J5eeF4jb4D7WN4Gw3w960fe17oJcaZFa2rjYsv2ZI3jkgIQLSt2DKxiM20hQtWIm54HgCPeTe4r8AmDiP79znL7ZR3Kdb1dKPy9krnt-DDnQYiUFCrkMim_XVuADTaKYOVX6SuC0RO1N-a1ll6qp_Rdj9pVcV33aDBpEHTRyzAUsj9xlQStqnEY_NXeWpto2WGknwQ-Uo3xRsb-bRQmc3md2x3ZAECuuoJZDECiunpbGuyT08ymQipJRJ8MLXaN2grGcSlt-47)
+![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/TP3Dgjim48NtUeh1-zjUs_SdAI4ak5aKsX8IqhsG9eweB0NDg6afVVVQ9gv4tIuCdpdVp16p8PQ1OsU5nJC3UmYclJ1e4r2nyKv8nJv0iTMTSGL80gd5a4dNMeJYao7603jTm4y140cL98IY2IWPOQkKZuvfd3mrPQwyHzbNVEkrjuU46YtE1wjyyADlZRi7zL-1ZtnFdlBaYy4Rd0W3x8C_6ulJukVSQYxIjN-wOO-XCqJ6kyb-oUsTDlpFdQ-pvkCFOkoWVz_aB7BdW8GCSLmbYMu-wCbRpdPHl5vzO62ZlY9FXttClSPwml-8PIuUqMdea4YsE0dLhF6pPtCsId9sYR8MGlmIKiF3mthuJrWbh1C-9NnE-9BmLVGVl1a5U0UhrGUdRDH8wtMI5WcNMVbZncN6LSQr6CAXO1WO6_0xezD3WTZq43lx6m00)
 
-admin code
 @startuml
 left to right direction
 actor "Admin" as ad
 rectangle "Mister Ed" {
   usecase "Create Accounts" as UC1
-  usecase "Deactivate/Reactivate Accounts" as UC2
+  usecase "Deactivate/Reactivate/delete Accounts" as UC2
   usecase "Login" as UC3
   usecase "Logout" as UC4
   usecase "View User Profiles" as UC5
   usecase "Change Account Permissions" as UC6
   usecase "Edit User Profiles" as UC7
-  usecase "View Logs" as UC8
+  usecase "View System Logs" as UC8
   usecase "Reset user Passwords" as UC9
+  usecase "View support ticket" as UC10
+  usecase "Close support ticket" as UC11
+  usecase "Send message" as UC12
+  usecase "View Notifications" as UC13
+
+
 }
 ad --> UC1
 ad --> UC2
@@ -30,9 +35,14 @@ ad --> UC4
 ad --> UC5
 ad --> UC6
 ad --> UC7
-UC7 .> UC5 : Includes
+UC7 .> UC5 : <<Includes>>
 ad --> UC8
 ad --> UC9
+ad --> UC10
+ad --> UC11
+ad --> UC12
+ad --> UC13
+UC11 .> UC10 : <<extends>>
 
 @enduml
 
