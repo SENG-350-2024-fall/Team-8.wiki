@@ -6,7 +6,7 @@
 ## Use Case Diagram
 *"Identify and model the use cases in a use case diagram."*
 
-![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/TP3Dgjim48NtUeh1-zjUs_SdAI4ak5aKsX8IqhsG9eweB0NDg6afVVVQ9gv4tIuCdpdVp16p8PQ1OsU5nJC3UmYclJ1e4r2nyKv8nJv0iTMTSGL80gd5a4dNMeJYao7603jTm4y140cL98IY2IWPOQkKZuvfd3mrPQwyHzbNVEkrjuU46YtE1wjyyADlZRi7zL-1ZtnFdlBaYy4Rd0W3x8C_6ulJukVSQYxIjN-wOO-XCqJ6kyb-oUsTDlpFdQ-pvkCFOkoWVz_aB7BdW8GCSLmbYMu-wCbRpdPHl5vzO62ZlY9FXttClSPwml-8PIuUqMdea4YsE0dLhF6pPtCsId9sYR8MGlmIKiF3mthuJrWbh1C-9NnE-9BmLVGVl1a5U0UhrGUdRDH8wtMI5WcNMVbZncN6LSQr6CAXO1WO6_0xezD3WTZq43lx6m00)
+![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/TP31Rk8m48RlVefHxkn20Yoi409bkMqh1A9tAnw2rSH6dabfLVNTQo9IMwIzVV7_-PzuLiJISLDNei8Z0rjmkZmnAEsmO6sDa0LR1ybQrTea80ca4jTCch92I1uqCJhOg0JU1K13M4Zovxb3oGZheh2DOMfl7l9HhFn3twrVlFPx5r1XXVsBQNpnlosrkGNPNM0RlYNZE7dIU843eOEjiqTTOLSyYQtyv5_rDHksw6fDfAtfx6biRvJcRpl_z2RltuYn1lz_dJEBdHqICZHjbIIwMASwRzxhekPyjew1TV6Ct2rs67jvPGb_44Unk4UZe4OYMM8dfBs9ZvRrKHUIeqsCCY74Xv0A1eFbzJjW6Z0BE0uu2JWLVbtmgps5lx1Ou2kZKRHS1cSMS1uD74QSHfo9wolRJY_TbOgLXwQkFW40)
 
 @startuml
 left to right direction
@@ -34,12 +34,10 @@ ad --> UC3
 ad --> UC4
 ad --> UC5
 ad --> UC6
-ad --> UC7
-UC7 .> UC5 : <<Includes>>
+UC7 .> UC5 : <<extends>>
 ad --> UC8
 ad --> UC9
 ad --> UC10
-ad --> UC11
 ad --> UC12
 ad --> UC13
 UC11 .> UC10 : <<extends>>
