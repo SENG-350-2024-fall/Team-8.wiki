@@ -6,21 +6,22 @@
 ## Use Case Diagram
 *"Identify and model the use cases in a use case diagram."*
 
-![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/TP31Rk8m48RlVefHxkn20Yoi409bkMqh1A9tAnw2rSH6dabfLVNTQo9IMwIzVV7_-PzuLiJISLDNei8Z0rjmkZmnAEsmO6sDa0LR1ybQrTea80ca4jTCch92I1uqCJhOg0JU1K13M4Zovxb3oGZheh2DOMfl7l9HhFn3twrVlFPx5r1XXVsBQNpnlosrkGNPNM0RlYNZE7dIU843eOEjiqTTOLSyYQtyv5_rDHksw6fDfAtfx6biRvJcRpl_z2RltuYn1lz_dJEBdHqICZHjbIIwMASwRzxhekPyjew1TV6Ct2rs67jvPGb_44Unk4UZe4OYMM8dfBs9ZvRrKHUIeqsCCY74Xv0A1eFbzJjW6Z0BE0uu2JWLVbtmgps5lx1Ou2kZKRHS1cSMS1uD74QSHfo9wolRJY_TbOgLXwQkFW40)
+![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/TP3FRl8m4CJlVefLxdpY_mSLGY34hQrGKNktuYMicjZ8kn6jghvx3KfgGzJRnFFBpDWh5ksbhagbIZm8Y0DFnL70aCTSo5cbSt4UihMfo6QW6RHH5q_ReaJ8deW5FMnD1byAe6RCDOVpZKSj2EiyTxKLllxvkXcaYC4IkyWmHHvTGROnHdU6gwLnngdpHdY6dNS7Ah7n9pV3Zc7vRoliq5V4JCws0wOflJKaRLeB_E_KxJzPi88mgcLcAVE2Z255Cv-TDmqnxwHmVJevBo2KlwEqBzQ_6LywnZ_0GGhkqHgea5aNs0B3JkEp4pfGhYMv_c2abFfMsa2ljxnyHpcCSXJbECf9b5CL7Wh-NK_X0HOB_92mYPVBoCoYd2U5_KGdbM7OvPRNp03TXQfL47LL_W00)
 
 @startuml
+
 left to right direction
 actor "Admin" as ad
 rectangle "Mister Ed" {
   usecase "Create Accounts" as UC1
-  usecase "Deactivate/Reactivate/delete Accounts" as UC2
+  usecase "delete Accounts" as UC2
   usecase "Login" as UC3
   usecase "Logout" as UC4
-  usecase "View User Profiles" as UC5
+  usecase "View Profile" as UC5
   usecase "Change Account Permissions" as UC6
-  usecase "Edit User Profiles" as UC7
+  usecase "Edit Profiles" as UC7
   usecase "View System Logs" as UC8
-  usecase "Reset user Passwords" as UC9
+  usecase "Reset Password" as UC9
   usecase "View support ticket" as UC10
   usecase "Close support ticket" as UC11
   usecase "Send message" as UC12
