@@ -53,9 +53,26 @@ UC11 .> UC10 : <<extends>>
 
 ![Patient Use Case Diagram](https://www.plantuml.com/plantuml/png/TP9TJp8n48Nl-oictFE6vJjlYC40YIQeHCNxfZkiZRljsawZHFdlTZyMs2eNRPevJq_FJ3gtn0svB6KfxWX8Wv79Aq4i3GgIMZ6MS_764uIDaHatU_XY05oGDj3PS9Aeg0FSGbwTJ-BMeYaLvm_im5ZXo5MI8dJkf2Kqi5gMG8QnTsK0PyIr4DhLrbo8ybKeh0ItNdx4fBGezUqYQgil4ZzyNhsJATP4lqsiOaa1CMWJIqoHC626RMQj4tXmL8kZt-AjghNn7m7hwS6DjAJDlccbI7e8fv7dMYhAi9b8deSJUJQI9qtEIJYjTuUMeCL4GSFtckHktwHge5wP1e2TaGkjY0k29-TZcICQiR33XJEcw72jULnJq-8dv7Ndi-zkzJlyRPZzyt8V_eDK8dKnsYFMxLuL4lEheWQUmaz25TjJSNWg1ZV7pAyA6bs4edvGc8R0W1LRvJEvd3EAmaAFpVs3Baj_0000)
 
-![EMT Use Case Diagram] (https://www.plantuml.com/plantuml/png/TSzBImCn50NWVNx5OLRjee9zk71HAhRWmeAKwZwcr-c5JAAvDpuG_xip4YJuMENad2-Bh4Hjqjnvu-b1eH69swFYm8cSSWp6Eeq9pMQxRs05rAaP9XjQJsYsB4e9ctM3TmDa8MUbxwzZo-7hmUtbwOyXPYtBj5xkc5vmOvKfAAvODAQtucQ_t3wnRGaxaknL2flNR4UE-9cmPdcqwewzVSeaMkoYjj_cehlFtWP7HPsP3qETOZ9P3X-fyhJA2pFgwHWdIupws_WSzAeK3ZBqit_w-L-zMVL7xlmd)
+![EMT Use Case Diagram](//www.plantuml.com/plantuml/png/TSzBImCn50NWVNx5OLRjee9zk71HAhRWmeAKwZwcr-c5JAAvDpuG_xip4YJus8IJSxuiiXArINFdZQS7XKOaRe-A0oTooZ4OwpGcD9ljle4LKATcc6neFQ7PiYWbRDODtWsGXPoLlh-EBOUl1xUNfp-6cBKiqtgvOth1ZLMceBXYqPZUYflzSll4jYNiIB9NAMnUinqvucV2ckNHgZlszYcJQB6BsdwRY-u-UniS5NLcFWnrYibaENoaojCgByoefsESB37gR-DpqAjIECZGp_xfvt_rg_xCdVy4)
 
-
+@startuml
+left to right direction
+actor "EMT" as emt
+rectangle "Mister ED" {
+  usecase "Login" as UC1
+  usecase "Logout" as UC2
+  usecase "View Patient History" as UC3
+  usecase "View Triage Results" as UC4
+  usecase "Receive Dispatch Request" as UC5
+  usecase "Dispatch Ambulance" as UC6
+}
+emt --> UC1
+emt --> UC2
+emt --> UC5
+(UC6) .> (UC5): extends
+(UC3) .> (UC5): extends
+(UC4) .> (UC5): extends
+@enduml
 
 
 ## Use Case Descriptions
