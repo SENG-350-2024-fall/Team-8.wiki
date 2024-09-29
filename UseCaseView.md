@@ -8,49 +8,9 @@
 
 ![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/TP3FRl8m4CJlVefLxdpY_mSLGY34hQrGKNktuYMicjZ8kn6jghvx3KfgGzJRnFFBpDWh5ksbhagbIZm8Y0DFnL70aCTSo5cbSt4UihMfo6QW6RHH5q_ReaJ8deW5FMnD1byAe6RCDOVpZKSj2EiyTxKLllxvkXcaYC4IkyWmHHvTGROnHdU6gwLnngdpHdY6dNS7Ah7n9pV3Zc7vRoliq5V4JCws0wOflJKaRLeB_E_KxJzPi88mgcLcAVE2Z255Cv-TDmqnxwHmVJevBo2KlwEqBzQ_6LywnZ_0GGhkqHgea5aNs0B3JkEp4pfGhYMv_c2abFfMsa2ljxnyHpcCSXJbECf9b5CL7Wh-NK_X0HOB_92mYPVBoCoYd2U5_KGdbM7OvPRNp03TXQfL47LL_W00)
 
-@startuml
-
-left to right direction
-actor "Admin" as ad
-rectangle "Mister Ed" {
-  usecase "Create Accounts" as UC1
-  usecase "delete Accounts" as UC2
-  usecase "Login" as UC3
-  usecase "Logout" as UC4
-  usecase "View Profile" as UC5
-  usecase "Change Account Permissions" as UC6
-  usecase "Edit Profiles" as UC7
-  usecase "View System Logs" as UC8
-  usecase "Reset Password" as UC9
-  usecase "View support ticket" as UC10
-  usecase "Close support ticket" as UC11
-  usecase "Send message" as UC12
-  usecase "View Notifications" as UC13
-
-
-}
-ad --> UC1
-ad --> UC2
-ad --> UC3
-ad --> UC4
-ad --> UC5
-ad --> UC6
-UC7 .> UC5 : <<extends>>
-ad --> UC8
-ad --> UC9
-ad --> UC10
-ad --> UC12
-ad --> UC13
-UC11 .> UC10 : <<extends>>
-
-@enduml
-
-
-
-
 ![Doctor Use Case Diagram](http://www.plantuml.com/plantuml/png/VL3RIiGm47tFLmnzNpz0bh8Fkw3WHH1yNK8xRGUo6KacNX3_tQGfcjZLfsJEPPXpTbwqat0ook0W80oEnacW9uUT45kb07GdxA3PSteRq1xw-QjK4cax6eJcbhoWWyE-WO_e2HuxxIF-HFWA3uu7CZXxNo9mVCv0AJpq99KG8t1EUCCZNDjPOdWyalrDtWVvPZd8wfh7Ri8-bEVu1LaVheNG2bp5TEpUYm2PE4wPM1dlM6YWJgSE_O_Dbh1IdqhbAc6pQUjcoW4ksggDIzXkyKtGzhvjomrB7_b9hgM2Fmrr-cfAzdDH_zzL1zn5LJYPBm00)
 
-![Nurse Use Case Diagram](http://www.plantuml.com/plantuml/png/RPFVRzCm4CVVyrUS-XwqZAri2A6LhX983A9ry6xPHsOjiODz5aoe_piNMyqFjr8UyitdupldBDzv4ev2rnP5B-IBQ11gfplXNk5V0I0aMGUhRy5vN87mO8QtuZ3PUvJMgCpVg4uRxSa9Zd6T6BvCGYr8ew68-lG-mTt3KmJOqT39eIHXcXPXzS0rqS7kFl8E5JVbTS6Z59xvrXhY8h0FVMzTAlzZMmtEhCf6IXjCeaBAkF5PaKTiOfl8DrjUl-G_DVxX8TbVkiNHkLmwEwNfn7cxTEwnHS8JwsffVRKDV0yqukjJ_CMCT7rkgsc-y5bxikvrTD-TSVVo6LMOxUQ6fKC-FnwkDjJXSOPzdy_moMdHOAfISvNipxNl1SbdUCJV0JsDtktI-sJj2sJTebTTiBWyTnKaGTQsgjBk-KaHFhn9-u7te8riWqAVq4L2KShOxNbKn6DdbiwM4VubDCelmLK6raTmFGD5l5PGbX-1sqmfYdc-pF8wopSfnrZFOphqSHHbELuz_X1pkgNffpd76rZS8G-tQ_y3)
+![Nurse Use Case Diagram](http://www.plantuml.com/plantuml/png/RPBFZjem48VlVeeHTof2WK9LLL10QgN-GT3Tk-KCmIAni_POksZ5kw-nHPGutFZnVPuPPbXQuePSLRAQYpCl47P6LjnSu9q1S47QmE2lCnO7m2sesoTsPSoW8AwA4c7mHrf20zjDC2hC_LC6u2mARZrVQqM-41nSNMj3mNfQPpUdLMKbX7OgKYv4QDygiiSYj0byjVRlk_nPugiVNHzbYOqpxZhRN5BF-TnrDbWYOS-QTAtVke1_ZXeyxUDVgg6pHwDoagW8VafBsbmQzyi3zo1EcBlMD7ClNHaa2_JRbOegl2-nhjCb_ZUI5nZBx7oPvATBMtCI9zZZYqDBZRVeUZ-qFaFIBNZPg2lwm-TE42HjiooCVsKi9lZsAOu3Nq4gKReSRKIZW8AKiiLZnCBPFOktzGZV25Lkks2IWDaTJ5k0XJyx34iyql0x-5RtRtpoSY-FapnByZpc47Vj60_FbhwjgyeF)
 
 ![Patient Use Case Diagram](https://www.plantuml.com/plantuml/png/TP9TJp8n48Nl-oictFE6vJjlYC40YIQeHCNxfZkiZRljsawZHFdlTZyMs2eNRPevJq_FJ3gtn0svB6KfxWX8Wv79Aq4i3GgIMZ6MS_764uIDaHatU_XY05oGDj3PS9Aeg0FSGbwTJ-BMeYaLvm_im5ZXo5MI8dJkf2Kqi5gMG8QnTsK0PyIr4DhLrbo8ybKeh0ItNdx4fBGezUqYQgil4ZzyNhsJATP4lqsiOaa1CMWJIqoHC626RMQj4tXmL8kZt-AjghNn7m7hwS6DjAJDlccbI7e8fv7dMYhAi9b8deSJUJQI9qtEIJYjTuUMeCL4GSFtckHktwHge5wP1e2TaGkjY0k29-TZcICQiR33XJEcw72jULnJq-8dv7Ndi-zkzJlyRPZzyt8V_eDK8dKnsYFMxLuL4lEheWQUmaz25TjJSNWg1ZV7pAyA6bs4edvGc8R0W1LRvJEvd3EAmaAFpVs3Baj_0000)
 
