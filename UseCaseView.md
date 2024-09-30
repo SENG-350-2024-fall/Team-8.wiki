@@ -11,6 +11,8 @@ EMTs
 
 Patients
 
+Database
+
 ## Use Case Diagram
 *"Identify and model the use cases in a use case diagram."*
 
