@@ -149,6 +149,43 @@ emt --> UC5
 ### View Logs
 | Title          | Content        |
 |----------------|----------------|
+| Use Case       | UC08 - View System Logs |
+| Description    | The user can view system logs.<br>__Sources: [Project Idea]__|
+| Actors         | Admin as USER |
+| Assumptions    | N/A |
+| Steps          | <ol><li>User clicks on the system tab to bring up the system view</li><li>System displays system metrics and logs with their status</li><li>User clicks on individual log entry to get more detail</li><li>System displays more information about the specific log entry</li></ol> |
+| Variations     | N/A |
+| Non-Functional | __Performance:__ The system must display log history in 2 seconds. <br> __Data Integrity:__ System log history must be backed up to prevent data corruption. <br> __Security:__ System data must be encrypted. |
+| Issues         | N/A |
+
+
+### View Patient History
+| Title          | Content        |
+|----------------|----------------|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
+
+### Request Triage
+| Title          | Content        |
+|----------------|----------------|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
+
+### Contact Support
+| Title          | Content        |
+|----------------|----------------|
 | Use Case       | UC00 - Template|
 | Description    | Description<br>__Sources:__ |
 | Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
