@@ -303,14 +303,15 @@ emt --> UC5
 ### View Notifications
 | Title          | Content        |
 |----------------|----------------|
-| Use Case       | UC00 - Template|
-| Description    | Description<br>__Sources:__ |
-| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
-| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
-| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
-| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
-| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
-| Issues         | Issue1?<br>Issue2?|
+| Use Case       | UC20 - View Notifications <br> __Sources: [Project Idea]__ |
+| Description    | <ul><li>Users view any notifications they may have</li></ul> |
+| Actors         | Admin, Doctor, Patient, **or** Nurse as USER |
+| Assumptions    | User is signed in to their account. |
+| Steps          | <ol><li>User clicks on the bell icon.</li><li>User views any pending and previously viewed notifications.</li></ol> |
+| Variations     | N/A |
+| Non-Functional | __Availability:__ Notifications must be available 99.9% of the time.<br>__Security:__ All notifications should be encrypted during transmission. |
+| Issues         | N/A |
+
 
 ### Send Message
 | Title          | Content        |
