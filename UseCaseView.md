@@ -194,18 +194,6 @@ emt --> UC5
 | Non-Functional | __Performance:__ The request must be sent to EMTs within 3 seconds of confirmation being shown to the nurse.<br>__Reliability:__ The dispatch system must be available 99.99% of the time.<br>__Reliability:__ In case of system failure, the system should automatically retry sending the dispatch request within 5 seconds and log the failure for review by the technical team.<br>__Reliability:__ In the case of system failure, the nurse will be notified to contact the EMT using other avenues.<br>__Security:__ All data related to the dispatch request (location, patient information, etc.) must be encrypted during transmission and storage. Only authorized personnel should have access to this data, and the system must comply with healthcare security regulations (e.g. HIPAA).<br>__Usability:__ The system should ensure that the nurse can complete the dispatch process in under 1 minute with minimal training.|
 | Issues         |How will the Nurse know what information to include with the request?|
 
-### View Schedule
-| Title          | Content        |
-|----------------|----------------|
-| Use Case       | UC16 - View Schedule|
-| Description    | To understand the patient's situation, the doctor must be able to view the schedule of upcoming patients who have been determined to need care through the triage process. <br>__Sources__ [Project Idea]|
-| Actors         | Doctor (Primary)<br>Database (Secondary)<br>System (Secondary)|
-| Assumptions    | Patient is registered<br>The Patient has a medical history available to pull from the database|
-| Steps          | <ol><li>Doctor navigates to the page to view the schedule</li><li>Doctor selects a patient from the schedule</li><li>System checks if the patient has a medical history</li><li>System displays the medical history</li>System checks if the patient has triage results<li></li><li>System displays the triage results</li></ol> |
-| Variations     | N/A |
-| Non-Functional | __Performance:__ The request must be sent to EMTs within 3 seconds of confirmation being shown to the nurse.<br>__Reliability:__ The dispatch system must be available 99.99% of the time.<br>__Reliability:__ In case of system failure, the system should automatically retry sending the dispatch request within 5 seconds and log the failure for review by the technical team.<br>__Reliability:__ In the case of system failure, the nurse will be notified to contact the EMT using other avenues.<br>__Security:__ All data related to the dispatch request (location, patient information, etc.) must be encrypted during transmission and storage. Only authorized personnel should have access to this data, and the system must comply with healthcare security regulations (e.g. HIPAA).<br>__Usability:__ The system should ensure that the nurse can complete the dispatch process in under 1 minute with minimal training.|
-| Issues         |How will the Nurse know what information to include with the request?|
-
 ### Notify Patient
 | Title          | Content        |
 |----------------|----------------|
