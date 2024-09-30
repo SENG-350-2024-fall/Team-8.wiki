@@ -1,7 +1,11 @@
 # Use Case View
 
 ## Actors
-*"Identify the actors using the application."*
+Nurses
+Doctors
+Administrators
+EMTs
+Patients
 
 ## Use Case Diagram
 *"Identify and model the use cases in a use case diagram."*
