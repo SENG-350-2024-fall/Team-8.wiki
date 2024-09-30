@@ -98,6 +98,18 @@ emt --> UC5
 ### View Profile
 | Title          | Content        |
 |----------------|----------------|
+| Use Case       | UC04 - View Profile|
+| Description    | The user can view their profile information and account settings.<br>__Sources: [Project Idea]__ |
+| Actors         | Patient, Doctor, Nurse, Admin, **or** EMT as USER|
+| Assumptions    | <ul><li>User is already logged into their account</li></ul>|
+| Steps          | <ol><li>User clicks the profile icon</li><li>User clicks profile information</li><li>The system displays the profile information</li></ol>|
+| Variations     | __1#__ Admins, Nurses, Doctors and EMTs can view other users profiles as well <br> __2#__ User clicks account settings|
+| Non-Functional | __Performance:__ Must display the profile information and account settings within 2 seconds of the user clicking the profile icon. <br> __Usability:__ The user interface should be intuitive, and the profile and account settings should be accessible within 3 clicks or less.<br> __Data Privacy:__ The system must comply with data privacy regulations to ensure the protection of sensitive profile information.<br> __Availability:__ This functionality should have an uptime of 99.9%, except for scheduled maintenance.|
+| Issues         | What kind of account settings does a medical app need/want?|
+
+### Edit Profile
+| Title          | Content        |
+|----------------|----------------|
 | Use Case       | UC00 - Template|
 | Description    | Description<br>__Sources:__ |
 | Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
