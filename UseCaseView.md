@@ -113,7 +113,7 @@ emt --> UC5
 | Use Case       | UC05 - Edit Profile |
 | Description    | The user updates their Mister ED profile.<br>__Sources: [Project Idea]__|
 | Actors         | Patient, Doctor, Nurse, Admin, **or** EMT as USER |
-| Assumptions    | User is already logged into their account |
+| Assumptions    | <ul><li>User is already logged into their account</li></ul>|
 | Steps          | <ol><li>User clicks the profile icon</li><li>User clicks profile information</li><li>User makes changes to the fields</li><li>User submits the updated changes</li></ol>|
 | Variations     | __1#__ Admin can edit other user profiles <br> __2#__ Patient clicks account settings |
 | Non-Functional | __Performance:__ The system must reflect changes to the user's profile within 2 seconds of submission. <br> __Usability:__ The system should provide real-time feedback on input errors before submitting the changes. <br> __Security:__ Proper authentication is required for editing a profile. <br> __Data Integrity:__ The system must ensure that data changes reflect accurately across all related systems or interfaces after submission.|
@@ -126,7 +126,7 @@ emt --> UC5
 | Use Case       | UC06 - Delete Account |
 | Description    | The user deletes their account.<br>__Sources: [Project Idea]__|
 | Actors         | Admin **or** Patient as USER |
-| Assumptions    | User is already logged into their account |
+| Assumptions    | <ul><li>User is already logged into their account</li></ul> |
 | Steps          | <ol><li>User navigates to their profile</li><li>User clicks ‘Delete Account’</li><li>System asks for confirmation</li><li>User clicks ‘Yes’</li><li>System deletes the account</li></ol> |
 | Variations     | __1#__ Admin can navigate to another user's profile and initiate the process on their behalf |
 | Non-Functional | __Usability:__ Users must be made aware that deleting their account is permanent. <br> __Usability:__ Deleting accounts should be straightforward. <br> __Security:__ Only administrators and patients should be able to delete accounts. |
@@ -134,6 +134,19 @@ emt --> UC5
 
 
 ### Change Account Permissions
+| Title          | Content        |
+|----------------|----------------|
+| Use Case       | UC07 - Change Account Permissions |
+| Description    | The user can change the account permissions and account type.<br>__Sources: [Project Idea]__|
+| Actors         | Admin as USER |
+| Assumptions    | <ul><li>User has admin privileges</li><li>User is on the accounts profile page</li></ul>|
+| Steps          | <ol><li>User clicks ‘Change Permission’</li><li>System displays a pop-up with the different account options</li><li>User chooses which account type and access level is appropriate</li><li>User clicks ‘OK’</li><li>System changes the account</li></ol> |
+| Variations     | N/A |
+| Non-Functional | __Performance:__ Changes should be validated within seconds after completion. |
+| Issues         | N/A |
+
+
+### View Logs
 | Title          | Content        |
 |----------------|----------------|
 | Use Case       | UC00 - Template|
