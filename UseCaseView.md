@@ -213,14 +213,15 @@ emt --> UC5
 ### View Current Load
 | Title          | Content        |
 |----------------|----------------|
-| Use Case       | UC13 - View current ED load|
-| Description    | People who feel that they need to visit an ED will be able to use the "Mister ED" system to understand the current load of EDs in their area. <br>__Sources__ [Project Idea]|
-| Actors         | Patient (Primary)<br>ED Database (Secondary)|
-| Assumptions    | The database is successfully updated when a patient has an ED appointment<br>The ED location supports showing the current load|
-| Steps          | <ol><li>The patient clicks the “Capacity” tab on the “Mister ED” interface</li><li>The patient enters the location of a valid ED into “Mister ED”</li><li>The database sends capacity information to “Mister ED” </li><li>“Mister ED” displays the current load as an estimated wait time.</li></ol> |
+| Use Case       | UC13 - View Current Load |
+| Description    | Patients who feel that they need to visit an ED will be able to use Mister ED to understand the current load of EDs in their area.<br>__Sources: [Project Idea]__|
+| Actors         | Patient and Database |
+| Assumptions    | <ul><li>The patient is already logged into the system</li><li>The database is successfully updated when the patient has an ED appointment</li><li>The ED location exists</li><li>The ED location supports showing the current load</li></ul> |
+| Steps          | <ol><li>Patient clicks the ‘Capacity’ tab</li><li>Patient enters the location of a valid ED</li><li>System calculates and displays estimated wait times for appointments and triages</li></ol> |
 | Variations     | N/A |
-| Non-Functional | __Performance:__ the system must return an estimated wait time within 500 milliseconds of receiving a request from a patient<br>__Portability:__ this feature must be available on Android and iOS.<br>__Usability:__ the “capacity” page must be visible from the homepage of the website/app.<br>__Availability:__ the check availability feature must be available 99.90% of the year|
-| Issues         | How will the estimated wait time be calculated?<br>How often is the estimated time updated?|
+| Non-Functional | __Performance:__ The system must return an estimated wait time within 500 milliseconds of receiving a request from a patient. <br> __Portability:__ This feature must be available on Android and iOS. <br> __Usability:__ The ‘Capacity’ tab must be visible from the homepage of the website/app. <br> __Availability:__ This feature must be available 99.90% of the year. |
+| Issues         | How will the estimated wait time be calculated?<br>What must be done by ER operators to facilitate this feature? |
+
 
 ### Dispatch Ambulance
 | Title          | Content        |
