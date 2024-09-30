@@ -2,9 +2,13 @@
 
 ## Actors
 Nurses
+
 Doctors
+
 Administrators
+
 EMTs
+
 Patients
 
 ## Use Case Diagram
