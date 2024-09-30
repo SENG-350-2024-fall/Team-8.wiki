@@ -180,7 +180,7 @@ emt --> UC5
 | Actors         | Patient as USER |
 | Assumptions    | <ul><li>User is already logged into the system</li></ul> |
 | Steps          | <ol><li>User clicks ‘Request Triage’</li><li>User selects a hospital</li><li>User waits in system queue for nurse availability</li></ol> |
-| Variations     | __2.__ User inputs a location THEN <br> __2.1.__ System selects nearest hospital |
+| Variations     | __2#__ User inputs a location THEN <br> __2.1#__ System selects nearest hospital |
 | Non-Functional | __Performance:__ Patient receives a confirmation within 2 seconds of clicking the ‘Request Triage’ button. <br> __Performance:__ The average time in the queue should not exceed 20 minutes, depending on nurse availability. <br> __Usability:__ Must provide real-time feedback on the patient’s position in the queue and estimated wait time for nurse availability. <br> __Availability:__ The triage request system should be available 99.99% of the time, with minimal downtime. <br> __Availability:__ Must be able to recover from failures (system crashes) automatically or via manual intervention without losing patient requests. |
 | Issues         | Is there other information that would be required prior to triage? |
 
@@ -188,14 +188,15 @@ emt --> UC5
 ### Contact Support
 | Title          | Content        |
 |----------------|----------------|
-| Use Case       | UC00 - Template|
-| Description    | Description<br>__Sources:__ |
-| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
-| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
-| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
-| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
-| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
-| Issues         | Issue1?<br>Issue2?|
+| Use Case       | UC11 - Contact Support |
+| Description    | The patient is able to contact support for issues using the system.<br>__Sources: [Project Idea]__|
+| Actors         | Patient as USER and Admin |
+| Assumptions    | <ul><li>User has internet and a device</li><li>User has the app open</li></ul> |
+| Steps          | <ol><li>User clicks ‘Contact Support’</li><li>User is shown a dialog box</li><li>User enters information regarding their issue and presses send</li><li>System generates a support ticket for admins</li></ol> |
+| Variations     | __1#__ User clicks FAQ for common problems |
+| Non-Functional | __Usability:__ The patient must be able to easily find and access ‘Contact Support’ from anywhere in the app. <br> __Maintainability:__ Must support easy modification of FAQs. |
+| Issues         | N/A |
+
 
 ### Triage
 | Title          | Content        |
@@ -221,6 +222,18 @@ emt --> UC5
 | Non-Functional | __Performance:__ the system must return an estimated wait time within 500 milliseconds of receiving a request from a patient<br>__Portability:__ this feature must be available on Android and iOS.<br>__Usability:__ the “capacity” page must be visible from the homepage of the website/app.<br>__Availability:__ the check availability feature must be available 99.90% of the year|
 | Issues         | How will the estimated wait time be calculated?<br>How often is the estimated time updated?|
 
+### Dispatch Ambulance
+| Title          | Content        |
+|----------------|----------------|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
+
 ### Dispatch Request
 | Title          | Content        |
 |----------------|----------------|
@@ -233,42 +246,6 @@ emt --> UC5
 | Non-Functional | __Performance:__ The request must be sent to EMTs within 3 seconds of confirmation being shown to the nurse.<br>__Reliability:__ The dispatch system must be available 99.99% of the time.<br>__Reliability:__ In case of system failure, the system should automatically retry sending the dispatch request within 5 seconds and log the failure for review by the technical team.<br>__Reliability:__ In the case of system failure, the nurse will be notified to contact the EMT using other avenues.<br>__Security:__ All data related to the dispatch request (location, patient information, etc.) must be encrypted during transmission and storage. Only authorized personnel should have access to this data, and the system must comply with healthcare security regulations (e.g. HIPAA).<br>__Usability:__ The system should ensure that the nurse can complete the dispatch process in under 1 minute with minimal training.|
 | Issues         |How will the Nurse know what information to include with the request?|
 
-### Notify Patient
-| Title          | Content        |
-|----------------|----------------|
-| Use Case       | UC06 - Notify Patient|
-| Description    | Patients who can safely be triaged virtually but still need to visit the ED can wait from the comfort of their home and will be notified to come in when it is time to see them by the "Mister ED" system. Patients who need to be triaged in person are asked to attend but can then return to their homes until it is time to see them.<br>__Sources__ [Project Idea]|
-| Actors         | Patient (Primary)<br>ED Database (Secondary)|
-| Assumptions    | The patient has created a “Mister ED” account.<br>The patient is signed into their “Mister ED” account.<br>The patient has completed their triage.|
-| Steps          | <ol><li>The Database sends the appointment info to the application</li><li>IF the notification time is passed __and__ a notification for that notification time has not been sent<ol><li>the application notifies the patient of their appointment</li></ol></li></ol> |
-| Variations     | N/A|
-| Non-Functional | __Portability:__ This feature must be available on Android and iOS.<br>__Configurability:__ The system must be able to handle sending more than one notification (i.e. the number of notifications must be configurable)<br>__Configurability:__ The notification times must be configurable from 24 hours before to 10 minutes before an appointment.<br>__Configurability:__ The type of notification must be configurable (e.g. as a push notification or alert on mobile devices)<br>__Performance:__ The database must be polled at least once every minute|
-| Issues         | How will patients be alerted for missed appointments?|
-
-### Contact Nurse Hotline
-| Title          | Content        |
-|----------------|----------------|
-| Use Case       | UC-06 - Contact Nurse Hotline|
-| Description    | After undergoing a virtual triage, the patient may be suggested to follow a course of action, such as contacting the nurse/clinician hotline over the phone or internet, instead of visiting the ER.<br>__Sources:__ [Project Idea] |
-| Actors         | Patient (Primary)<br>Nurse/Clinician (Secondary)|
-| Assumptions    | <ol><li>Patient is registered</li><li>Patient has been triaged</li></ol>|
-| Steps          | <ol><li>Patient is signed in as a registered user</li><li>Patient clicks the “Contact” button</li><li>System displays phone number and a method for contact over the internet (chat system?)</li><li>Patient dials the phone number</li><li>Nurse/clinician answers the phone</li></ol>|
-| Variations     | __4#__ Patient initiates a chat<br>__5#__ Nurse/clinician receives chat notification|
-| Non-Functional | __Security:__ The system must encrypt communication through phone and chat interactions<br>__Availability:__ The chat system must be available 99.9% of the time<br>__Performance:__ The system must handle up to 100 simultaneous chat sessions without performance degradation<br>__Usability:__ The user interface must be intuitive, allowing patients to contact the nurse/clinician within 3 clicks<br>__Privacy:__ The system must maintain the privacy of patient data, complying with healthcare regulations (PIPA, FIPPA, etc.)|
-| Issues         | Is a chat system the best method to use for the contact option over the internet?<br>What happens when there is no nurse/clinician available to answer the phone or chat message? Do we need a fallback system, such as automated messages or a queue?<br>What measures will be in place if the patient loses connection during a phone call or chat session?|
-
-### Patient History
-| Title          | Content        |
-|----------------|----------------|
-| Use Case       | UC00 - Template|
-| Description    | Description<br>__Sources:__ |
-| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
-| Assumptions    | Assumption1<br>Assumption2|
-| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
-| Variations     | __1#__ Variation of Step1|
-| Non-Functional | __Keyword:__ Description|
-| Issues         | Issue1?<br>Issue2?|
-
 ### View Schedule
 | Title          | Content        |
 |----------------|----------------|
@@ -280,3 +257,64 @@ emt --> UC5
 | Variations     | __4#__ The system informs the doctor that no medical history is available<br>__6#__ The system informs the doctor that no triage results are available|
 | Non-Functional | __Response Time:__ The system must display the patient schedule and related information (medical history, triage results) within 2 seconds of a request<br>__Performance:__ The system must be able to handle up to 100 concurrent users accessing the schedule without performance degradation<br>__Security:__ Only authorized users should be able to access the schedule and view patient medical history or triage results<br>__Privacy:__ The system must maintain the privacy of patient data, complying with healthcare regulations (PIPA, FIPPA, etc.)|
 | Issues         | Medical history or triage results may not always be available for all patients, which will slow down the decision-making process|
+
+
+### Book Appointment
+| Title          | Content        |
+|----------------|----------------|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
+
+### View support ticket
+| Title          | Content        |
+|----------------|----------------|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
+
+### Close support tickets
+| Title          | Content        |
+|----------------|----------------|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
+
+### View Notifications
+| Title          | Content        |
+|----------------|----------------|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
+
+### Send Message
+| Title          | Content        |
+|----------------|----------------|
+| Use Case       | UC00 - Template|
+| Description    | Description<br>__Sources:__ |
+| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
+| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
+| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
+| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
+| Issues         | Issue1?<br>Issue2?|
