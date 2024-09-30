@@ -175,14 +175,15 @@ emt --> UC5
 ### Request Triage
 | Title          | Content        |
 |----------------|----------------|
-| Use Case       | UC00 - Template|
-| Description    | Description<br>__Sources:__ |
-| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
-| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
-| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
-| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
-| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
-| Issues         | Issue1?<br>Issue2?|
+| Use Case       | UC10 - Request Triage |
+| Description    | The user is able to request a virtual triage within the Mister ED system.<br>__Sources: [Project Idea]__|
+| Actors         | Patient as USER |
+| Assumptions    | <ul><li>User is already logged into the system</li></ul> |
+| Steps          | <ol><li>User clicks ‘Request Triage’</li><li>User selects a hospital</li><li>User waits in system queue for nurse availability</li></ol> |
+| Variations     | __2.__ User inputs a location THEN <br> __2.1.__ System selects nearest hospital |
+| Non-Functional | __Performance:__ Patient receives a confirmation within 2 seconds of clicking the ‘Request Triage’ button. <br> __Performance:__ The average time in the queue should not exceed 20 minutes, depending on nurse availability. <br> __Usability:__ Must provide real-time feedback on the patient’s position in the queue and estimated wait time for nurse availability. <br> __Availability:__ The triage request system should be available 99.99% of the time, with minimal downtime. <br> __Availability:__ Must be able to recover from failures (system crashes) automatically or via manual intervention without losing patient requests. |
+| Issues         | Is there other information that would be required prior to triage? |
+
 
 ### Contact Support
 | Title          | Content        |
