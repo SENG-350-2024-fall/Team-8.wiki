@@ -257,23 +257,22 @@ emt --> UC5
 | Actors         | Doctor and Database |
 | Assumptions    | <ul><li>Patient is registered</li><li>If the Patient has a medical history or triage results, that information is available in the Database</li></ul> |
 | Steps          | <ol><li>Doctor navigates to the page to view the schedule</li><li>Doctor selects a patient from the schedule</li><li>Database fetches patient medical history</li><li>Doctor views the patient's medical history</li><li>Database fetches the patient’s triage results</li><li>Doctor views the triage results</li></ol> |
-| Variations     | __4#__ There is no medical history available<br>__6#__There are no triage results available |
+| Variations     | __4#__ There is no medical history available <br> __6#__ There are no triage results available |
 | Non-Functional | __Response Time:__ The system must display the patient schedule and related information (medical history, triage results) within 2 seconds of a request. <br> __Performance:__ The system must be able to handle up to 100 concurrent users accessing the schedule without performance degradation. <br> __Security:__ Only authorized users should be able to access the schedule and view patient medical history or triage results. <br> __Privacy:__ The system must maintain the privacy of patient data, complying with healthcare regulations (e.g. HIPAA). |
 | Issues         | Medical history or triage results may not always be available for all patients, which could slow down the decision-making process. |
-
-
 
 ### Book Appointment
 | Title          | Content        |
 |----------------|----------------|
-| Use Case       | UC00 - Template|
-| Description    | Description<br>__Sources:__ |
-| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
-| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
-| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
-| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
-| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
-| Issues         | Issue1?<br>Issue2?|
+| Use Case       | UC17 – Book Appointment |
+| Description    | Adds a record of when a patient will visit the ED. |
+| Actors         | Nurse and Database |
+| Assumptions    | <ul><li>Nurse has a strong internet connection</li><li>Nurse is logged in to the system</li></ul> |
+| Steps          | <ol><li>Nurse enters ‘Add Appointment’ window</li><li>Nurse enters appointment type</li><li>Nurse enters date of appointment</li><li>Nurse enters actors associated with the appointment (Patient, Nurse, Doctor).</li><li>Nurse enters notes about the appointment in text (e.g. patient symptoms)</li><li>Nurse finalizes appointment</li><li>Appointment confirmation is displayed</li><li>Appointment is added to the database</li></ol> |
+| Variations     | __1#__ The ‘Add Appointment’ window may display automatically as a step in another use case, or the Nurse will manually navigate to the window |
+| Non-Functional | __Usability:__ The ‘Add Appointment’ window must have an intuitive and user-friendly interface that allows the nurse to complete the process in under 2 minutes with minimal training. <br> __Usability:__ Form inputs should be clearly labeled, and any errors (e.g. missing fields) must be highlighted with clear instructions for correction. <br> __Data Integrity:__ The system must validate all inputs (e.g. appointment type, date, associated actors). No appointment should be added to the schedules unless all required fields are properly filled and validated. <br> __System Integration:__ Once the appointment is finalized, it must be synchronized across all relevant systems (e.g. the actors’ schedules, patient history, and hospital records) within 3 seconds. |
+| Issues         | How will scheduling conflicts be checked, if at all? <br> How will the nurses know the format for each of the fields? |
+
 
 ### View support ticket
 | Title          | Content        |
