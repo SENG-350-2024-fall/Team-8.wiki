@@ -47,7 +47,7 @@ emt --> UC5
 ## Use Case Descriptions
 *"Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)"*
 
-### Register
+### Template
 | Title          | Content        |
 |----------------|----------------|
 | Use Case       | UC00 - Template|
@@ -58,6 +58,18 @@ emt --> UC5
 | Variations     | __1#__ Variation of Step1|
 | Non-Functional | __Keyword:__ Description|
 | Issues         | Issue1?<br>Issue2?|
+
+### Create Account
+| Title          | Content        |
+|----------------|----------------|
+| Use Case       | UC01 - Create Account |
+| Description    | Create an account in the Mister ED System to gain access to its features. <br>__Sources: [Project Idea]__ |
+| Actors         | Patient **or** Admin as USER|
+| Assumptions    | <ul><li>User has internet and a device to access the app </li><li>User does not currently have an active account in the system</li></ul>|
+| Steps          | <ol><li>User clicks ‘Register’</li><li>User enters details for registration (legal name, DOB, health #, address, contact info, email/password, role)</li><li>User clicks ‘Finish’</li><li>User clicks confirmation link sent to email</li><li>User is shown successful registration message and redirected to login page</li></ol>|
+| Variations     | __1#__ Admins can create different account types with different permissions (Doctor, Nurse, Admin etc…) <br> __2#__ If any required field is left blank, ‘Finish’ button is not available <br> __3#__ User gets an error since account is already in system|
+| Non-Functional | __Usability:__ Should feel familiar and look similar to other registration pages patients may have used before. <br> __Availability:__ Should have less than 6 minutes downtime per year (99.999% availability) since this is a critical medical system.|
+| Issues         | Is this all the information that is legally required? <br> Should the patient need to submit a photo ID to confirm who they are?|
 
 ### Log In
 | Title          | Content        |
