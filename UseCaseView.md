@@ -265,7 +265,7 @@ emt --> UC5
 | Title          | Content        |
 |----------------|----------------|
 | Use Case       | UC17 – Book Appointment |
-| Description    | Adds a record of when a patient will visit the ED. |
+| Description    | Adds a record of when a patient will visit the ED. <br>__Sources: [Project Idea]__ |
 | Actors         | Nurse and Database |
 | Assumptions    | <ul><li>Nurse has a strong internet connection</li><li>Nurse is logged in to the system</li></ul> |
 | Steps          | <ol><li>Nurse enters ‘Add Appointment’ window</li><li>Nurse enters appointment type</li><li>Nurse enters date of appointment</li><li>Nurse enters actors associated with the appointment (Patient, Nurse, Doctor).</li><li>Nurse enters notes about the appointment in text (e.g. patient symptoms)</li><li>Nurse finalizes appointment</li><li>Appointment confirmation is displayed</li><li>Appointment is added to the database</li></ol> |
@@ -277,14 +277,15 @@ emt --> UC5
 ### View support ticket
 | Title          | Content        |
 |----------------|----------------|
-| Use Case       | UC00 - Template|
-| Description    | Description<br>__Sources:__ |
-| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
-| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
-| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
-| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
-| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
-| Issues         | Issue1?<br>Issue2?|
+| Use Case       | UC18 - View Support Ticket |
+| Description    | The admin can view any tech support tickets created. <br>__Sources: [Project Idea]__ |
+| Actors         | Admin |
+| Assumptions    | <ul><li>Admin has privileges to view support tickets</li></ul> |
+| Steps          | <ol><li>Admin clicks on the system tab to bring up the system view</li><li>Admin views support tickets and their status</li><li>Admin clicks on an individual ticket</li><li>Admin views specific details about the ticket</li></ol> |
+| Variations     | N/A |
+| Non-Functional | __Security:__ System information must not be displayed to users without correct authorization. |
+| Issues         | N/A |
+
 
 ### Close support tickets
 | Title          | Content        |
