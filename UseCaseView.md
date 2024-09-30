@@ -226,14 +226,15 @@ emt --> UC5
 ### Dispatch Ambulance
 | Title          | Content        |
 |----------------|----------------|
-| Use Case       | UC00 - Template|
-| Description    | Description<br>__Sources:__ |
-| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
-| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
-| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
-| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
-| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
-| Issues         | Issue1?<br>Issue2?|
+| Use Case       | UC14 - Dispatch Ambulance |
+| Description    | EMT responds to the received dispatch request to send an ambulance to the patient in need.<br>__Sources: [Project Idea]__|
+| Actors         | EMT as USER |
+| Assumptions    | <ul><li>User is logged in</li><li>User has received a dispatch request</li><li>User has dispatch request open</li></ul> |
+| Steps          | <ol><li>User selects available ambulance and personnel for dispatch request</li><li>User clicks ‘Dispatch’ button on dispatch request</li><li>Selected EMT team and ambulance departs to address specified in request, and dispatched team and ambulance becomes unavailable for dispatch until they return</li></ol> |
+| Variations     | N/A |
+| Non-Functional | __Availability:__ Should have less than 6 minutes downtime per year (99.999% availability) since this is a critical medical system. <br> __Usability:__ Ambulance and team selection as well as dispatch button available directly on dispatch request screen, with minimal redirection to allow for fast response. |
+| Issues         | N/A |
+
 
 ### Dispatch Request
 | Title          | Content        |
