@@ -162,14 +162,15 @@ emt --> UC5
 ### View Patient History
 | Title          | Content        |
 |----------------|----------------|
-| Use Case       | UC00 - Template|
-| Description    | Description<br>__Sources:__ |
-| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
-| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
-| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
-| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
-| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
-| Issues         | Issue1?<br>Issue2?|
+| Use Case       | UC09 - View Patient History |
+| Description    | The user has access to all prior ED visits and triage assessments that were conducted using the Mister ED system.<br>__Sources: [Project Idea]__|
+| Actors         | Patient, Doctor, EMT **or** Nurse as USER |
+| Assumptions    | <ul><li>User has internet and a device to access app</li><li>User has an active account</li><li>User is already logged into the system</li><li>User has correct authorization</li></ul> |
+| Steps          | <ol><li>User clicks ‘Patient History’</li><li>System fetches patient history from the database</li><li>User views a list of prior health assessments conducted using the system</li><li>User selects one of these assessments</li><li>User views the health assessment that was worked on by a medical staff member (nurse, doctor, etc.)</li></ol> |
+| Variations     | __1#__ Doctor, EMT and Nurse have access to the patient history for all users <br> __2#__ There are no prior health assessments conducted using the system |
+| Non-Functional | __Performance:__ The system must retrieve and display the patient’s history within 3 seconds of the user clicking the ‘Patient History’ button. <br> __Usability:__ The system will have a filter/search bar for quick searching of specific assessments. <br> __Security:__ Proper authorization is required for viewing past assessments. <br> __Availability:__ This functionality should have an uptime of 99.9%, except for scheduled maintenance. |
+| Issues         | What exactly is in the health assessment?<br>Is the health assessment a report of the triage?<br>Does it also contain a doctor report if the patient had an ED visit? |
+
 
 ### Request Triage
 | Title          | Content        |
