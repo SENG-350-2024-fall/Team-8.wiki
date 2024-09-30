@@ -130,14 +130,26 @@ emt --> UC5
 | Non-Functional | __Performance:__ the system must return an estimated wait time within 500 milliseconds of receiving a request from a patient<br>__Portability:__ this feature must be available on Android and iOS.<br>__Usability:__ the “capacity” page must be visible from the homepage of the website/app.<br>__Availability:__ the check availability feature must be available 99.90% of the year|
 | Issues         | How will the estimated wait time be calculated?<br>How often is the estimated time updated?|
 
-### View Current Load
+### Dispatch Request
 | Title          | Content        |
 |----------------|----------------|
-| Use Case       | UC16 - Dispatch Request|
+| Use Case       | UC15 - Dispatch Request|
 | Description    | The nurse can send a dispatch request to the EMTs for a patient in need. <br>__Sources__ [Project Idea]|
 | Actors         | Nurse (Primary)<br>EMT (Secondary)|
 | Assumptions    | Nurse has a strong internet connection<br>Nurse is logged in<br>An EMT is available to receive the request|
 | Steps          | <ol><li>Nurse enters dispatch request window</li><li>Nurse enters location of incident</li><li>Nurse enters additional info about the patient and their situation</li><li>Nurse finalizes dispatch request</li>Request confirmation is shown to the Nurse<li></li><li>The request is sent to EMT team closest to the location specified in the request</li></ol> |
+| Variations     | N/A |
+| Non-Functional | __Performance:__ The request must be sent to EMTs within 3 seconds of confirmation being shown to the nurse.<br>__Reliability:__ The dispatch system must be available 99.99% of the time.<br>__Reliability:__ In case of system failure, the system should automatically retry sending the dispatch request within 5 seconds and log the failure for review by the technical team.<br>__Reliability:__ In the case of system failure, the nurse will be notified to contact the EMT using other avenues.<br>__Security:__ All data related to the dispatch request (location, patient information, etc.) must be encrypted during transmission and storage. Only authorized personnel should have access to this data, and the system must comply with healthcare security regulations (e.g. HIPAA).<br>__Usability:__ The system should ensure that the nurse can complete the dispatch process in under 1 minute with minimal training.|
+| Issues         |How will the Nurse know what information to include with the request?|
+
+### View Schedule
+| Title          | Content        |
+|----------------|----------------|
+| Use Case       | UC16 - View Schedule|
+| Description    | To understand the patient's situation, the doctor must be able to view the schedule of upcoming patients who have been determined to need care through the triage process. <br>__Sources__ [Project Idea]|
+| Actors         | Doctor (Primary)<br>Database (Secondary)<br>System (Secondary)|
+| Assumptions    | Patient is registered<br>The Patient has a medical history available to pull from the database|
+| Steps          | <ol><li>Doctor navigates to the page to view the schedule</li><li>Doctor selects a patient from the schedule</li><li>System checks if the patient has a medical history</li><li>System displays the medical history</li>System checks if the patient has triage results<li></li><li>System displays the triage results</li></ol> |
 | Variations     | N/A |
 | Non-Functional | __Performance:__ The request must be sent to EMTs within 3 seconds of confirmation being shown to the nurse.<br>__Reliability:__ The dispatch system must be available 99.99% of the time.<br>__Reliability:__ In case of system failure, the system should automatically retry sending the dispatch request within 5 seconds and log the failure for review by the technical team.<br>__Reliability:__ In the case of system failure, the nurse will be notified to contact the EMT using other avenues.<br>__Security:__ All data related to the dispatch request (location, patient information, etc.) must be encrypted during transmission and storage. Only authorized personnel should have access to this data, and the system must comply with healthcare security regulations (e.g. HIPAA).<br>__Usability:__ The system should ensure that the nurse can complete the dispatch process in under 1 minute with minimal training.|
 | Issues         |How will the Nurse know what information to include with the request?|
