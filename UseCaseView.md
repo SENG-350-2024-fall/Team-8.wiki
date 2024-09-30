@@ -6,7 +6,42 @@
 ## Use Case Diagram
 *"Identify and model the use cases in a use case diagram."*
 
-![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/TP3FRl8m4CJlVefLxdpY_mSLGY34hQrGKNktuYMicjZ8kn6jghvx3KfgGzJRnFFBpDWh5ksbhagbIZm8Y0DFnL70aCTSo5cbSt4UihMfo6QW6RHH5q_ReaJ8deW5FMnD1byAe6RCDOVpZKSj2EiyTxKLllxvkXcaYC4IkyWmHHvTGROnHdU6gwLnngdpHdY6dNS7Ah7n9pV3Zc7vRoliq5V4JCws0wOflJKaRLeB_E_KxJzPi88mgcLcAVE2Z255Cv-TDmqnxwHmVJevBo2KlwEqBzQ_6LywnZ_0GGhkqHgea5aNs0B3JkEp4pfGhYMv_c2abFfMsa2ljxnyHpcCSXJbECf9b5CL7Wh-NK_X0HOB_92mYPVBoCoYd2U5_KGdbM7OvPRNp03TXQfL47LL_W00)
+![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/TP1FQm8n4CNl-HJ3tXN_Lug88jxQ8aXx3vjn7PfD93DBMqg_UtUjQw9BRozvl-IzcHMB3bALLYcB1m7n4AWu2XWAc0jvftGkFa2sDYMv33I3Dghnj2iiGlPCB1XWQpBuLW0LOwwvljy4r8AmpdDVEJa_VDqCKyAWnGunIeadNv2x6ECxmrVjaqdgl15-m2xu0rcy-DERMiUwzpKKTXXAOYRl-4BFKdfhIDhVMk2X4xV_Oi4Iwb8jC-ymN9rEFWW8vUzuNSVWffhrZF-0DulRepDG8hCki0L6dSGNBtIWN4iot72ibFfHsa2ljspEKOwY74SvYN8QvKpLQu3--HOUOR70Jq5dUBcCp3n96IGwvZHjcj6W_mVT_QHMjQXA-mi0)
+
+@startuml
+
+left to right direction
+actor "Admin" as ad
+rectangle "Mister Ed" {
+  usecase "Create Account" as UC1
+  usecase "delete Account" as UC2
+  usecase "Login" as UC3
+  usecase "Logout" as UC4
+  usecase "View Profile" as UC5
+  usecase "Change Account Permissions" as UC6
+  usecase "Edit Profiles" as UC7
+  usecase "View System Logs" as UC8
+  usecase "View support ticket" as UC10
+  usecase "Close support ticket" as UC11
+  usecase "Send message" as UC12
+  usecase "View Notifications" as UC13
+
+
+}
+ad --> UC1
+ad --> UC2
+ad --> UC3
+ad --> UC4
+ad --> UC5
+ad --> UC6
+UC7 .> UC5 : <<extends>>
+ad --> UC8
+ad --> UC10
+ad --> UC12
+ad --> UC13
+UC11 .> UC10 : <<extends>>
+
+@enduml
 
 ![Doctor Use Case Diagram](http://www.plantuml.com/plantuml/png/VL3RIiGm47tFLmnzNpz0bh8Fkw3WHH1yNK8xRGUo6KacNX3_tQGfcjZLfsJEPPXpTbwqat0ook0W80oEnacW9uUT45kb07GdxA3PSteRq1xw-QjK4cax6eJcbhoWWyE-WO_e2HuxxIF-HFWA3uu7CZXxNo9mVCv0AJpq99KG8t1EUCCZNDjPOdWyalrDtWVvPZd8wfh7Ri8-bEVu1LaVheNG2bp5TEpUYm2PE4wPM1dlM6YWJgSE_O_Dbh1IdqhbAc6pQUjcoW4ksggDIzXkyKtGzhvjomrB7_b9hgM2Fmrr-cfAzdDH_zzL1zn5LJYPBm00)
 
