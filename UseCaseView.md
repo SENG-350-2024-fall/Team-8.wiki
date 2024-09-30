@@ -110,6 +110,19 @@ emt --> UC5
 ### Edit Profile
 | Title          | Content        |
 |----------------|----------------|
+| Use Case       | UC05 - Edit Profile |
+| Description    | The user updates their Mister ED profile.<br>__Sources: [Project Idea]__|
+| Actors         | Patient, Doctor, Nurse, Admin, **or** EMT as USER |
+| Assumptions    | User is already logged into their account |
+| Steps          | <ol><li>User clicks the profile icon</li><li>User clicks profile information</li><li>User makes changes to the fields</li><li>User submits the updated changes</li></ol>|
+| Variations     | __1#__ Admin can edit other user profiles <br> __2#__ Patient clicks account settings |
+| Non-Functional | __Performance:__ The system must reflect changes to the user's profile within 2 seconds of submission. <br> __Usability:__ The system should provide real-time feedback on input errors before submitting the changes. <br> __Security:__ Proper authentication is required for editing a profile. <br> __Data Integrity:__ The system must ensure that data changes reflect accurately across all related systems or interfaces after submission.|
+| Issues         | Which fields can be changed?<br>Are some fields uneditable and require admin assistance? |
+
+
+### Delete Account
+| Title          | Content        |
+|----------------|----------------|
 | Use Case       | UC00 - Template|
 | Description    | Description<br>__Sources:__ |
 | Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
