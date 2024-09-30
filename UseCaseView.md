@@ -74,13 +74,25 @@ emt --> UC5
 ### Log In
 | Title          | Content        |
 |----------------|----------------|
+| Use Case       | UC02 - Log In|
+| Description    | The user logs in to the system to access system features. <br> __Sources: [Project Idea]__ |
+| Actors         | Patient, Doctor, Nurse, Admin, **or** EMT as USER|
+| Assumptions    | <ul><li>User has internet and a device to access app</li><li>User already has an account in the system</li><li>User is logged out</li></ul>|
+| Steps          | <ol><li>User opens the app and clicks ‘Login’</li><li>User enters their credentials (username/email and password) into the relevant fields</li><li>User clicks 'Login’ button</li><li>User receives a code in their email</li><li>User enters code in the app</li><li>User is shown successful login message and redirected to their homepage</li></ol>|
+| Variations     | __2#__ If any required field is left blank, ‘Login’ button is not available <br> __3#__ If username/email or password is incorrect, login is not completed successfully and an error message is shown <br> __4#__ User receives a code as a text to their phone|
+| Non-Functional | __Usability:__ Should feel familiar and look similar to other login pages patients may have used before. <br> __Availability:__ Should have less than 6 minutes downtime per year (99.999% availability) since this is a critical medical system.|
+| Issues         | N/A |
+
+### Log Out
+| Title          | Content        |
+|----------------|----------------|
 | Use Case       | UC00 - Template|
 | Description    | Description<br>__Sources:__ |
 | Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
-| Assumptions    | Assumption1<br>Assumption2|
+| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
 | Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
-| Variations     | __1#__ Variation of Step1|
-| Non-Functional | __Keyword:__ Description|
+| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
+| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
 | Issues         | Issue1?<br>Issue2?|
 
 ### Triage
