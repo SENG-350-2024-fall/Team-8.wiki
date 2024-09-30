@@ -290,14 +290,15 @@ emt --> UC5
 ### Close support tickets
 | Title          | Content        |
 |----------------|----------------|
-| Use Case       | UC00 - Template|
-| Description    | Description<br>__Sources:__ |
-| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
-| Assumptions    | <ul><li>Assumption1</li><li>Assumption2</li><li>Assumption3</li></ul>|
-| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
-| Variations     | __1#__ Variation of Step1 <br> __2#__ Variation of Step1 <br> __3#__ Variation of Step1|
-| Non-Functional | __Keyword:__ Description <br> __Keyword:__ Description <br> __Keyword:__ Description|
-| Issues         | Issue1?<br>Issue2?|
+| Use Case       | UC19 - Close Support Tickets |
+| Description    | The admin can flag a particular ticket as closed if they have resolved the issue. <br>__Sources: [Project Idea]__ |
+| Actors         | Admin |
+| Assumptions    | <ul><li>Admin has privileges to close support tickets</li><li>Admin has selected a particular ticket</li></ul> |
+| Steps          | <ol><li>Admin clicks the ‘Resolved’ button in the support ticket</li><li>A message box is displayed</li><li>Admin types out further details about the issue if necessary</li><li>Admin clicks the ‘Submit’ button</li></ol> |
+| Variations     | N/A |
+| Non-Functional | __Security:__ User information gathered by the system for support functions must be encrypted. |
+| Issues         | There could be user statuses other than open and resolved. |
+
 
 ### View Notifications
 | Title          | Content        |
