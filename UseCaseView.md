@@ -86,6 +86,18 @@ emt --> UC5
 ### Log Out
 | Title          | Content        |
 |----------------|----------------|
+| Use Case       | UC03 - Log Out|
+| Description    | Log out a user who is currently logged in to the Mister ED System. <br>__Sources:[Project Idea]__ |
+| Actors         | Patient, Doctor, Nurse, Admin, **or** EMT as USER|
+| Assumptions    | <ul><li>User has internet and a device to access app</li><li>User has an active account</li><li>User is already logged into the system</li></ul>|
+| Steps          | <ol><li>User clicks ‘Log Out’</li><li>User returns to the homepage</li></ol>|
+| Variations     | N/A |
+| Non-Functional | __Usability:__ Should feel familiar and look similar to other login pages patients may have used before. The log out button should not be obscured. <br> __Performance:__ Home page is displayed within 5 seconds of clicking log out button. <br> __Availability:__ Should have less than 6 minutes downtime per year (99.999% availability) since this is a critical medical system.|
+| Issues         | N/A |
+
+### View Profile
+| Title          | Content        |
+|----------------|----------------|
 | Use Case       | UC00 - Template|
 | Description    | Description<br>__Sources:__ |
 | Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
