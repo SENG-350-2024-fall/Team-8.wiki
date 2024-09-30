@@ -123,6 +123,19 @@ emt --> UC5
 ### Delete Account
 | Title          | Content        |
 |----------------|----------------|
+| Use Case       | UC06 - Delete Account |
+| Description    | The user deletes their account.<br>__Sources: [Project Idea]__|
+| Actors         | Admin **or** Patient as USER |
+| Assumptions    | User is already logged into their account |
+| Steps          | <ol><li>User navigates to their profile</li><li>User clicks ‘Delete Account’</li><li>System asks for confirmation</li><li>User clicks ‘Yes’</li><li>System deletes the account</li></ol> |
+| Variations     | __1#__ Admin can navigate to another user's profile and initiate the process on their behalf |
+| Non-Functional | __Usability:__ Users must be made aware that deleting their account is permanent. <br> __Usability:__ Deleting accounts should be straightforward. <br> __Security:__ Only administrators and patients should be able to delete accounts. |
+| Issues         | Should there be an option to disable the account? |
+
+
+### Change Account Permissions
+| Title          | Content        |
+|----------------|----------------|
 | Use Case       | UC00 - Template|
 | Description    | Description<br>__Sources:__ |
 | Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
