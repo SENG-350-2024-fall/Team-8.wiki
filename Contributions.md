@@ -1,2 +1,3 @@
 # Contributions
-*"Summarize the contributions made by each team member. (Point out the sections / parts that each group member was "most responsible" for.)"*
+
+Victor Mendes: Admin use case Diagram, Admin only use cases and other use cases, editing/proof reading use cases.
