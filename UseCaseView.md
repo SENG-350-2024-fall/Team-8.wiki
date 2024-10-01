@@ -203,7 +203,7 @@ emt --> UC5
 ### Triage
 | Title | Content|
 |------------------|----------------------------------------------------------------|
-| **Use Case** | UC17 - Triage<br>__includes:__ UC23 – Book Appointment <br>__includes:__ UC21 – Dispatch Request <br>__includes:__ UC14 – Request Triage<br>History [Created 09/30/2024] by Reid Williamson]|
+| **Use Case** | UC12 - Triage<br>__includes:__ UC23 – Book Appointment <br>__includes:__ UC21 – Dispatch Request <br>__includes:__ UC14 – Request Triage<br>History [Created 09/30/2024] by Reid Williamson]|
 | **Description**  | The patient can register virtually and undergo a “virtual triage” to determine whether they should visit the ER or follow another course of action (e.g., visiting a GP, taking over-the-counter medication, or contacting the nurse/clinician hotline). |
 | **Actors** | Nurse (Primary) <br> Patient (Primary)                       |
 | **Assumptions**  | The Patient and Nurse have a strong internet connection. <br> The Patient and Nurse are logged in. |
