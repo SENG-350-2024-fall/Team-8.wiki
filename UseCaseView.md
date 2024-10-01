@@ -1,33 +1,31 @@
 # Use Case View
 
+On this page, there are use case diagrams of the Mister ED system as well as use case descriptions for every single use case identified in the use case diagrams.
+
 ## Actors
-Nurses
-
-Doctors
-
-Administrators
-
-EMTs
-
-Patients
-
-Database
+<ul>
+<li>Patients</li>
+<li>Nurses</li>
+<li>Doctors</li>
+<li>EMTs</li>
+<li>Administrators</li>
+</ul>
 
 ## Use Case Diagram
-*"Identify and model the use cases in a use case diagram."*
+Below are the use case diagrams for the main actors of the Mister ED system.
 
-![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/TP1FQm8n4CNl-HJ3tXN_Lug88jxQ8aXx3vjn7PfD93DBMqg_UtUjQw9BRozvl-IzcHMB3bALLYcB1m7n4AWu2XWAc0jvftGkFa2sDYMv33I3Dghnj2iiGlPCB1XWQpBuLW0LOwwvljy4r8AmpdDVEJa_VDqCKyAWnGunIeadNv2x6ECxmrVjaqdgl15-m2xu0rcy-DERMiUwzpKKTXXAOYRl-4BFKdfhIDhVMk2X4xV_Oi4Iwb8jC-ymN9rEFWW8vUzuNSVWffhrZF-0DulRepDG8hCki0L6dSGNBtIWN4iot72ibFfHsa2ljspEKOwY74SvYN8QvKpLQu3--HOUOR70Jq5dUBcCp3n96IGwvZHjcj6W_mVT_QHMjQXA-mi0)
-
-![Doctor Use Case Diagram](https://www.plantuml.com/plantuml/png/TP3RQiCm38Rl_HGYzzq3Z58AQs637GQ5tGRZA8d0jO8jxy3Oky-9ryrPsYlR_q78tpQ8zXAFLbbi1OJ1KzSBDEJH2B5J2a0ROG_LZiUp0XsWcQvAZI7jEejGFL0GzB3VLV2f0690eqFINmZVuDbpInQdxciIwY4BPN3VaCo2c8HpmNlkuCvD4SjTJUw_-HJbr-KeYsqEfiScbkk47sMvk1P29t1BGTX_51_8HjrdOr5yPA6MZ1uPXh-QA-MoTCDEj14un65Wd_StMQj3rfJwKYgJXzLgCmTPFc1zDODt3UirlWkw9cmsnOGJldoaredOnS8SrkoLwcV9N9orv56uYxzlqu1ujDy0)
+![Patient Use Case Diagram](https://www.plantuml.com/plantuml/png/TP7TQkCm48Nlvoc6t6U9u_o4PLco984jf6teJ--5F745jkHA8zfI-kwLOvlQQcAGiUTy6iwSMJiMbdrPG457HZPeLVxCc2bBafNH04AoiJWw25QaUOJ2OTLy0q1D2PqNXADhvPWixhOdfAGCFm0GUyG_AOrlMmWfWuxXyOwaS47UM19CsASUDycGULBqYWThZggWbfWEYLscE2BI8R6bWfWYPZPazYR7Mz-PcFyKhtIhBSuORBF2_ygniU_TABNJppYJgZ9ASqbTBbKLv_9WbSWxdykXTaSldXpZW4dICvvk3AkZag9UQiTDJeOGeRy5erb8ndiVd5dkq0JYXXjlRJtateYifLOGnWim_lbLBmP_ezAoy1avgDf8nkE_jGJXD5GQA7fZqfdxBivwnU7D1OJJGFEBK3AD2gleVnbVIA5-DNsNbtqdILoOm3eOy6Nn1G00)
 
 ![Nurse Use Case Diagram](http://www.plantuml.com/plantuml/png/RP9lxz8m4CUVzrLSU8uH10HZ30WaclY7WFgywOxHiBMplKQ9uRrxwtuiMySplljyUdTSk_Oa7OMo40MU2SY2q_c58DCE5MbhH2NLLUO81wTBwMxmJm18HTR1w5jm7aSWFPZwbxWBKP-I9YyGHb-r9tImtqMZn8oFyjdWKKdFV6iDSI4uXQgoZgBrSpkfdKwLZL8sc8PAfMBxJf4Zvh5Dv9ijd-_pNnh_yEZsh0jidMdVsMUQ1iwRlhF30Wa7rgnlVR4vV0_KulaGVpOjNJmRLP96G_19UxBkrhfldxWdTS4iTAPPidGNa2oGjwiDbVXOObMbI_pXjCnVoXouJFBNjQyagGiSyNT0JwstwdiVhRr2qYrwazTnBduTJOBthve-y0wqKKN8q4UqUaf4l396pRqmmh-49lDzC4l0uW7c7I3YGuLn_TZ77u2dUNpXnF8WJvEyIFAocm_3l4eoxo9-uDnSwvhd2cNn7m00)
 
-![Patient Use Case Diagram](https://www.plantuml.com/plantuml/png/TP7TQkCm48Nlvoc6t6U9u_o4PLco984jf6teJ--5F745jkHA8zfI-kwLOvlQQc8OO-Py7iwSMJiMbdrPG457HZPeLVxCc2bBafNH04AoiJWw25QaUOJ2OTLy0q1D2PqNXADhvPWixhOdfAGCFm0GUyG_AOrlHmWfWuxXyOwaS47UM19CsASUDycGULBqYWThZggWbfWEYLscE2BI8R6bWfWYPZPazYR7Mz-PcFyKhtIhBSuORBF2_ygniU_TAhNJppYJgZ9ASqbTBbKLv_9WbSWxdykXTaSldXpZW4dICvvk3AkZag8-QiTDJeOGeNy5erb8ndiVd5dkq0JYWHjlRRtateYifLOGrWim_lbL7mP_ezAoy1avgDf8nkE_jGIX6YeD5BqnwSnzDsUzvl3F1OHgeFb5A9b6ZLKCf52_cZdBopwJ96vCO4qwysNn1G00)
+![Doctor Use Case Diagram](https://www.plantuml.com/plantuml/png/TP3RQiCm38Rl_HGYzzq3Z58AQs637GQ5tGRZA8d0jO8jxy3Oky-9ryrPsYlR_q78tpQ8zXAFLbbi1OJ1KzSBDEJH2B5J2a0ROG_LZiUp0XsWcQvAZI7jEejGFL0GzB3VLV2f0690eqFINmZVuDbpInQdxciIwY4BPN3VaCo2c8HpmNlkuCvD4SjTJUw_-HJbr-KeYsqEfiScbkk47sMvk1P29t1BGTX_51_8HjrdOr5yPA6MZ1uPXh-QA-MoTCDEj14un65Wd_StMQj3rfJwKYgJXzLgCmTPFc1zDODt3UirlWkw9cmsnOGJldoaredOnS8SrkoLwcV9N9orv56uYxzlqu1ujDy0)
 
 ![EMT Use Case Diagram](https://www.plantuml.com/plantuml/png/TSzBImCn50NWVNx5OLRjee9zk71HAhRWmeAKwZwcr-c5JAAvDpuG_xip4YJus8IJSxuiiXArINFdZQS7XKOaRe-A0oTooZ4OwpGcD9ljle4LKATcc6neFQ7PiYWbRDODtWsGXPoLlh-EBOUl1xUNfp-6cBKiqtgvOth1ZLMceBXYqPZUYflzSll4jYNiIB9NAMnUinqvucV2ckNHgZlszYcJQB6BsdwRY-u-UniS5NLcFWnrYibaENoaojCgByoefsESB37gR-DpqAjIECZGp_xfvt_rg_xCdVy4)
 
+![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/TP1FQm8n4CNl-HJ3tXN_Lug88jxQ8aXx3vjn7PfD93DBMqg_UtUjQw9BRozvl-IzcHMB3bALLYcB1m7n4AWu2XWAc0jvftGkFa2sDYMv33I3Dghnj2iiGlPCB1XWQpBuLW0LOwwvljy4r8AmpdDVEJa_VDqCKyAWnGunIeadNv2x6ECxmrVjaqdgl15-m2xu0rcy-DERMiUwzpKKTXXAOYRl-4BFKdfhIDhVMk2X4xV_Oi4Iwb8jC-ymN9rEFWW8vUzuNSVWffhrZF-0DulRepDG8hCki0L6dSGNBtIWN4iot72ibFfHsa2ljspEKOwY74SvYN8QvKpLQu3--HOUOR70Jq5dUBcCp3n96IGwvZHjcj6W_mVT_QHMjQXA-mi0)
+
 ## Use Case Descriptions
-*"Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)"*
+For all the use cases identified in the use case diagrams, below are all the textual descriptions of each use case. 
 
 ### Create Account
 | Title          | Content        |
