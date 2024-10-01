@@ -8,4 +8,4 @@
 
 __Reid Williamson:__ Preliminary use case diagrams, final nurse use case diagram, nurse use cases (Triage, Book Appointment, etc.), double-checking other use cases.
 
-**Matt Halkovic:** Wrote the system description, Created EMT Use Case Diagram, Wrote and edited use cases related to EMT use cases as well as some general ones like login and create account.
+**Matt Halkovic:** Wrote the system description, created EMT Use Case Diagram, wrote and edited use cases related to EMT use cases as well as some general ones like login and create account.
