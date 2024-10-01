@@ -26,40 +26,8 @@ Database
 
 ![EMT Use Case Diagram](https://www.plantuml.com/plantuml/png/TSzBImCn50NWVNx5OLRjee9zk71HAhRWmeAKwZwcr-c5JAAvDpuG_xip4YJus8IJSxuiiXArINFdZQS7XKOaRe-A0oTooZ4OwpGcD9ljle4LKATcc6neFQ7PiYWbRDODtWsGXPoLlh-EBOUl1xUNfp-6cBKiqtgvOth1ZLMceBXYqPZUYflzSll4jYNiIB9NAMnUinqvucV2ckNHgZlszYcJQB6BsdwRY-u-UniS5NLcFWnrYibaENoaojCgByoefsESB37gR-DpqAjIECZGp_xfvt_rg_xCdVy4)
 
-@startuml
-left to right direction
-actor "EMT" as emt
-rectangle "Mister ED" {
-  usecase "Login" as UC1
-  usecase "Logout" as UC2
-  usecase "View Patient History" as UC3
-  usecase "View Triage Results" as UC4
-  usecase "Receive Dispatch Request" as UC5
-  usecase "Dispatch Ambulance" as UC6
-}
-emt --> UC1
-emt --> UC2
-emt --> UC5
-(UC6) .> (UC5): extends
-(UC3) .> (UC5): extends
-(UC4) .> (UC5): extends
-@enduml
-
-
 ## Use Case Descriptions
 *"Document use cases textually using [this guideline and template](https://www.bredemeyer.com/pdf_files/use_case.pdf). (You should have at least as many use cases as you have group members. Otherwise, your system is likely too simple to get full marks.)"*
-
-### Template
-| Title          | Content        |
-|----------------|----------------|
-| Use Case       | UC00 - Template|
-| Description    | Description<br>__Sources:__ |
-| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
-| Assumptions    | Assumption1<br>Assumption2|
-| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
-| Variations     | __1#__ Variation of Step1|
-| Non-Functional | __Keyword:__ Description|
-| Issues         | Issue1?<br>Issue2?|
 
 ### Create Account
 | Title          | Content        |
