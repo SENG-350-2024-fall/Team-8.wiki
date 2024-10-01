@@ -20,7 +20,7 @@ Below are the use case diagrams for the main actors of the Mister ED system.
 
 ![Doctor Use Case Diagram](https://www.plantuml.com/plantuml/png/TP3RQiCm38Rl_HGYzzq3Z10AQs637GQ5tGRZA8d1jO8jxy3Oky-9owOrtLNYJxziwTj6re7JqIc7FGCJ13kC39qDQDYILmf06wO0rOxcRmKwGhVyAZM7j1ySGlLW8sE0_Qw2JmMG8XeTCt-n-0RFWNhhSEbzpQ2T2f31VMTP1W4pk1Iyfm7k_19nDBJMdnUV4lzKAV5gceCPiKjod7WYwy4rM_GCjtax2XzYWL9enr9ODJuIszuQFJkClsrUOjbqGvwpPpYaQQ9GvZU5jR4mfRwKAkPXisd-YfG7gAz0ohk6kiPtHj_5ff4tdFH9KfG9T2P8dCf3bspy--3QWQYkzjtc2zBHVGC0)
 
-![EMT Use Case Diagram](https://www.plantuml.com/plantuml/png/TO_DIWCn58NtUOfBznLgsob86IfQSA4WekvZvdPw8J-QdA0YlhkXPX6hxaxEzvsGR19qH7PMMTw142ZAk0SD4jb0WbVQ84IQR6_k9wGJiOCg2DgFbkcEopv7xK4VYYWdDZenJIubFMkOVH5USd4EquUBMUiy2h_IhOQm1rr9GeZlrJlzywvpzvIjzeQhDM-jwp2Ahs1n14969SlV3uXX9vOhxrg-7GH7VAK-5JlGTDgNqwp9YoOlczofyXqwEUXdj5xp6zWFgUzBF_-dNttttSzUgKr9sTal)
+![EMT Use Case Diagram](https://www.plantuml.com/plantuml/png/NOqzIyL044Nx-HMNxL_XUw-MY0bO6B1G-t4p9WFx8RkpY8Z_NI8f5hi3vrpkK8sBjHWeoBl1Cegkcs7H8juq9s9lkS1DyxC3LqWqsXMdDGZShDMaO1eTlWbeLJnNWNlCgwQ_mSlzpJ-Hcntct9jNbKyyiQaamuDMo-Nhw2vzDshzOFCRxk9R2voy7DMLVaYYuNIwtLyxFdTywVXAD4XQMWo_)
 
 ![Admin Use Case Diagram](http://www.plantuml.com/plantuml/png/TP1FQm8n4CNl-HJ3tXN_Lug88jxQ8aXx3vjn7PfD93DBMqg_UtUjQw9BRozvl-IzcHMB3bALLYcB1m7n4AWu2XWAc0jvftGkFa2sDYMv33I3Dghnj2iiGlPCB1XWQpBuLW0LOwwvljy4r8AmpdDVEJa_VDqCKyAWnGunIeadNv2x6ECxmrVjaqdgl15-m2xu0rcy-DERMiUwzpKKTXXAOYRl-4BFKdfhIDhVMk2X4xV_Oi4Iwb8jC-ymN9rEFWW8vUzuNSVWffhrZF-0DulRepDG8hCki0L6dSGNBtIWN4iot72ibFfHsa2ljspEKOwY74SvYN8QvKpLQu3--HOUOR70Jq5dUBcCp3n96IGwvZHjcj6W_mVT_QHMjQXA-mi0)
 
@@ -198,11 +198,11 @@ For all the use cases identified in the use case diagrams, below are all the tex
 | Use Case       | UC14 - Dispatch Ambulance |
 | Description    | EMTs respond to the received dispatch request to send an ambulance to the patient in need.<br>__Sources: [Project Idea]__|
 | Actors         | EMT (Primary) |
-| Assumptions    | <ul><li>EMT is logged in</li><li>EMT is available to receive dispatch request</li></ul> |
-| Steps          | <ol><li>Available EMTs receive a dispatch request notification</li><li>EMTs opens dispatch request</li><li>EMTs read the location and notes on the dispatch request</li><li>EMTs click ‘Accept’ button on dispatch request</li><li>Dispatch is marked as "in progress" as EMTs who accepted are made unavailable for further requests</li><li>EMT team departs to address specified in request</li><li>After the request is resolved, an EMT opens dispatch request and presses "Close Request"</li><li>EMTs for that request are made available for future requests</li></ol> |
+| Assumptions    | <ul><li>EMT is logged in</li><li>EMTs are available to receive a dispatch request</li></ul> |
+| Steps          | <ol><li>Available EMT team receives a dispatch request notification</li><li>EMTs opens dispatch request</li><li>EMTs read the location and notes on the dispatch request</li><li>EMTs click ‘Accept’ button on dispatch request</li><li>Dispatch request is marked as "in progress" as EMTs who accepted are made unavailable for further requests</li><li>EMT team departs to address specified in request</li><li>After the request is resolved, an EMT opens dispatch request and presses "Close Request"</li><li>Dispatch request is marked as "resolved" as EMTs for that request are made available for future requests</li></ol> |
 | Variations     | N/A |
 | Non-Functional | __Availability:__ Should have less than 6 minutes downtime per year (99.999% availability) since this is a critical medical system. <br> __Usability:__ Dispatch accept button available directly on the dispatch request screen, with minimal redirection to allow for fast response. |
-| Issues         | Will "unavailable" EMTs still receive requests?<br>Should there be a way to "decline" requests? What about EMTs who are not on call?|
+| Issues         | Will "unavailable" EMTs still receive notifications?<br>Should there be a way to "decline" requests?<br>What about EMTs who are not on call?<br>How will EMTs coordinate requests?|
 
 
 ### Dispatch Request
