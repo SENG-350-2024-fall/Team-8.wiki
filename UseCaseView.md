@@ -201,16 +201,17 @@ emt --> UC5
 
 
 ### Triage
-| Title          | Content        |
-|----------------|----------------|
-| Use Case       | UC00 - Template|
-| Description    | Description<br>__Sources:__ |
-| Actors         | Actor1 (Primary)<br> Actor2 (Secondary)|
-| Assumptions    | Assumption1<br>Assumption2|
-| Steps          | <ol><li>Step1</li><li>Step2</li><li>Step3</li></ol>|
-| Variations     | __1#__ Variation of Step1|
-| Non-Functional | __Keyword:__ Description|
-| Issues         | Issue1?<br>Issue2?|
+| Title | Content|
+|------------------|----------------------------------------------------------------|
+| **Use Case** | UC17 - Triage<br>__includes:__ UC23 – Book Appointment <br>__includes:__ UC21 – Dispatch Request <br>__includes:__ UC14 – Request Triage<br>History [Created 09/30/2024] by Reid Williamson]|
+| **Description**  | The patient can register virtually and undergo a “virtual triage” to determine whether they should visit the ER or follow another course of action (e.g., visiting a GP, taking over-the-counter medication, or contacting the nurse/clinician hotline). |
+| **Actors** | Nurse (Primary) <br> Patient (Primary)                       |
+| **Assumptions**  | The Patient and Nurse have a strong internet connection. <br> The Patient and Nurse are logged in. |
+| **Steps**        | 1. Patient requests a triage <br> 2. Patient moves to the front of the triage queue <br> 3. Nurse contacts next patient in triage queue <br> 4. IF patient responds THEN: <br> &nbsp;&nbsp; 4.1. Nurse removes patient from queue <br> &nbsp;&nbsp; 4.2. Nurse performs a virtual triage on patient <br> &nbsp;&nbsp; 4.3. Nurse recommends a course of action for the patient <br> &nbsp;&nbsp; 4.4. IF patient needs to visit ER THEN: <br> &nbsp;&nbsp;&nbsp;&nbsp; 4.4.1. Book an appointment for the patient with notes on triage results <br> &nbsp;&nbsp;&nbsp;&nbsp; 4.4.2. Update patient history with notes on triage results <br> &nbsp;&nbsp; 4.5. ELSE IF patient needs immediate medical attention THEN: <br> &nbsp;&nbsp;&nbsp;&nbsp; 4.5.1. Send dispatch request with triage results to EMTs <br> 5. ELSE IF patient doesn’t respond for the first time THEN: <br> &nbsp;&nbsp; 5.1. Send patient back 5 places in the queue <br> 6. ELSE: <br> &nbsp;&nbsp; 6.1. Remove patient from queue |
+| **Variations**   | None                                                           |
+| **Non-Functional Requirements** | **Performance:** Updates to patient history and appointment bookings should be completed within 5 seconds. <br> **Reliability:** The system must be available 99.9% of the time. <br> **Reliability:** Any failure in system operation should be resolved within 30 minutes. <br> **Security:** All patient data, including triage results and medical history, must be encrypted during transmission and storage, complying with relevant healthcare regulations (e.g., HIPAA). <br> **Security:** Access to the system should be role-based, allowing only authorized medical personnel to access and modify patient information. |
+| **Issues**       | How does the ED view the virtual ER queue? <br> How does the ED manually place a patient in the ER queue? <br> How would different EDs be connected to this system? <br> How will the triage be performed (video call, phone call)? <br> Is removing the patient from the queue an appropriate response to a missed appointment? <br> How many chances should a patient get to miss their appointment? <br> How long should the nurse wait for a response? |
+
 
 ### View Current Load
 | Title          | Content        |
