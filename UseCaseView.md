@@ -196,13 +196,13 @@ For all the use cases identified in the use case diagrams, below are all the tex
 | Title          | Content        |
 |----------------|----------------|
 | Use Case       | UC14 - Dispatch Ambulance |
-| Description    | EMT responds to the received dispatch request to send an ambulance to the patient in need.<br>__Sources: [Project Idea]__|
-| Actors         | EMT as USER |
-| Assumptions    | <ul><li>User is logged in</li><li>User has received a dispatch request</li><li>User has dispatch request open</li></ul> |
-| Steps          | <ol><li>User selects available ambulance and personnel for dispatch request</li><li>User clicks ‘Dispatch’ button on dispatch request</li><li>Selected EMT team and ambulance departs to address specified in request, and dispatched team and ambulance becomes unavailable for dispatch until they return</li></ol> |
+| Description    | EMTs respond to the received dispatch request to send an ambulance to the patient in need.<br>__Sources: [Project Idea]__|
+| Actors         | EMT (Primary) |
+| Assumptions    | <ul><li>EMT is logged in</li><li>EMT is available to receive dispatch request</li></ul> |
+| Steps          | <ol><li>Available EMTs receive a dispatch request notification</li><li>EMTs opens dispatch request</li><li>EMTs read the location and notes on the dispatch request</li><li>EMTs click ‘Accept’ button on dispatch request</li><li>Dispatch is marked as "in progress" as EMTs who accepted are made unavailable for further requests</li><li>EMT team departs to address specified in request</li><li>After the request is resolved, an EMT opens dispatch request and presses "Close Request"</li><li>EMTs for that request are made available for future requests</li></ol> |
 | Variations     | N/A |
-| Non-Functional | __Availability:__ Should have less than 6 minutes downtime per year (99.999% availability) since this is a critical medical system. <br> __Usability:__ Ambulance and team selection as well as dispatch button available directly on dispatch request screen, with minimal redirection to allow for fast response. |
-| Issues         | N/A |
+| Non-Functional | __Availability:__ Should have less than 6 minutes downtime per year (99.999% availability) since this is a critical medical system. <br> __Usability:__ Dispatch accept button available directly on the dispatch request screen, with minimal redirection to allow for fast response. |
+| Issues         | Will "unavailable" EMTs still receive requests?<br>Should there be a way to "decline" requests? What about EMTs who are not on call?|
 
 
 ### Dispatch Request
