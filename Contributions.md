@@ -6,4 +6,4 @@
 
 **Simran Cheema:** Patient use case diagram, patient use cases, edited and proof-read other use cases, added majority use cases to the wiki.
 
-__Reid Williamson:__ Preliminary use case diagrams, final nurse use case diagram, nurse-exclusive use cases, double-checking other use cases.
+__Reid Williamson:__ Preliminary use case diagrams, final nurse use case diagram, nurse use cases (Triage, Book Appointment, etc.), double-checking other use cases.
