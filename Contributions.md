@@ -7,3 +7,5 @@
 **Simran Cheema:** Patient use case diagram, patient use cases, edited and proof-read other use cases, added majority use cases to the wiki.
 
 __Reid Williamson:__ Preliminary use case diagrams, final nurse use case diagram, nurse use cases (Triage, Book Appointment, etc.), double-checking other use cases.
+
+**Matt Halkovic:** Wrote the system description, Created EMT Use Case Diagram, Wrote and edited use cases related to EMT use cases as well as some general ones like login and create account.
