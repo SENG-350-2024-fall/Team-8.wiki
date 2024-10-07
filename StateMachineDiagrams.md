@@ -1,0 +1,5 @@
+# State Machine Diagrams
+
+## Nurse Diagrams
+This is the state diagram for the nurse when performing a triage.
+![Nurse Triage](http://www.plantuml.com/plantuml/png/RL91JiGm3Bpd5JuZxGVsW7PfEVI607517AB4tRL8dT8uOlazpXAWbNAndF7CQ4RA8ObT94_1cDURDzZjRc7m0KqPrzSBuIVnwS4A8Sl0OuGzFE97nYG962y2yyyDY47XZAQXALQT3U4VtiF096G5mUd1RAzNmVD2zhJ2zl2x7Pt3MH9qBMNjiABtw9I1bR-nhOBQID6UaXPovoglnRf5isfEw29xNICtRUvYV5VeEC-HMAPjQ4Rq2SQyo1aNm8kTY6sn0YjmtrV3Pf4dJAaGNMGNiiTa6e5N_3-iqjI0TMJdr6ZC8NoPHjILmHekJFHRzG7Pbr_p3G00)
