@@ -2,4 +2,4 @@
 
 [State Machine Diagrams](./StateMachineDiagrams)
 
-[Activity Diagram](./"Activity Diagram")
+[Activity Diagram](./ActivityDiagram)
