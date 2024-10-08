@@ -6,6 +6,8 @@
 
 [Activity Diagram](./ActivityDiagram)
 
+[Data Flow Diagrams](./DFD)
+
 [State Machine Diagrams](./StateMachineDiagrams)
 
 [Deployment Model](./Deployment-Model)
