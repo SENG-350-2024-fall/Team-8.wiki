@@ -7,6 +7,9 @@ Feel free to right click the diagrams and open the image in a new tab for better
 ## Log in
 ![Login](https://www.plantuml.com/plantuml/png/VKzBJWCn3Dtx5Bv0EK0Ng8moErYXidSpBaJAf5Li8t5xueOgI2FLAyVlyruEebJLrWmKzLAnpr7ulY99VyAr4LDCLogAR_Lf3eCm1rX8wKJ2VWbZTpHC03UBtNDZxl7TJcjIp9VFL31MNhXeeYpe7T8tARiXpC45OThZ1zTq_jaA1hz5X0btFU35zCiPqP7AObbXuVzSeApuUhCJYv55pfO1sxHGT_6wNlIEzMpWBFodi_98UIooqPQbjnW_FBIRhVaN)
 
+## Create Account
+![Create Account](https://www.plantuml.com/plantuml/png/TPAnKiCm38PtFOL660fx1wu4PsJYU03LLWuVhjEp5A1lJzKu9EdHJ9Rq_R_-9Dw9Kj7Xa82yzWN7vrruEYB9MCAHYaOVZvGLNyj3wsQWTH18QK_2rd7rNAUk0RXOR9xEv1RVXlqXAfBt_P0L0ol591OWVf6okK7hZ7RD5by-s7zYxFvu_ecYCsxshi5DDNzUKVY8eMV1tDSE15uAWP9EaclIqYzY53PDvkyQP0IMPbR_ayIRClOPPV2UHIxSAiQqofJseMPjbNH3IgVHY0Dm4hvwpviEy_QEOkA0TzE0Kc4Afsfm3vm315xzXDsvPrVZ5m00)
+
 ## Support Ticket
 This sequence diagram depicts the sequence of interactions involved in support tickets, from initiation by the user to management by the admin. The admin always starts by viewing a support ticket and can then optionally add more details or mark the ticket as closed. The support system acts as an intermediary between the user, admin, and database by encapsulating the interactions and managing the flow of information among them.
 ![Support Ticket](http://www.plantuml.com/plantuml/png/pP3DRSGW48NlL443QM0FqSQnqW190RCm6ut23uBnHku-u63PI9RFUqF3uvkFTyqCYITd1MWEINvbJ2AM4McAu5cgASQGMCsPqKd8KYbXWE466UNO3dK-3WtnPXnv8If9lhoM_4NguBbSDbRDqGCOAqkf6ghXYpIKeuNva_GFyaT8heFawUQ8_oz7P22RHNi-3cL7me9ShhSDrMeSrWZvWck4Ebx1wCrxy7TA3fY25mRtxuyKkxXOVhpI7eI_RSKczuryQfRHeZuswpxSgxK5o_g-lQsW4Bdt0zCZTvPJDESLzf7p2iyz-mgxYdrWki_rB0hru0VQXjmKdaA-MkxVA2N4jGmdP_y0)
