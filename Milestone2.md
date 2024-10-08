@@ -1,7 +1,11 @@
 [Class Model](./Class-Model)
 
+[Collaboration Diagrams](./CollaborationDiagrams)
+
 [Sequence Diagrams](./SequenceDiagrams)
+
+[Activity Diagram](./ActivityDiagram)
 
 [State Machine Diagrams](./StateMachineDiagrams)
 
-[Activity Diagram](./ActivityDiagram)
+[Deployment Model](./Deployment-Model)
