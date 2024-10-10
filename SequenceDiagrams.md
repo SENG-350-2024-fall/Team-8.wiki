@@ -12,4 +12,4 @@ Feel free to right click the diagrams and open the image in a new tab for better
 
 ## Support Ticket
 This sequence diagram depicts the sequence of interactions involved in support tickets, from initiation by the user to management by the admin. The admin always starts by viewing a support ticket and can then optionally add more details or mark the ticket as closed. The support system acts as an intermediary between the user, admin, and database by encapsulating the interactions and managing the flow of information among them.
-![Support Ticket](https://www.plantuml.com/plantuml/png/lP1DJWGX48Ntd88BU85PcB7jk7I37g06Qap5vYTGZ9dR2u9satGqSJ6xRjxZguyw9eR8sIu2DFieNnD64SeHQGhWMAeSWe-ihedHIaXIAM60uGG9vTm_wlayTSI3iUI4g2HvTr_w1wczun9sLktH1HWhIwbQgkM3D9J20jSNqk_8JpxQ0PBooHAtS4O6MfBer-Ufp8XOa2rU9nIhUVeXe3EFtfqfMc3oJXZS5lTSjlMMj_SrsBDdEfDkgVWAlcTT23-wpEhuXloduF30qN0Kw8PZN_Z0emYO4RdHoS7yQsM_2mtrTQKx6ol_Ey9wyQbBtTArwwnt2bCSorcsooS0)
+![support_ticket](https://github.com/user-attachments/assets/bfaf637b-e98e-4c2f-a9bd-1c6e0ccad976)
