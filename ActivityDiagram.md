@@ -18,3 +18,9 @@ endif
 endif
 end
 @enduml
+
+
+![StateDiagram(Patient)](https://github.com/user-attachments/assets/e1b04575-32b8-42e9-9d94-c26bff0defe5)
+
+(This is my patient state diagram. If we want to use this as reference for the actual activity diagram - Simran)
+
