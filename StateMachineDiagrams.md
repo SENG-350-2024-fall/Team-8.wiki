@@ -2,7 +2,7 @@
 
 ## Nurse Diagrams
 This is the state diagram for the nurse when performing a triage.
-![Nurse Triage](http://www.plantuml.com/plantuml/png/RL91JiGm3Bpd5JuZxGVsW7PfEVI607517AB4tRL8dT8uOlazpXAWbNAndF7CQ4RA8ObT94_1cDURDzZjRc7m0KqPrzSBuIVnwS4A8Sl0OuGzFE97nYG962y2yyyDY47XZAQXALQT3U4VtiF096G5mUd1RAzNmVD2zhJ2zl2x7Pt3MH9qBMNjiABtw9I1bR-nhOBQID6UaXPovoglnRf5isfEw29xNICtRUvYV5VeEC-HMAPjQ4Rq2SQyo1aNm8kTY6sn0YjmtrV3Pf4dJAaGNMGNiiTa6e5N_3-iqjI0TMJdr6ZC8NoPHjILmHekJFHRzG7Pbr_p3G00)
+![Nurse Triage](http://www.plantuml.com/plantuml/png/RP31JiCm343l-GgVaVO3FQ31DYHkq-26E4I9jrcaJebjQVmzRfcWJBr4xTFpSvIrQ6ngVGblT--mMjt3SouOncFwUsqKJyIdVLH2rWuE-6aeAi1uKHX-C123OyDmuq-D7IisPmSKAoeTF16Jd54WkynLICADCyrTLpdTalYcT8OEzdyRDusKKYomgPpzi_9Yvh7M3qSFmr29jVVXMOOHiy3Hcfwn0LvYJnp754I5tNOnE3rE1oyeCegfSYgMKSB2XMV-Bxjg7c0_B2KF7QsKhx1mrLbWZaSJy__fDNAsldm3)
 
 ## Doctor
 This is a state machine diagram for the doctor when using the system. The doctor is initially logged out and, upon logging in, is immediately redirected to the homepage of the system. From there, the doctor can perform various tasks while having the option to return to the homepage at any time. The doctor can log out from the homepage.
