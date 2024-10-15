@@ -12,3 +12,5 @@ _Collaboration diagram for log in process_
 _Collaboration diagram for account creation process_
 
 ![Collaboration diagram for account creation process](https://www.plantuml.com/plantuml/png/bP11Qy8m5CVl-HJ1mr2OXLPFCiHfsHZi88WtBwz9LW9f8k-zAdxxnROMAMDeJsdV__to-tT53CXrvGHRTaPkWdDG10IsmSlSGebGoP-0ybsfK7kM6pJjS8j16I8XG76Sjy-UpEqeWTfNKSH53NYHeqMpRJhMv_vhT4sLjHKgUCRWOWJQuSxWoIhJ1E8dmfFGm500cIiylpl7HBuMehbiEhtYv48UV2hVNW0ndAT5O0xLakgYijnTdXi6wsWyEVXvaYQpFipXkDIMZWukNVHMULUhsBXVcV-ryXrAwxTGcZQL9Ta3u8zeOlIuYl2uAHSxHklBYOXDOg6kVjCf6tPIzpzqN9D13rMFU9L783e7r3sqSHzOmJyzioGTP1zIxvoZVRvkp6T3SqjFMwT31cZz14I8bV6whjml)
+
+## TODO: add log out to collaboration diagram (add it to log in or create a separate one)
