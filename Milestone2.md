@@ -13,3 +13,5 @@
 [State Machine Diagrams](./StateMachineDiagrams)
 
 [Deployment Model](./Deployment-Model)
+
+[Entity Relationship Diagram](./Entity-Relationship-Diagram)
