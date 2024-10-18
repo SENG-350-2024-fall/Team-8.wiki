@@ -1,3 +1,3 @@
-This is a partial class diagram which includes the classes that are relevant for the "Contact Support", "View Support Ticket", and "Close Support Ticket" use cases. We still need to add to this diagram to cover the entire system.
+This is a class diagram that covers the entire system. Each actor in our system is generalized by a common User class and has unique attributes and operations based on their unique interactions with the system.
 
-![class_diagram_v2](https://github.com/user-attachments/assets/e31a84ea-9c0a-4de4-b142-cdb55df2b083)
+![Class Diagram](https://github.com/user-attachments/assets/c5125a4d-0f2a-4647-8e72-cf0ff5bf89c1)
