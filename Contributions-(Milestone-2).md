@@ -2,7 +2,7 @@
 
 **Victor Mendes:** 
 
-**Jacob Arychuk: Created deployment diagram, state machine diagrams for the doctor and account management, sequence diagram for support tickets, and the class diagram.** 
+**Jacob Arychuk:** Created deployment diagram, state machine diagrams for the doctor and account management, sequence diagram for support tickets, and the class diagram. 
 
 **Simran Cheema:** 
 
