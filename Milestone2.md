@@ -15,3 +15,5 @@
 [Deployment Model](./Deployment-Model)
 
 [Entity Relationship Diagram](./Entity-Relationship-Diagram)
+
+[Contributions](./Contributions-(Milestone-2))
