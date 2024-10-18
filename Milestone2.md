@@ -16,4 +16,6 @@
 
 [Entity Relationship Diagram](./Entity-Relationship-Diagram)
 
+[Component Diagram](./Component-Diagram)
+
 [Contributions](./Contributions-(Milestone-2))
