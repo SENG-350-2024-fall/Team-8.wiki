@@ -1,14 +1,10 @@
-# Wiki
-
-- [Home](https://github.com/SENG-350-2024-fall/Team-8/wiki)
-
-## Milestone 1
+# Milestone 1
 
 - [System Description](./SystemDescription)
 - [Use Case View](./UseCaseView)
 - [Contributions](./Contributions)
 
-## Milestone 2
+# Milestone 2
 
 - [Incremental Construction](./Incremental-Contruction)
 - [Class Model](./Class-Model)
