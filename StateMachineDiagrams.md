@@ -17,5 +17,5 @@ This is a state diagram for the Patient when requesting a triage.
 ![Patient](http://www.plantuml.com/plantuml/png/XPA_JWCn38TtFuLdfBu00-eV6BgWKX0CY25AVAr5cXonKyJRat0S3ReYbfFoo_UTxIHpKPCq7pm0F5-yuEmAryuJr0_EocfBRvb4EUmU4fiTuUKOuH30XAZQnXjRadMuovIhj70EDqQPWY87_8hXDtLUV3AisCKqbfiwmqx92dsRan0AUR8gOq7u0OQ9B1CVot9BahtAITkRH89fY64AphwFfnZZB4B5q3rn-iTRnlXQeaNVHmvwA6xpbq3a13NYaOKLRxOmnTlgRRoC1IM7zzbQ4kcoznz_z73DqXkr--6ickjO9LQsnkCg1iVACK33dfixHEMEoM7iS4HFh-QHwRrsBq8YjKjfr6FP5EoDA3O0m9o2go_n4m00)
 
 ## Admin
-This is a state diagram for the Admin performing his main duties.
+This is a state diagram for the Admin performing their main duties.
 ![Admin](https://www.plantuml.com/plantuml/png/SoWkIImgAStDuOhMYbNGrRLJyCZFJGr8J4_bWZ70eex9oVcbUIM-YNb0aTpKl18k316mEjUKp1Ae31SI6xiP2ZWCWTcCR08UjuLbffO7bnOKv1ULX6GcPwUMSA6BeEfMGDLU1bIScPUUavzUp8N4ngV5DxMu6CXsAKfCA-52ug2vqY4rBmKOj000)
