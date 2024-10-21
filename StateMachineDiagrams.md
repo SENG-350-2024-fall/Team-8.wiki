@@ -19,4 +19,10 @@ This state machine diagram shows the transitions and states that are unique to t
 
 ## Admin
 This is a state diagram for the Admin performing their main duties.
+
 ![Admin](https://www.plantuml.com/plantuml/png/SoWkIImgAStDuOhMYbNGrRLJyCZFJGr8J4_bWZ70eex9oVcbUIM-YNb0aTpKl18k316mEjUKp1Ae31SI6xiP2ZWCWTcCR08UjuLbffO7bnOKv1ULX6GcPwUMSA6BeEfMGDLU1bIScPUUavzUp8N4ngV5DxMu6CXsAKfCA-52ug2vqY4rBmKOj000)
+
+## System Diagram (Patient View)
+This is a state diagram of the system from the patient view. As shown in the diagram, all the major functionality pertaining to the patient is represented. 
+
+![StateDiagram(Patient)](https://github.com/user-attachments/assets/e1b04575-32b8-42e9-9d94-c26bff0defe5)
