@@ -8,4 +8,4 @@
 
 **Reid Williamson:** Created most sequence diagrams, updated/proofed all sequence diagrams, created collaboration diagrams, and created nurse state machine diagram.
 
-**Matt Halkovic:** Created EMT state machine diagram and entity relationship diagram. Also setup the react project available in Github which will be used for the development of this application. Created landing, login, create account, and home pages so far for this milestone.
+**Matt Halkovic:** Created EMT state machine diagram and entity relationship diagram. Set up the react project available in Github which will be used for the development of this application. Created landing, login, create account, and home pages so far for this milestone.
