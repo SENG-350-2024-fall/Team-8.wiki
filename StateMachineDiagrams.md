@@ -22,6 +22,10 @@ This is a state diagram for the Admin performing their main duties.
 
 ![Admin](https://www.plantuml.com/plantuml/png/SoWkIImgAStDuOhMYbNGrRLJyCZFJGr8J4_bWZ70eex9oVcbUIM-YNb0aTpKl18k316mEjUKp1Ae31SI6xiP2ZWCWTcCR08UjuLbffO7bnOKv1ULX6GcPwUMSA6BeEfMGDLU1bIScPUUavzUp8N4ngV5DxMu6CXsAKfCA-52ug2vqY4rBmKOj000)
 
+## EMT
+This is a state machine diagram for the EMT and their main states related to dispatch requests and dispatching ambulance.
+(https://www.plantuml.com/plantuml/png/SoWkIImgAStDuOhMYbNGrRLJyCZFJGr8J4_bWZ70eYwPnGM99SaPGQc5fQd59GfM2lu5gNbSQC8e1W3LEEVa5wTYLGGJSynDAir9p4i6gGxBJ2tdmf10DpCeDIMpA3Mv19knO2C24aioK_DAF3ABI_ABAi6ko4pEviAKmkuGGXemGy8f4QWQ21nIyrA08Ga0)
+
 ## System Diagram (Patient View)
 This is a state diagram of the system from the patient view. As shown in the diagram, all the major functionality pertaining to the patient is represented. 
 
