@@ -9,7 +9,8 @@ This is the state diagram for the nurse when performing a triage.
 ![Nurse Triage](http://www.plantuml.com/plantuml/png/RP31JiCm343l-GgVaVO3FQ31DYHkq-26E4I9jrcaJebjQVmzRfcWJBr4xTFpSvIrQ6ngVGblT--mMjt3SouOncFwUsqKJyIdVLH2rWuE-6aeAi1uKHX-C123OyDmuq-D7IisPmSKAoeTF16Jd54WkynLICADCyrTLpdTalYcT8OEzdyRDusKKYomgPpzi_9Yvh7M3qSFmr29jVVXMOOHiy3Hcfwn0LvYJnp754I5tNOnE3rE1oyeCegfSYgMKSB2XMV-Bxjg7c0_B2KF7QsKhx1mrLbWZaSJy__fDNAsldm3)
 
 ## Patient
-This is a state diagram for the Patient when requesting a triage.
+This is a state diagram for the Patient when requesting a triage. From the homepage, the patient selects the 'Request Triage' button which triggers the flow of events being showcased in diagram. Depending on the state of the patient, the triage can result in booking an appointment for a triage visit, or a dispatch request being sent out for the more extreme cases. Once the triage is over, the patient can review their assessment.
+
 ![Patient](http://www.plantuml.com/plantuml/png/XPA_JWCn38TtFuLdfBu00-eV6BgWKX0CY25AVAr5cXonKyJRat0S3ReYbfFoo_UTxIHpKPCq7pm0F5-yuEmAryuJr0_EocfBRvb4EUmU4fiTuUKOuH30XAZQnXjRadMuovIhj70EDqQPWY87_8hXDtLUV3AisCKqbfiwmqx92dsRan0AUR8gOq7u0OQ9B1CVot9BahtAITkRH89fY64AphwFfnZZB4B5q3rn-iTRnlXQeaNVHmvwA6xpbq3a13NYaOKLRxOmnTlgRRoC1IM7zzbQ4kcoznz_z73DqXkr--6ickjO9LQsnkCg1iVACK33dfixHEMEoM7iS4HFh-QHwRrsBq8YjKjfr6FP5EoDA3O0m9o2go_n4m00)
 
 ## Doctor 
