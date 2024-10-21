@@ -6,6 +6,6 @@
 
 **Simran Cheema:** Created all DFD diagrams, a state machine diagram for the patient, a Component Diagram, and worked on milestone goals/accomplishments in the Incremental Construction page.
 
-**Reid Williamson:** 
+**Reid Williamson:** Created most sequence diagrams, updated/proofed all sequence diagrams, created collaboration diagrams, and created nurse state machine diagram.
 
 **Matt Halkovic:**
