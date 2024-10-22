@@ -7,6 +7,13 @@
     - Outline how we plan to test whether the quality attribute objective is met
 - Implement with code
 
+Chosen tactics:
+- Exception handling
+- Exception detection
+- Timestamp
+- Heartbeat
+- Exception prevention
+
 ## Design Patterns
 - Identify and plan at least **five** design patterns
     - Describe each design pattern in general and how they manifest in our design/system
