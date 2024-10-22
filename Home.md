@@ -2,5 +2,5 @@
 
 - [Milestone 1: System Description, Use Case View, Contributions](./Milestone1)
 - [Milestone 2](./Milestone2)
-- Milestone 3 (Coming Soon)
+- [Milestone 3](./Milestone-3)
 - Milestone 4 (Coming Soon)
