@@ -37,10 +37,13 @@ Chosen Patterns:
 - Chain of Responsibility for Account Creation Validation
 - Decorator Pattern for Account Creation User Type
 - Factory Method for the Triage Requests
+    - Create Triage objects
 - Decorator Pattern for Triage Results (Dispatch Request, Book Appointment, etc)
 - Notification classes setup for all different notification types
 - A Profile Page for all users
 - A Notification Button showing all notifications
 - Different Homepages for each user type
 - A Schedule page for Nurses and Doctors, where they see the current day schedule
-- 
+    - Would need the a database setup for appointment bookings
+- Have a queue for the Triage requests
+- Have Nurses interact with the Triage Queue
