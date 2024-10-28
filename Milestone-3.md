@@ -20,7 +20,7 @@ Chosen tactics:
 - Implement with code
 
 Chosen Patterns:
-- Singleton (Database API)
+- **[DONE by Jacob]** Singleton (Database API)
 - Factory (account creation & triage requests)
 - State (EMT state, state ticket support ticket)
 - Decorator (account creation & triage requests)
