@@ -31,8 +31,8 @@ Chosen Patterns:
     - Include rationale for changes
 
 ## Programming Tasks
-- Get JSON Server set up for a fake backend (Jacob)
-    - Include the Single Design Pattern (Jacob)
+- Get JSON Server set up for a fake backend **(Jacob)**
+    - Include the Single Design Pattern **(Jacob)**
 - Factory Method for the account creation
 - Chain of Responsibility for Account Creation Validation
 - Decorator Pattern for Account Creation User Type
