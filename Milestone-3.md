@@ -36,6 +36,18 @@ Chosen Patterns:
 - Factory Method for the account creation **(Simran)**
 - Chain of Responsibility for Account Creation Validation **(Simran)**
 - Decorator Pattern for Account Creation User Type **(Simran)**
+- Profile Page (Information saved in Database)
+- Support Ticket (Common View)
+    - Add Ticket Endpoint in db and store ticket information
+- Support Ticket (Admin View)
+    - View list of Tickets in db and be able to Complete
+    - Incorporate the State Machine
+- Triage Page (Patient)
+- Triage Page (Nurse)
+- Notification Page (Common View)
+
+
+## Programming Tasks (Moved to Next Milestone)
 - Factory Method for the Triage Requests
     - Create Triage objects
 - Decorator Pattern for Triage Results (Dispatch Request, Book Appointment, etc)
