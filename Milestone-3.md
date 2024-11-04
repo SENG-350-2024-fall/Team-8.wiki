@@ -30,12 +30,31 @@ Chosen tactics:
     - Describe each design pattern in general and how they manifest in our design/system
 - Implement with code
 
-Chosen Patterns:
-- **[DONE by Jacob]** Singleton (Database API)
-- Factory (account creation & triage requests)
-- State (EMT state, state ticket support ticket)
-- Decorator (account creation & triage requests)
-- Chain of Responsibility (account creation)
+### Singleton Class
+Ensures a class has only one instance and provides a global access point to it. It is useful for centralized management of resources or configurations.
+
+- Manifestation in System: Database API
+
+### State Machine
+Manages an object’s behaviour based on its current state. It allows the object to change behaviour dynamically as its state changes.
+
+- Manifestation in System: Tickets and EMT
+
+### Factory Method
+Defines an interface for creating objects but lets sub-classes decide which class to instantiate, promoting flexibility in object creation.
+
+- Manifestation in System: Account Creation
+
+### Decorator Pattern
+Allows behaviour to be added to individual objects dynamically without affecting other objects of the same class, enhancing flexibility and modularity.
+
+- Manifestation in System: Account Creation
+
+### Chain of Responsibility
+Passes a request along a chain of handlers until one handles it, enabling different parts of a system to handle requests independently and flexibly.
+
+- Manifestation in System: Account Creation
+
 
 ## Updated UML Diagrams & System Description
 - Update all the previous UML diagrams and the system description according to feasibility and changed requirements
