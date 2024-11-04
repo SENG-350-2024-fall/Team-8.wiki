@@ -8,11 +8,6 @@
 - Implement with code
 
 Chosen tactics:
-- Exception handling
-- Exception detection
-- Timestamp
-- Heartbeat
-- Exception prevention
 
 ### Exception handling
 - Manifestation in Design:
