@@ -1,6 +1,6 @@
 # TO DO:
 
-### Architecture Tactics - Availability
+## Architecture Tactics - Availability
 - Checklist
 - List of at least **five** selected tactics
     - Describe how the tactic is manifested in our design
@@ -13,6 +13,17 @@ Chosen tactics:
 - Timestamp
 - Heartbeat
 - Exception prevention
+
+# Exception handling
+
+# Exception detection
+
+# Timestamp
+
+# Heartbeat
+
+# Exception prevention
+
 
 ## Design Patterns
 - Identify and plan at least **five** design patterns
