@@ -15,14 +15,19 @@ Chosen tactics:
 - Exception prevention
 
 ### Exception handling
+- Manifestation in Design:
 
 ### Exception detection
+- Manifestation in Design:
 
 ### Timestamp
+- Manifestation in Design:
 
 ### Heartbeat
+- Manifestation in Design:
 
 ### Exception prevention
+-Manifestation in Design:
 
 
 ## Design Patterns
