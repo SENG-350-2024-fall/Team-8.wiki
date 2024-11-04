@@ -14,15 +14,15 @@ Chosen tactics:
 - Heartbeat
 - Exception prevention
 
-# Exception handling
+### Exception handling
 
-# Exception detection
+### Exception detection
 
-# Timestamp
+### Timestamp
 
-# Heartbeat
+### Heartbeat
 
-# Exception prevention
+### Exception prevention
 
 
 ## Design Patterns
