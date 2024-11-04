@@ -27,7 +27,7 @@ Chosen tactics:
 - Manifestation in Design:
 
 ### Exception prevention
--Manifestation in Design:
+- Manifestation in Design:
 
 
 ## Design Patterns
