@@ -10,10 +10,12 @@
 Chosen tactics:
 
 ### Exception handling
-- Manifestation in Design:
+- Manifestation in Design: There are a lot of places where errors are handled within our project. For example, when getting the next ticket for a triage, our code uses an API to communicate with an external queue system. If the queue cannot be accessed, whether because it is down or the fetch call fails, it will throw an error. So, within the nurse triage code, any time the queue is accessed, there is a try/catch block around it to handle this situation. If the error is caught, we tell the user that their request has failed and to try again. More importantly, any code logic that assumes the request succeeded can be skipped to prevent further errors from being thrown.
+
+- Testing Quality Attribute: Unit tests can help detect whether our code handles errors correctly. By mocking an error response from places that are expected to throw errors, we can test that our classes handle them correctly and return a suitable output.
 
 ### Exception detection
-- Manifestation in Design:
+- Manifestation in Design: 
 
 ### Timestamp
 - Manifestation in Design:
