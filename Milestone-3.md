@@ -18,7 +18,9 @@ Chosen tactics:
 - **Manifestation in Design**: 
 
 ### Timestamp
-- **Manifestation in Design**:
+- **Manifestation in Design**: Timestamp is manifested in our design through the use of logs. The code contains a logging function that records errors and events during operation such as when creating new accounts. Each log entry contains information regarding errors, warnings and other messages as well as the time it was generated.
+
+- **Testing Quality Attribute**: The timestamps are tested by performing a series of actions during system usage and making sure that a correct log entry is generated when required.
 
 ### Heartbeat
 - **Manifestation in Design**:
