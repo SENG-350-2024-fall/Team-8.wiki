@@ -28,4 +28,4 @@ Chosen tactics:
 ### Exception prevention
 - **Manifestation in Design**: Exception prevention has been used in a few places in our design, especially where user input is required. Mainly, for our create account functionality, there was a chain of responsibility validation checker in place before attempting to create an account. This check ensured that no account would get created with incomplete information or information that doesn't meet our requirements. This overall prevents errors that a user may encounter.
 
-- **Testing Quality Attribute**: The exception prevention was tested by doing manual testing on the Create Account screen to make sure that the constraints were properly defined for user input.
+- **Testing Quality Attribute**: The exception prevention was tested by doing manual testing on the user inputs to make sure that the constraints were properly defined.
