@@ -16,10 +16,10 @@
     - Incorporate the State Machine
 - Triage Page (Patient)
 - Triage Page (Nurse)
-- Notification Page (Common View)
 
 
 ## Programming Tasks (Moved to Next Milestone)
+- Notification Page (Common View)
 - Factory Method for the Triage Requests
     - Create Triage objects
 - Decorator Pattern for Triage Results (Dispatch Request, Book Appointment, etc)
