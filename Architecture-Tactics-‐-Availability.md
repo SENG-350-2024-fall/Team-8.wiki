@@ -1,11 +1,4 @@
 ## Architecture Tactics - Availability
-- Checklist
-- List of at least **five** selected tactics
-    - Describe how the tactic is manifested in our design
-    - Outline how we plan to test whether the quality attribute objective is met
-- Implement with code
-
-Chosen tactics:
 
 ### Exception handling
 - **Manifestation in Design**: There are a lot of places where errors are handled within our project. For example, when getting the next ticket for a triage, our code uses an API to communicate with an external queue system. If the queue cannot be accessed, whether because it is down or the fetch call fails, it will throw an error. So, within the nurse triage code, any time the queue is accessed, there is a try/catch block around it to handle this situation. If the error is caught, we tell the user that their request has failed and to try again. As a part of the error handling, any code logic that assumes the request succeeded is skipped to prevent further errors from being thrown.
