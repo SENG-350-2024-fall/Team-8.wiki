@@ -20,4 +20,5 @@
 
 # Milestone 3
 - [Milestone 3](./Milestone-3)
+- [Design Patterns](./Design-Patterns)
 - [Contributions](./Contributions-(Milestone-3))
