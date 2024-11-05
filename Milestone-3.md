@@ -33,7 +33,7 @@ Chosen tactics:
 ### Singleton Class
 Ensures a class has only one instance and provides a global access point to it. It is useful for centralized management of resources or configurations.
 
-- Manifestation in System: Database API
+- Manifestation in System: To interface with the databases, we have created APIs (called clients) that allow an easy way to do database calls. However, there should only ever be a single client to interface with its respective database. So, we used the singleton class to centralize the way database calls are done; through a single, global API for each database.
 
 ### State Machine
 Manages an object’s behaviour based on its current state. It allows the object to change behaviour dynamically as its state changes.
