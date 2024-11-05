@@ -17,3 +17,7 @@
 - [Entity Relationship Diagram](./Entity-Relationship-Diagram)
 - [Component Diagram](./Component-Diagram)
 - [Contributions](./Contributions-(Milestone-2))
+
+# Milestone 3
+
+- [Contributions](./Contributions-(Milestone-3))
