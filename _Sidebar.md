@@ -19,5 +19,5 @@
 - [Contributions](./Contributions-(Milestone-2))
 
 # Milestone 3
-
+- [Milestone 3](./Milestone-3)
 - [Contributions](./Contributions-(Milestone-3))
