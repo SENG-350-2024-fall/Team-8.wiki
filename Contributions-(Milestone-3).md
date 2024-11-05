@@ -8,4 +8,4 @@
 
 **Reid Williamson:** 
 
-**Matt Halkovic:** 
+**Matt Halkovic:** Worked on EMT homepage and EMT state machine design pattern, implementing availability state and database client for live updates of EMT availability to the json server database. Writeup contributions for part of state machine and for exception detection tactic used in the debugging of availability state database client.
