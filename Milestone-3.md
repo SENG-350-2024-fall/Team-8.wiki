@@ -15,7 +15,9 @@ Chosen tactics:
 - **Testing Quality Attribute**: Unit tests can help detect whether our code handles errors correctly. By mocking an error response from places that are expected to throw errors, we can test that our classes handle them correctly and return a suitable output.
 
 ### Exception detection
-- **Manifestation in Design**: 
+- **Manifestation in Design**: One example of exception detection tactic used in this milestone came with debugging the database client which updates the availability state of the EMTs. The new database client was successfully making EMTs enter available state on login, but failing to place them in unavailable state on logout. In order to find the source of the bug, we forced the handling function to wait for the response from the database and output it. This allowed us to find the exception/error being thrown and fix the bug. We were missing a key piece of data in local storage (user id), which would always result in a 404 error. This issue was resolved and the system works as intended.
+
+- **Testing Quality Attribute**: Looking for error responses and exceptions like the example above is good practice when trying to find the source of a bug or just throughout code as it is being built. It is impossible to foresee every possible exception but it is good to check areas that are suspect.
 
 ### Timestamp
 - **Manifestation in Design**: Timestamp is manifested in our design through the use of logs. The code contains a logging function that records errors and events during operation such as when creating new accounts. Each log entry contains information regarding errors, warnings and other messages as well as the time it was generated.
