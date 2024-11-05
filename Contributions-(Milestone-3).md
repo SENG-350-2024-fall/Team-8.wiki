@@ -6,6 +6,6 @@
 
 **Simran Cheema:** Worked on the Factory Method, Chain of Responsibility, and Decorator Pattern for the Create Account Functionality and did the State Machine Design Pattern for the Support Tickets. Also setup the Support Ticket view/functionality for both users and admins. Lastly, I reviewed pull requests and wrote a few of the design patterns/availability tactics on the wiki.
 
-**Reid Williamson:** 
+**Reid Williamson:** Created the logging classes, database, and tests. Created the nurse perform triage page. Created a queue for each requested triage, hosted on a node server. Created an API for adding/shifting to the queue.
 
 **Matt Halkovic:** Worked on EMT homepage and EMT state machine design pattern, implementing availability state and database client for live updates of EMT availability to the json server database. Writeup contributions for part of state machine and for exception detection tactic used in the debugging of availability state database client.
