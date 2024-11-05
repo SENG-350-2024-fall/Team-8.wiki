@@ -22,10 +22,12 @@ Chosen tactics:
 
 - **Testing Quality Attribute**: The timestamps are tested by performing a series of actions during system usage and making sure that a correct log entry is generated when required.
 
-### Heartbeat
-- **Manifestation in Design**:
+### Sanity Checking
+- **Manifestation in Design**: Sanity checking is implemented throughout our system in various user input scenarios, such as creating an account, logging in, and requesting a triage. Each time user input is required, we perform basic checks to ensure that inputs are not null and contain valid values. These checks help verify that essential conditions are met before proceeding with further processing, thereby allowing us to maintain operational flow and enhance overall stability.
+
+- **Testing Quality Attribute**: Sanity checking is tested by performing unit tests to test scenarios where the user inputs are null or in an invalid format.
 
 ### Exception prevention
-- **Manifestation in Design**: Exception prevention has been used in a few places in our design, especially where user input is required. Mainly, for our create account functionality, there was a chain of responsibility validation checker in place before attempting to create an account. This check ensured that no account would get created with incomplete information or information that doesn't meet our requirements. This overall prevents errors that a user may encounter.
+- **Manifestation in Design**: Exception prevention is utilized in several areas of our design, particularly in user input scenarios. For instance, in our account creation functionality, we implement a chain of responsibility validation checker to verify that all required information is complete and meets our predefined criteria. This validation process ensures that no accounts are created with incomplete or invalid information, which ultimatly minimizes potential errors that users may encounter.
 
-- **Testing Quality Attribute**: The exception prevention was tested by doing manual testing on the user inputs to make sure that the constraints were properly defined.
+- **Testing Quality Attribute**: The exception prevention is tested by doing manual testing on the user inputs to make sure that the constraints were properly defined.
