@@ -1,5 +1,3 @@
-# TO DO:
-
 ## Architecture Tactics - Availability
 - Checklist
 - List of at least **five** selected tactics
