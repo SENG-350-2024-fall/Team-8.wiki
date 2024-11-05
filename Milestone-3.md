@@ -28,9 +28,6 @@ Chosen tactics:
 
 
 ## Design Patterns
-- Identify and plan at least **five** design patterns
-    - Describe each design pattern in general and how they manifest in our design/system
-- Implement with code
 
 ### Singleton Class
 Ensures a class has only one instance and provides a global access point to it. It is useful for centralized management of resources or configurations.
