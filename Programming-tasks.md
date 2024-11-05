@@ -1,7 +1,3 @@
-## Updated UML Diagrams & System Description
-- Update all the previous UML diagrams and the system description according to feasibility and changed requirements
-    - Include rationale for changes
-
 ## Programming Tasks
 - Get JSON Server set up for a fake backend **(Jacob)**
     - Include the Single Design Pattern **(Jacob)**
