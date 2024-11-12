@@ -26,6 +26,6 @@
 
 # Milestone 4
 - [Architecture Documentation Package](./Architecture-Documentation-Package)
-- [New & Updated Diagrams](./Design-Pattern-Class-Diagrams)
+- [New & Updated Diagrams](./New-&-Updated-Diagrams)
 - [Implementation Goals](./Implementation-Goals)
 - [Contributions](./Contributions-(Milestone-4))
