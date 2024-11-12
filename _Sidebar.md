@@ -23,3 +23,10 @@
 - [Design Patterns](./Design-Patterns)
 - [Contributions](./Contributions-(Milestone-3))
 - [Programming tasks](./Programming-tasks)
+
+# Milestone 4
+- [Architecture Documentation Package](./Architecture-Documentation-Package)
+- [Architecture Documentation Package - Review](./Architecture-Documentation-Package---Review)
+- [New & Updated Diagrams](./Design-Pattern-Class-Diagrams)
+- [Implementation Goals](./Implementation-Goals)
+- [Contributions](./Contributions-(Milestone-4))
