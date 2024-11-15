@@ -1,5 +1,5 @@
 ---
-Note: This template is from [Software Architecture Documentation Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Documentation+Roadmap+and+Overview) and is used in [The Java Pet Store SAD](https://wiki.sei.cmu.edu/confluence/display/SAD/PetStore+DocumentRoadmap). Alternatively, we could follow what [Adventure Builder](https://wiki.sei.cmu.edu/confluence/display/SAD/AdventureBuilder+Documentation+Roadmap) does and use the following sections instead:
+NOTE: This template is from [Software Architecture Documentation Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Documentation+Roadmap+and+Overview) and is used in [The Java Pet Store SAD](https://wiki.sei.cmu.edu/confluence/display/SAD/PetStore+DocumentRoadmap). Alternatively, we could follow what [Adventure Builder](https://wiki.sei.cmu.edu/confluence/display/SAD/AdventureBuilder+Documentation+Roadmap) does and use the following sections instead:
 - Scope and summary
 - How the documentation is organized
 - View overview
