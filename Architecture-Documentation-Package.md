@@ -13,9 +13,9 @@ TO DO:
 #### *Content Owner:* \<Insert Name\>
 <br><br>
 ### Sections
-1. [Documentation Roadmap and Overview](./Architecture-Documentation-Package/Documentation-Roadmap-Overview)
-2. [Architecture Background](./Architecture-Documentation-Package/Architecture-Background)
+1. [Documentation Roadmap and Overview](./Documentation-Roadmap-and-Overview)
+2. [Architecture Background](./Architecture-Background)
 3. [Views](./Architecture-Documentation-Package/Views)
-4. [Mapping Between Views](./Architecture-Documentation-Package/Mapping-Between-Views)
-5. [Referenced Materials](./Architecture-Documentation-Package/Referenced-Materials)
-6. [Glossary and Acronyms](./Architecture-Documentation-Package/Glossary-Acronyms)
+4. [Mapping Between Views](./Mapping-Between-Views)
+5. [Referenced Materials](./Referenced-Materials)
+6. [Glossary and Acronyms](./Glossary-and-Acronyms)
