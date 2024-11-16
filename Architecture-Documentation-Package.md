@@ -20,7 +20,7 @@ NOTE: This template is from [Software Architecture Documentation Template](https
 ### Sections
 1. [Documentation Roadmap and Overview](./Documentation-Roadmap-and-Overview)
 2. [Architecture Background](./Architecture-Background)
-3. [Views](./Architecture-Documentation-Package/Views)
+3. [Views](./Views)
 4. [Mapping Between Views](./Mapping-Between-Views)
 5. [Referenced Materials](./Referenced-Materials)
 6. [Glossary and Acronyms](./Glossary-and-Acronyms)
