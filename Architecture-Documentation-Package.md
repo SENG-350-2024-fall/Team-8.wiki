@@ -8,7 +8,7 @@ TO DO:
 ---
 
 ---
-NOTE: This template is from [Software Architecture Documentation Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template). Alternatively, we could restructure our document to match [The Java Pet Store](https://wiki.sei.cmu.edu/confluence/display/SAD/The+Java+Pet+Store+SAD) or [Adventure Builder](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280205).
+NOTE: This template is from [Software Architecture Documentation Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template). Alternatively, we could restructure our document to match [The Java Pet Store](https://wiki.sei.cmu.edu/confluence/display/SAD/The+Java+Pet+Store+SAD) or [Adventure Builder](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280205) a little more closely because they are slightly different from the template.
 
 ---
 
