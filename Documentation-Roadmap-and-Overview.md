@@ -33,7 +33,7 @@ This SAD is organized into the following seven sections:
 - [Views](./Views) and [Mapping Between Views](./Mapping-Between-Views) specify the software architecture.
 - [Referenced Materials](./Referenced-Materials) and [Glossary and Acronyms](./Glossary-and-Acronyms) provide reference information. [Referenced Materials](./Referenced-Materials) provides look-up information for documents that are cited elsewhere in this SAD. [Glossary and Acronyms](./Glossary-and-Acronyms) is an index of architectural elements and relations giving their definition, and where each is used in this SAD.
 
-## How a View Is Documented (not used in [The Java Pet Store SAD](https://wiki.sei.cmu.edu/confluence/display/SAD/PetStore+DocumentRoadmap))
+## How a View Is Documented (not used in [The Java Pet Store](https://wiki.sei.cmu.edu/confluence/display/SAD/PetStore+DocumentRoadmap))
 1. Primary Presentation
 - Is usually graphical
 - Should include a key that explains the notation
