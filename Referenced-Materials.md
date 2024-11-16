@@ -1,5 +1,8 @@
+---
 NOTE: This is from [Software Architecture Documentation Template
 ](https://wiki.sei.cmu.edu/confluence/display/SAD/Referenced+Materials).
+
+---
 
 # Referenced Materials
 
