@@ -26,12 +26,12 @@
 
 ## Variability Guide
 
-- Points where system can be parameterized or reconfigured. Examples:
-  - Number of instances in a pool
-  - Support for plug-ins or add-ons
-  - Support for different versions of OS, database server or runtime environment
-- Maybe the view is a reference architecture
-  - Provide guidelines to instantiate it
+The following variability points highlight where the system can be parameterized and reconfigured to ensure the architecture remains adaptable to evolving demands while ensuring availability, security, modifiability, and usability.
+
+- Application Server can be scaled by deploying multiple instances of its components (e.g., Triage System, Messaging System) to ensure high availability as demand grows
+- The authorization rules used by Patient Data Service can be reconfigured dynamically via an administrative interface to meet changing security policies
+- Web Application can be built and deployed using different configurations to support various environments (e.g., development, staging, production) using `.env` files or build scripts
+- Messaging Service and Notification System can integrate with third-party messaging platforms to enhance convenience and improve usability by allowing users to leverage familiar tools
 
 ## Other Information
 
