@@ -16,6 +16,6 @@ NOTE: We are told to have module, C&C, and allocation views. [Software Architect
 ...
 
 ### Allocation Views
-[Allocation View 1 (Update Name Later)](./Allocation-View-1)<br>
+[Deployment View](./Deployment-View) **(Jacob)**<br>
 [Allocation View 2 (Update Name Later)](./Allocation-View-2)<br>
 ...
