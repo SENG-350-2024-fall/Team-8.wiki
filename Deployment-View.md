@@ -2,15 +2,7 @@
 
 ## Primary Presentation
 
-- Is usually graphical
-- Should include a key that explains the notation
-- Shows elements and relations among them
-- Shows the information you want to convey about the view first
-- Should identify elements that are external to scope of the view
-- If external entities are not clearly marked in the diagram, consider adding a context diagram
-
-![deployment_diagram_v2](https://github.com/user-attachments/assets/de250540-4309-4a10-94bc-2e615c50e5bf)
-
+![deployment_diagram_v2](https://github.com/user-attachments/assets/04b389a8-bfc5-4c67-91f7-5f0e91f6029b)
 
 ## Element Catalog
 
