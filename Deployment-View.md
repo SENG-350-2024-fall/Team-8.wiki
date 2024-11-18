@@ -6,10 +6,23 @@
 
 ## Element Catalog
 
-- Explains elements depicted in primary presentation and their properties
-- Is usually a table with element name and textual description
-- May contain interface documentation
-- May contain behavior documentation
+| Element Name | Description |
+|------------|-----------|
+| User Devices | A node that represents end-user devices (laptops, desktops, mobile phones) that access the system via the Web Browser. |
+| Web Browser | The primary interface that allows users to interact with the Web Application via HTTPS. |
+| Web Server | A node that hosts and serves the static application files (HTML, CSS, JavaScript) to User Devices. Acts as the entry point for all user requests and routes them to appropriate backend systems.
+| Web Application | React-based frontend application served from the Web Server. |
+| Application Server | A node that hosts multiple backend components responsible for executing business logic, managing processes, and handling data flow between the Web Application and the Database Server. |
+| Triage System | Handles logic related to managing the queue of triage requests. Communicates with the Database Server to retrieve, store, or update triage records. |
+| Booking System | Handles the booking of appointments. |
+| Support System | Handles the management of support tickets. Communicates with the Database Server to create or update the status of tickets. |
+| Messaging System | Handles user messaging functionality, allowing admins to send messages to other users. |
+| Auth Service | Responsible for user authentication and authorization. Manages login, session handling, and permissions. Communicates with the Database Server to verify user credentials. |
+| Notification System | Manages the creation and delivery of in-app notifications. |
+| Log System | Logs application events. Provides a centralized location to store and manage logs for troubleshooting and monitoring. |
+| Patient Data Service | Ensures secure access to patient records by enforcing authorization rules. Used for retrieving triage records and displaying patient history. |
+| Database Server | Hosts the relational database management system (RDBMS) that stores all persistent data for the application. This includes account information, triage records, hospital details, logs, and appointments. |
+| RDBMS | A relational database, such as MySQL, used for structured data storage. Communicates with all backend services via SSL/TLS. |
 
 ## Variability Guide
 
