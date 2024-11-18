@@ -35,10 +35,24 @@ The following variability points highlight where the system can be parameterized
 
 ## Other Information
 
-- Description and rationale for important design decisions (including relevant rejected alternatives)
-- Results of analysis, prototypes and experiments
-- Context diagram
+The following list outlines the description and rationale for important design decisions, including relevant rejected alternatives.
+
+**1. Use of HTTPS for Communication**
+- **Decision:** HTTPS is used between User Devices, Web Server, and Application Server to ensure encrypted communication.
+- **Rationale:** This enhances security by encrypting data in transit, ensuring the confidentiality and integrity of protected health information (PHI). The alternative of using HTTP was rejected because it does not provide encryption, leaving PHI vulnerable to interception and unauthorized access.
+
+**2. React-Based Web Application**
+- **Decision:** The system interface was designed as a web application built with React.
+- **Rationale:** A web application ensures broad accessibility and compatibility across various devices. The alternative of a native mobile app was rejected due to its limited device compatibility and the need for separate development efforts for different platforms.
+
+**3. Relational Database Management System (RDBMS)**
+- **Decision:** A relational database is used for structured data storage.
+- **Rationale:** The application data (e.g., account information, triage records, hospital information, logs, and appointments) is highly structured and relies on relationships between entities. Relational database management systems offer robust support for maintaining these relationships through features like foreign keys and transactions, making them ideal for ensuring the integrity and consistency of PHI.
+
+**4. SSL/TLS for Backend Communication**
+- **Decision:** SSL/TLS is used for secure communication between Application Server and Database Server.
+- **Rationale:** This contributes to the security of the system by encrypting data in transit, protecting the confidentiality and integrity of PHI. The alternative of using unencrypted communication was rejected because it poses security vulnerabilities that could compromise the entire system.
 
 ## Related Views
 
-- Relation (Parent, Refinement, Common elements, etc). Name of view and a link to it.
+NOTE: May need to update this section once the rest of the views are created.
