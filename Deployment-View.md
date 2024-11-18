@@ -9,7 +9,8 @@
 - Should identify elements that are external to scope of the view
 - If external entities are not clearly marked in the diagram, consider adding a context diagram
 
-![deployment_diagram_v1](https://github.com/user-attachments/assets/8a562f57-33aa-414d-a37f-37449ab9a9bd)
+![deployment_diagram_v2](https://github.com/user-attachments/assets/de250540-4309-4a10-94bc-2e615c50e5bf)
+
 
 ## Element Catalog
 
