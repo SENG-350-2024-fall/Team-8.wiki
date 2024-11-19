@@ -86,12 +86,12 @@ The Account System subsystem showcases the process of creating accounts and gett
 
 ## Variability Guide
 
-- Points where system can be parameterized or reconfigured. Examples:
-  - Number of instances in a pool
-  - Support for plug-ins or add-ons
-  - Support for different versions of OS, database server or runtime environment
-- Maybe the view is a reference architecture
-  - Provide guidelines to instantiate it
+The following variability points highlight where the system can be parameterized and reconfigured to ensure the architecture remains adaptable to evolving demands while ensuring availability, security, modifiability, and usability.
+
+- The Triage Service subsystem can be built to support multiple different triage protocols to support different triage standards and ensure that any changes to standards are easily reconfigured.
+- The role-based access control of users can be reconfigured dynamically via an admin panel to changes in policies.
+- The Appointment Service subsystem can be integrated with external calendars via calendar APIs to improve usability and availability for users comfortable using other tools.
+- The system can be built to support multiple languages for UI and triage process to enhance system usability for many different users.
 
 ## Other Information
 
