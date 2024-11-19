@@ -12,7 +12,7 @@ NOTE: We are told to have module, C&C, and allocation views. [Software Architect
 
 ### C&C Views
 [Component View](./Component-View)<br>
-[Triage Sequence View](./Triage-Sequence-View)<br>
+[State Diagram](./Triage-Sequence-View)<br>
 ...
 
 ### Allocation Views
