@@ -32,12 +32,10 @@ NOTE: This is a template from [Software Architecture Documentation Template](htt
 
 The following variability points highlight where the system can be parameterized and reconfigured to ensure the architecture remains adaptable to evolving demands while ensuring availability, security, modifiability, and usability.
 
-- Points where system can be parameterized or reconfigured. Examples:
-  - Number of instances in a pool
-  - Support for plug-ins or add-ons
-  - Support for different versions of OS, database server or runtime environment
-- Maybe the view is a reference architecture
-  - Provide guidelines to instantiate it
+- The system can be scaled from a single database to a distributed storage system to accommodate system growth.
+- Data retention policies can be configured to allow for data to be stored for any period of time as pertaining to organizational policies.
+- Data will be encrypted in transit for security and protection of sensitive information.
+- The system can be configured to capture various log levels for monitoring to enhance availability, security and usability. 
 
 ## Other Information
 
