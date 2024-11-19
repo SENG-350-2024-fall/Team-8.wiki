@@ -3,7 +3,7 @@ NOTE: This is a template from [Software Architecture Documentation Template](htt
 
 ---
 
-# Module View 1
+# C&C View 1
 
 ## Primary Presentation
 
