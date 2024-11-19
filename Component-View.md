@@ -95,10 +95,17 @@ The following variability points highlight where the system can be parameterized
 
 ## Other Information
 
-- Description and rationale for important design decisions (including relevant rejected alternatives)
-- Results of analysis, prototypes and experiments
-- Context diagram
+The following list outlines the description and rationale for important design decisions, including relevant rejected alternatives.
+
+1. **Triage Process**
+- **Decision:** A patient will fill out a triage form and the form will be placed in a queue. Asynchronously, the nurse will review triage forms from the queue. The patient will be notified of the triage results.
+- **Rationale:** With an asynchronous process, the system will have a reduced load to process information, especially during flu season. This will also maximize nurse efficiency by avoiding bottlenecks caused by real-time interactions. Lastly, patients can complete the triage forms at their own convenience, reducing wait times.
+- **Rejected Alternative:** Originally, we discussed that patients and nurses should be on call, synchronously, to virtually perform the triage. However, on further review, it was clear that more server resources would be needed to ensure that the performance of the system would be stable and reliable for all patients during peak hours.
+
+2. **Account Creation**
+- **Decision:** Patients and admins are the only users to create accounts within the system. 
+- **Rationale:** The system is intended to be integral in the triage process for hospitals. Such a system should be setup by admins when onboarding new staff to ensure that everyone has access to the system.
 
 ## Related Views
 
-- Relation (Parent, Refinement, Common elements, etc). Name of view and a link to it.
+NOTE: May need to update this section once the rest of the views are created.
