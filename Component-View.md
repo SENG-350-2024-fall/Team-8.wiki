@@ -7,13 +7,6 @@ NOTE: This is a template from [Software Architecture Documentation Template](htt
 
 ## Primary Presentation
 
-- Is usually graphical
-- Should include a key that explains the notation
-- Shows elements and relations among them
-- Shows the information you want to convey about the view first
-- Should identify elements that are external to scope of the view
-- If external entities are not clearly marked in the diagram, consider adding a context diagram
-
 ![ComponentDiagram](https://github.com/user-attachments/assets/4607834b-2d19-4018-89f3-f148abd762f5)
 
 ## Element Catalog
