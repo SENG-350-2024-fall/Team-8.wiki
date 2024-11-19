@@ -29,8 +29,41 @@ The software architecture of Mr. Ed aims to achieve a reliable and highly expand
 ### Driving Requirements
 This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
 
-The functional requirements for each user is encapsulated within the [use case view](https://github.com/SENG-350-2024-fall/Team-8/wiki/UseCaseView).
+The functional requirements for each user is encapsulated within the [use case views](https://github.com/SENG-350-2024-fall/Team-8/wiki/UseCaseView) of each actor. However, for convenience, the functional requirements for the actors are as follows.
 
+__All Users__
+- The user should be able to create an account.
+- The user should be able to contact support.
+- The user should be able to log in to their account.
+- The user should be able to log out of their account after logging in.
+- The user should be able to view their profile.
+- The user should be able to edit information in their profile.
+- The user should be able to delete their account.
+- The user should be able to recieve and view notifications.
+
+__Patient__
+- The patient should be able to request a virtual triage from a hospital.
+- The patient should be able to be able to see the results of their triage.
+- The patient should be able to view the current capacities of EDs.
+- The patient should be able to view their history.
+- The patient should be able to view their appointment schedule.
+
+__Nurse__
+- The nurse should be able to resolve patient triage requests.
+- The nurse should be able to book appointments.
+- The nurse should be able to send a dispatch request for an ambulance.
+- The nurse should be able to view patient history.
+
+__Doctor__
+- The doctor should be able to view patient triage history.
+- The doctor should be able to view patient appointment history.
+- The doctor should be able to view their appointment schedule.
+- The doctor should be able to view patients' appointment schedules.
+
+__EMT__
+- The EMT should be able to recieve and view dispatch requests.
+- The EMT should be able to view patient history.
+- The EMT should be able to dispatch an ambulance.
 
 ## Solution Background
 The sub-parts of this section provide a description of why the architecture is the way that it is, and a convincing argument that the architecture is the right one to satisfy the behavioral and quality attribute goals levied upon it.
