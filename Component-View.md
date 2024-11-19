@@ -7,7 +7,7 @@ NOTE: This is a template from [Software Architecture Documentation Template](htt
 
 ## Primary Presentation
 
-![ComponentDiagram](https://github.com/user-attachments/assets/4607834b-2d19-4018-89f3-f148abd762f5)
+![ComponentDiagram(2)](https://github.com/user-attachments/assets/c05bd2ec-ebb7-407a-a7af-8020d5f0f1fe)
 
 ## Element Catalog
 
