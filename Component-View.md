@@ -18,11 +18,6 @@ NOTE: This is a template from [Software Architecture Documentation Template](htt
 
 ## Element Catalog
 
-- Explains elements depicted in primary presentation and their properties
-- Is usually a table with element name and textual description
-- May contain interface documentation
-- May contain behavior documentation
-
 #### Homepage Subsystem
 The Homepage subsystem showcases the process of a user logging into the system and the different services that they have access to. Each user role (Patient, Nurse, Doctor, EMT, Admin) will have their own homepage where only select services required for their role will be available to them.
 
@@ -59,6 +54,41 @@ The Dispatch Service subsystem showcases the process of an emergency occurring w
 | Triage Results | A required interface that represents the patient's results of their triage. |
 | Dispatch Request | A component that represents the process of an EMT receiving a dispatch request and then dispatching to the patient's location.  |
 | EMT | A required interface that represents the EMT accessing dispatch requests. |
+
+#### Assessment Service Subsystem
+The Assessment Service subsystem showcases the process of viewing/adding/updating patient assessments into the system. This service allows for users to view assessments, with patients only viewing their own assessments while nurses and doctors can view all patient assessments.
+
+| Element Name | Description |
+|------------|-----------|
+| Triage Results | A required interface that represents the patient's results of their triage. |
+| Patient Assessment | A required interface that represents a patient assessment saved in the system. |
+| Assessment System | A component that represents the process of traversing/viewing the patient assessments in the system.  |
+| Assessment Search | A required interface that represents a user searching for assessments. |
+| Search Engine | A component that represents the system process of searching through patient assessments. |
+| Search Assessments | A required interface that represents the search results of the patient assessments. |
+
+#### Support System Subsystem
+The Support System subsystem showcases the process of creating/viewing tickets of issues that users have. Users (Patient, Nurse, Doctor, EMT) can create tickets while admins can view and complete tickets.
+
+| Element Name | Description |
+|------------|-----------|
+| Create Ticket | A required interface that represents the create ticket form that the user fills out. |
+| Ticket Queue | A component that represents the process of a ticket getting added into the database.  |
+| Ticket | A required interface that represents a ticket being retrieved from the database. |
+| Tickets | A component that represents the process of viewing tickets sent in by users. |
+| Ticket Search | A required interface that represents an admin searching through tickets. |
+| Search Engine | A component that represents the system process of searching through tickets. |
+| Search Tickets | A required interface that represents the search results of the tickets. |
+
+#### Account System Subsystem
+The Account System subsystem showcases the process of creating accounts and getting stored in the system database.
+
+| Element Name | Description |
+|------------|-----------|
+| Manage Account | A required interface that represents the system requesting accounts stored in the database. |
+| Accounts | A component that represents the process of retrieving/adding accounts in the system database.  |
+| Account | A required interface that represents a user account. |
+| Create Account | A component that represents the process of creating a user account. |
 
 
 ## Variability Guide
