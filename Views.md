@@ -6,8 +6,8 @@ NOTE: We are told to have module, C&C, and allocation views. [Software Architect
 # Views
 
 ### Module Views
-[Module View 1 (Update Name Later)](./Module-View-1) ← click this one to see the template to be used for every type of view<br>
-[Module View 2 (Package Diagram)](./Module-View-2)<br>
+[Module View 1 (Class View)](./Module-View-1) ← click this one to see the template to be used for every type of view<br>
+[Module View 2 (Package View)](./Module-View-2)<br>
 ...
 
 ### C&C Views
