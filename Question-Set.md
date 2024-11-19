@@ -26,7 +26,7 @@
 7. Are naming conventions uniform throughout the document?<br>
 8. Are functional and non functional requirements addressed in the documentation?<br>
 9. Are component roles clear and well documented?
-10.</td>
+</td>
     <td class="tg-0lax">Analysist</td>
     <td class="tg-0lax">YES/NO</td>
     <td class="tg-0lax">For the purpose of determining if the progress on the software architecture document is progressing correctly an/or if it needs refinement.</td>
