@@ -7,6 +7,8 @@ NOTE: This is a template from [Software Architecture Documentation Template](htt
 
 ## Primary Presentation
 
+![Class Diagram](https://github.com/user-attachments/assets/c5125a4d-0f2a-4647-8e72-cf0ff5bf89c1)
+
 - Is usually graphical
 - Should include a key that explains the notation
 - Shows elements and relations among them
