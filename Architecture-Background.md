@@ -29,6 +29,7 @@ The software architecture of Mr. Ed aims to achieve a reliable and highly expand
 ### Driving Requirements
 This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
 
+The functional requirements for each user is encapsulated within the [use case view](https://github.com/SENG-350-2024-fall/Team-8/wiki/UseCaseView).
 
 
 ## Solution Background
