@@ -41,18 +41,11 @@ The Data Layer Package is a further abstraction of how the data within the JSON 
 
 ## Variability Guide
 
-- Points where system can be parameterized or reconfigured. Examples:
-  - Number of instances in a pool
-  - Support for plug-ins or add-ons
-  - Support for different versions of OS, database server or runtime environment
-- Maybe the view is a reference architecture
-  - Provide guidelines to instantiate it
+The notification and triage queue objects are not yet finalized, so their representation in this view is subject to change. 
 
 ## Other Information
 
-- Description and rationale for important design decisions (including relevant rejected alternatives)
-- Results of analysis, prototypes and experiments
-- Context diagram
+This view is a high level overview designed to convey the logical separation of the major components of the Mister Ed system on a macro level, so some granularity is lost in things like individual pages, API clients, database objects etc. It can be drilled down further by analyzing some of the other views.
 
 ## Related Views
 
