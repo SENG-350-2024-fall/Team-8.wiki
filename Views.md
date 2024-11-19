@@ -11,7 +11,7 @@ NOTE: We are told to have module, C&C, and allocation views. [Software Architect
 ...
 
 ### C&C Views
-[C&C View 1 (Update Name Later)](./C&C-View-1)<br>
+[C&C View 1 (Update Name Later)](./Component-View)<br>
 [C&C View 2 (Update Name Later)](./C&C-View-2)<br>
 ...
 
