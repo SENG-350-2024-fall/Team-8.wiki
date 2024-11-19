@@ -13,8 +13,15 @@ The Mr. Ed system aims to solve the overcrowding in Emergency Departments (EDs) 
 ### System Overview
 This section describes the general function and purpose for the system or subsystem whose architecture is described in this SAD.
 
+Mr. Ed provides patients and medical staff with a dashboard through which additional services can be accessed depending on the user's role. Some of the services accessible by patients are as follows:
 
+- Triage Registration
+- View Medical History
+- View Notifications
+- View Appointments
+- Request Admin Support
 
+These online services focus on providing a more convenient and accessible option for patients seeking medical assistance while reducing the demand for physical space within EDs. Medical staff are given their own dashboards with the necessary tools to accomodate patients using Mr. Ed's online services.
 
 ### Context and Scope
 This section describes the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors.
