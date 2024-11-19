@@ -8,8 +8,13 @@ NOTE: This template is from [Software Architecture Documentation Template](https
 ## Problem Background
 The sub-parts of this section explain the constraints that provided the significant influence over the architecture.
 
+The Mr. Ed system aims to solve the overcrowding in Emergency Departments (EDs) by providing an online platform for patients and medical staff to perform prelimary medical tasks without the need to physically convene at an ED.
+
 ### System Overview
 This section describes the general function and purpose for the system or subsystem whose architecture is described in this SAD.
+
+
+
 
 ### Context and Scope
 This section describes the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors.
