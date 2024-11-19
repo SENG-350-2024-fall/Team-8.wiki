@@ -14,6 +14,8 @@ NOTE: This is a template from [Software Architecture Documentation Template](htt
 - Should identify elements that are external to scope of the view
 - If external entities are not clearly marked in the diagram, consider adding a context diagram
 
+![StateDiagram(Patient)](https://github.com/user-attachments/assets/e1b04575-32b8-42e9-9d94-c26bff0defe5)
+
 ## Element Catalog
 
 - Explains elements depicted in primary presentation and their properties
