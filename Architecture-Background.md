@@ -6,12 +6,10 @@ NOTE: This template is from [Software Architecture Documentation Template](https
 # Architecture Background
 
 ## Problem Background
-The sub-parts of this section explain the constraints that provided the significant influence over the architecture.
 
 The Mr. Ed system aims to solve the overcrowding in Emergency Departments (EDs) by providing an online platform for patients and medical staff to perform menial medical tasks without the need to physically convene at an ED.
 
 ### System Overview
-This section describes the general function and purpose for the system or subsystem whose architecture is described in this SAD.
 
 Mr. Ed provides patients and medical staff with a dashboard through which additional services can be accessed depending on the user's role. Some of the services accessible by patients are as follows:
 
@@ -26,8 +24,11 @@ These online services focus on providing a more convenient and accessible option
 ### Context and Scope
 This section describes the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors.
 
+The software architecture of Mr. Ed aims to achieve a reliable and highly expandable system to manage interactions between patients and medical staff. New features and functionality are expected to be added in respect to established architecture. The architecture is expected to be referenced when implementing new features. In an agile model, this means the architecture must be continually updated and reviewed before accomodating new features. The architecture relies on the system engineering results to ensure the best architecture for the scope and requirements of the project are used.
+
 ### Driving Requirements
 This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
+
 
 
 ## Solution Background
