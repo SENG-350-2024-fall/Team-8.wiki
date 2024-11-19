@@ -17,15 +17,15 @@
   </tr>
   <tr>
     <td class="tg-0lax">
-1. Is the amount of information in each view point adequate for an architecture geared towards analysts?<br>
-2. Are there any discrepancies between the view point diagrams and their catalogs?<br>
-3. Are all the stakeholders accounted for?<br>
-4. Are stakeholder roles and concerns adequately addressed?<br>
-5. Could any section be simplified?<br>
-6. Does any section lack enough detail?<br>
-7. Are naming conventions uniform throughout the document?<br>
-8. Are functional and non functional requirements addressed in the documentation?<br>
-9. Are component roles clear and well documented?
+1. Is the amount of information in each view point adequate for an architecture geared towards analysts?<br><br>
+2. Are there any discrepancies between the view point diagrams and their catalogs?<br><br>
+3. Are all the stakeholders accounted for?<br><br>
+4. Are stakeholder roles and concerns adequately addressed?<br><br>
+5. Could any section be simplified?<br><br>
+6. Does any section lack enough detail?<br><br>
+7. Are naming conventions uniform throughout the document?<br><br>
+8. Are functional and non functional requirements addressed in the documentation?<br><br>
+9. Are component roles clear and well documented?<br>
 </td>
     <td class="tg-0lax">Analysist</td>
     <td class="tg-0lax">YES/NO</td>
