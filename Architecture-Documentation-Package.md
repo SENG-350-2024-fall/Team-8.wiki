@@ -13,9 +13,9 @@ NOTE: This template is from [Software Architecture Documentation Template](https
 ---
 
 # Mister Ed
-### SENG 350 - Team 8
+### SENG 350
 ### Software Architecture Document (SAD)
-#### *Content Owners:* Jacob Arychuk, Simran Cheema, ... (probably put your name here as you add to it)
+#### *Content Owners:* Team 8
 <br><br>
 ### Sections
 1. [Documentation Roadmap and Overview](./Documentation-Roadmap-and-Overview)
