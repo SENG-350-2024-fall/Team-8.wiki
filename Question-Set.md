@@ -1,38 +1,83 @@
-<table class="tg"><thead>
+<table>
+  <!-- First three rows with all columns merged -->
   <tr>
-    <td class="tg-0lax" colspan="4">1.	Question set name: In class Architecture Review </th>
-  </tr></thead>
-<tbody>
-  <tr>
-    <td class="tg-0lax" colspan="4">2.	Purpose: This Question set is intended to analyze the current progress for Mile Stone 4</td>
+    <td colspan="4">1. Question Set Name: Reviewing Project Development</td>
   </tr>
   <tr>
-    <td class="tg-0lax" colspan="4">3.	Stakeholders and concern: Architecture Analysts</td>
+    <td colspan="4">2. Purpose: Supporting Development</td>
   </tr>
   <tr>
-    <td class="tg-0lax">4   Questions </td>
-    <td class="tg-0lax">4a. Respondents</td>
-    <td class="tg-0lax">4b. Expected answer</td>
-    <td class="tg-0lax">4c. Criticality</td>
+    <td colspan="4">3. Stakeholders and Concerns: Analysts, Developers, Managers</td>
+  </tr>
+  
+  <!-- Fourth row with four columns -->
+  <tr>
+    <td>4. Questions</td>
+    <td>4a. Respondents</td>
+    <td>4b. Expected Answers</td>
+    <td>4c. Criticality </td>
+  </tr>
+  
+  <!-- Next rows without entering the fourth column -->
+  <tr>
+    <td>
+1. Are design decisions represented in a clear and unambiguous manner with rationale?
+
+2. Are there any stakeholder viewpoints that are missing?
+
+3. Does the architecture comply with industry-specific ethical regulations, including principles such as fairness, autonomy, confidentiality, privacy, informed consent, and non-maleficence?</td>
+    <td>All Stakeholders</td>
+    <td>Yes/no, but elaborate as necessary.</td>
+    <td rowspan="4">Questions that intend to reveal any incompleteness or misunderstanding in the AD are the most critical.</td>
   </tr>
   <tr>
-    <td class="tg-0lax">
-1. Is the amount of information in each view point adequate for an architecture geared towards analysts?<br><br>
-2. Are there any discrepancies between the view point diagrams and their catalogs?<br><br>
-3. Are all the stakeholders accounted for?<br><br>
-4. Are stakeholder roles and concerns adequately addressed?<br><br>
-5. Could any section be simplified?<br><br>
-6. Does any section lack enough detail?<br><br>
-7. Are naming conventions uniform throughout the document?<br><br>
-8. Are functional and non functional requirements addressed in the documentation?<br><br>
-9. Are component roles clear and well documented?<br>
+    <td>
+1. Does the AD identify key decisions and design rationale?
+
+2. Are naming conventions consistent throughout the document?
+
+3. Are the views consistent with each other?
+
+4. Does the AD articulate “open decisions” deferred to implementation?
 </td>
-    <td class="tg-0lax">Analysist</td>
-    <td class="tg-0lax">YES/NO</td>
-    <td class="tg-0lax">For the purpose of determining if the progress on the software architecture document is progressing correctly an/or if it needs refinement.</td>
+    <td>Analysts</td>
+    <td>Yes/No</td>
   </tr>
   <tr>
-    <td class="tg-0lax" colspan="4">5.	Advice</td>
+    <td>
+1. Can you identify applicable architectural constraints, rules, principles, styles, patterns, etc. on units or their aggregation?
+
+2. Can you navigate from an implementation unit to its associated requirements (formal, derived, quality, performance and design constraints)?
+
+3. Can you determine what is likely to change and how it impacts your design?
+
+4. Can you tell how solid each decision is?
+
+</td>
+    <td>Developers</td>
+    <td>Yes/no, but elaborate as necessary.</td>
   </tr>
-</tbody>
+  <tr>
+    <td>
+1. Can you Identify the full set of implementation units (elements to be implemented)?
+
+
+2. Can you determine development dependencies between implementation units?
+  
+3.  Does the AD overconstrain the stakeholders(e.g developers)?
+
+4.  Can you determine which units require development resources?
+</td>
+    <td>Project Manager</td>
+    <td>YES/NO and provide explanation as to how effectively the documentation allows for stakeholders to implement the architecture.</td>
+  </tr>
+  <tr>
+    <td colspan="4">
+5. Advice
+
+The review should be opened with the questions for all stakeholders, before separating and asking the stakeholder specific questions to the relevant stakeholders.
+
+</td>
+  </tr>
 </table>
+
