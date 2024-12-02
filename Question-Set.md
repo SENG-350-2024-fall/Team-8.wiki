@@ -123,7 +123,7 @@ The review should be opened with the questions for all stakeholders, before sepa
 
 2. Can you navigate from an implementation unit to its associated requirements (formal, derived, quality, performance and design constraints)?
 
-   No. Define better data travel in the component view.
+   No. For the Component View, define better data travel between components.
 
 3. Can you determine what is likely to change and how it impacts your design?
 
@@ -153,3 +153,70 @@ The review should be opened with the questions for all stakeholders, before sepa
 
 
 # Review 2
+### All Stakeholders
+
+1. Are design decisions represented in a clear and unambiguous manner with rationale?
+
+   Yes.
+
+2. Are there any stakeholder viewpoints that are missing?
+
+   No, all viewpoints are there.
+
+3. Does the architecture comply with industry-specific ethical regulations, including principles such as fairness, autonomy, confidentiality, privacy, informed consent, and non-maleficence?
+
+   Yes.
+
+### Analysts
+
+1. Does the AD identify key decisions and design rationale?
+
+   Yes.
+
+2. Are naming conventions consistent throughout the document?
+
+   Yes.
+
+3. Are the views consistent with each other?
+
+   Yes.
+
+4. Does the AD articulate “open decisions” deferred to implementation?
+
+   Yes.
+
+### Developers
+
+1. Can you identify applicable architectural constraints, rules, principles, styles, patterns, etc. on units or their aggregation?
+
+   Yes.
+
+2. Can you navigate from an implementation unit to its associated requirements (formal, derived, quality, performance and design constraints)?
+
+   No.
+
+3. Can you determine what is likely to change and how it impacts your design?
+
+   Yes. 
+
+4. Can you tell how solid each decision is?
+
+   Yes.
+
+### Project Manager
+
+1. Can you Identify the full set of implementation units (elements to be implemented)?
+
+   Yes.
+
+2. Can you determine development dependencies between implementation units?
+
+   Yes.  
+
+3. Does the AD overconstrain the stakeholders(e.g developers)?
+
+   No.
+
+4. Can you determine which units require development resources?
+
+   Yes.
