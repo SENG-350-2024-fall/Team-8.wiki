@@ -1,8 +1,3 @@
----
-NOTE: This template is from [Software Architecture Documentation Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Architecture+Background) and is used in [The Java Pet Store](https://wiki.sei.cmu.edu/confluence/display/SAD/PetStore+ArchitectureBackground). Alternatively, it looks like we could replace this "Architecture Background" page of the document with two individual pages called "System Overview" and "Mapping Requirements to Architecture" as done in [Adventure Builder](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280205).
-
----
-
 # Architecture Background
 
 ## Problem Background
