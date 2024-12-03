@@ -1,21 +1,12 @@
----
-NOTE: We are told to have module, C&C, and allocation views. [Software Architecture Documentation Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Views) shows the sections and content that should be included in each view. [The Java Pet Store](https://wiki.sei.cmu.edu/confluence/display/SAD/The+Java+Pet+Store+SAD) shows examples of module views. [Adventure Builder](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=146280205) shows examples of module, C&C, and allocation views.
-
----
-
 # Views
 
 ### Module Views
 [Module View 1 (Class View)](./Module-View-1) ← click this one to see the template to be used for every type of view<br>
-[Module View 2 (Package View)](./Module-View-2)<br>
-...
+[Package View](./Module-View-2)<br>
 
 ### C&C Views
 [Component View](./Component-View)<br>
 [DFD View](./DFD-View)<br>
-...
 
 ### Allocation Views
-[Deployment View](./Deployment-View) **(DONE by Jacob)**<br>
-[Allocation View 2 (Update Name Later)](./Allocation-View-2)<br>
-...
+[Deployment View](./Deployment-View)
