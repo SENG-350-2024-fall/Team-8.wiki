@@ -1,7 +1,7 @@
 # Views
 
 ### Module Views
-[Package View](./Module-View-2)<br>
+[Package View](./Package-View)<br>
 
 ### C&C Views
 [Component View](./Component-View)<br>
