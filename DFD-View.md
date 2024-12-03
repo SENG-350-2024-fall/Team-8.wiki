@@ -1,8 +1,3 @@
----
-NOTE: This is a template from [Software Architecture Documentation Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Views) for the content that should be included in every type of view (not just for module views).
-
----
-
 # DFD Level 0 View
 
 ## Primary Presentation
