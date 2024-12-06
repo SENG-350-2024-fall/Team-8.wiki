@@ -4,6 +4,6 @@
 
 **Simran Cheema:** Completed the Component View and the DFD View in the SAD as well as completed the Analysis for the SAD Review. Finished the Support Ticket Admin Page, Appointment View Page, and created user specific homepages for each user type. I also reviewed/approved pull requests.
 
-**Reid Williamson:** 
+**Reid Williamson:** Completed the Architecture Background in the SAD. Created the Perform Triage page, Book Appointment element, and the initial API for the triage queue. Reviewed/approved pull requests as needed.
 
 **Matt Halkovic:** 
