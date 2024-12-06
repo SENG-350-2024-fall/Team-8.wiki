@@ -1,11 +1,4 @@
 ---
-NOTE: This template is from [Software Architecture Documentation Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Documentation+Roadmap+and+Overview) and is used in [The Java Pet Store](https://wiki.sei.cmu.edu/confluence/display/SAD/PetStore+DocumentRoadmap). Alternatively, we could follow what [Adventure Builder](https://wiki.sei.cmu.edu/confluence/display/SAD/AdventureBuilder+Documentation+Roadmap) does and use the following sections instead:
-- Scope and summary
-- How the documentation is organized
-- View overview
-- How stakeholders can use the documentation
-
----
 
 # Documentation Roadmap and Overview
 Sub-parts of this section provide information that will help readers or users of the Software Architecture Document (SAD) quickly find information that will enable them to do their jobs. Readers of the SAD seeking an overview should begin here, as should readers interested in finding particular information to answer a specific question.
@@ -22,7 +15,6 @@ The system architecture comprises of the structure of the software, the software
 
 
 ## How the SAD Is Organized
-This section provides a narrative description of the seven major sections of the SAD and the overall contents of each. Readers seeking specific information can use this section to help them locate it more quickly.
 
 This SAD is organized into the following seven sections:
 - This Documentation Roadmap and Overview provides information about this document and its intended audience. It provides the roadmap and document overview. Every reader who wishes to find information relevant to the software architecture described in this document should begin by reading this section, which describes how the document is organized, and where information may be found.
