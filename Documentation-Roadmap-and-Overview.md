@@ -15,7 +15,7 @@ Sub-parts of this section provide information that will help readers or users of
 ## Purpose and Scope of the SAD
 This document describes the architecture of the Mr.Ed application developed by Team 8 for the SENG 350 project at UVIC. Mr.Ed is a javascript application containing 71 source files set up using React. A thorough description of Mr.Ed can be found [here](https://github.com/SENG-350-2024-fall/Team-8/wiki)
 
-This documents structure follows the [Software Architecture Documentation Template] (https://wiki.sei.cmu.edu/confluence/display/SAD/Documentation+Roadmap+and+Overview) and the [Java Pet store document example](https://wiki.sei.cmu.edu/confluence/display/SAD/PetStore+DocumentRoadmapoutlined) provided by the instructor.
+This documents structure follows the [Software Architecture Documentation Template(https://wiki.sei.cmu.edu/confluence/display/SAD/Documentation+Roadmap+and+Overview) and the [Java Pet store document example](https://wiki.sei.cmu.edu/confluence/display/SAD/PetStore+DocumentRoadmapoutlined) provided by the instructor.
 
 The architecture outlined in this document is based on our implementation of Mr.Ed and the instructions provided in the grading scheme an requirements for milestones for the SENG 350 project.
 The system architecture comprises of the structure of the software, the softwares elements and the relationship between these components.
