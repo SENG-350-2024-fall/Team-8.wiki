@@ -1,15 +1,6 @@
----
-NOTE: This is from [Software Architecture Documentation Template
-](https://wiki.sei.cmu.edu/confluence/display/SAD/Referenced+Materials).
-
----
-
 # Referenced Materials
-
-This section provides citations for each reference document.
-All references should be anchored so they can be be linked or transcluded from other pages.
 
 | Short Name | Reference |
 |------------|-----------|
-| Just a name goes here. | One or more references (just hyperlinked names and a date). |
-| Just a name goes here. | One or more references (just hyperlinked names and a date). |
+| SAD Template | Todd Waits, et al., [Software Architecture Documentation (SAD)](https://wiki.sei.cmu.edu/confluence/display/SAD/Main+Page). [Software Engineering Institute](http://www.sei.cmu.edu/), [Carnegie Mellon University](http://www.cmu.edu/), 2023. |
+| SAD Review Guide | Robert Nord, Paul C. Clements, David Emery, Rich Hilliard, [A Structured Approach for Reviewing Architecture Documentation](https://insights.sei.cmu.edu/library/a-structured-approach-for-reviewing-architecture-documentation/). [Software Engineering Institute](http://www.sei.cmu.edu/), [Carnegie Mellon University](http://www.cmu.edu/), 2009. |
