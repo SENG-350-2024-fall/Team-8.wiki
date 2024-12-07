@@ -9,3 +9,15 @@
 
 ### Allocation Views
 [Deployment View](./Deployment-View)
+
+##View documentation structure
+1. Primary Presentation
+ graphical representation of the view showing elements and how they relate to each other.
+2. Element Catalog
+A table containing the elements present in the primary presentation as well as an explanation of those elements
+3. Variability Guide
+Points where system can be parameterized or reconfigured for adaptability.
+4. Other Information
+Important information regarding design decisions and implementations
+5. Parent View
+Whether the view is the refinement of another view.
