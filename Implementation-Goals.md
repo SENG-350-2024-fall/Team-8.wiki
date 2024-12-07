@@ -12,7 +12,7 @@ For this milestone, our general objective was to flesh out and complete the main
 - Appointment Booking
 - EMT Dispatch
 
-The overall goal was to be able to be able to run through the average experience for each user (a happy-path test, essentially) without encountering any problems (major bugs, missing features, etc.). The specific, programming tasks created for this milestone can be found in our [issues section](https://github.com/SENG-350-2024-fall/Team-8/issues?q=is%3Aissue+label%3A%22Milestone+3%22+).
+The overall goal was to be able to be able to run through the average experience for each user (a happy-path test, essentially) without encountering any problems (major bugs, missing features, etc.). The specific, programming tasks created for this milestone can be found in our [issues section](https://github.com/SENG-350-2024-fall/Team-8/issues?q=is%3Aissue+label%3A%22Milestone+4%22+).
 
 In previous milestones (milestone 3), we had the goal of implementing all of the desgin patterns (singleton, state machine, factory method, decorator, chain of responsibility) as well as basic backend tools such as databases, queues, and a logging framework to allow our system to store important data. We achieved the goal of implementing all of these systems. However, they were not complete by any means. We had discussed having hospital-specific triage queues, but the time constraints and the cross-class work that would need to be done to implement this required us to reduce our scope from "fully working" to "functional, but expandable" when it came to the triage process. So, most of the location-specific functionality was moved to milestone 4 instead.
 
