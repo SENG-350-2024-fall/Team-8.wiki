@@ -32,3 +32,17 @@ The DFD Level 0 View provides a functional flow of data within the system, which
 | Back End    | Schedule, System Logs, Capacity, User management |
 | Notifications   | Dispatch, Notifications                   |
 | Queue          | Capacity                        |
+
+## Mapping Between component View and Deployment View
+
+The Component View outlines the building blocks of the system, while the Deployment View shows where and how these components are deployed. The relationship between the two views ensures that the logical structure of the system aligns with its physical implementation
+
+| component View   | Deployment view                    |
+|----------------|-------------------------------------|
+| User           | User device                         |
+| Triage service | Triage system                       |
+| Authentication | Auth service                        |
+| Dispatch service| Notification system                |
+| Appointment service | booking system                 |
+| User GUI       | Web Application                     |
+| Support System | Support System                      |
