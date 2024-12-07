@@ -1,4 +1,4 @@
-**Victor Mendes:** Edited SAD references, overview and glossary, reviewed pull requests and developed SAD analysis questionnaire.
+**Victor Mendes:** Edited SAD references, overview, glossary and view mapping. reviewed pull requests and developed SAD analysis questionnaire.
 
 **Jacob Arychuk:** Set up the Wiki with new pages and links for Milestone 4 (included building the SAD template). Finished the patient view of the triage pages. Fixed a bug with the error logs and fixed bug in the appointment view. Created the deployment view in the SAD. Expanded the queue system for hospital-specific queues, customized triage page based on user role, clearing local storage after logout and protected pages.
 
