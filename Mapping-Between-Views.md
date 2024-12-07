@@ -10,7 +10,7 @@ Package View provides a high-level logical organization of the system, dividing 
 
 | Package View   | Component View                      |
 |----------------|-------------------------------------|
-| pages          | User GUI                           |
+| Pages          | User GUI                           |
 | States         | User Session                       |
 | JSON Server    | Appointment Service, Account System|
 | Notification   | Dispatch Service                   |
@@ -27,8 +27,8 @@ The DFD Level 0 View provides a functional flow of data within the system, which
 
 | Package View   | DFD view                    |
 |----------------|-------------------------------------|
-| pages          | Triage, support ticket|
+| Pages          | Triage, support ticket|
 | States         | User Session                       |
-| back End    | Schedule, System Logs, Capacity, User management |
+| Back End    | Schedule, System Logs, Capacity, User management |
 | Notifications   | Dispatch, Notifications                   |
 | Queue          | Capacity                        |
