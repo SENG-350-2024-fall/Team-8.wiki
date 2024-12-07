@@ -14,10 +14,14 @@ For this milestone, our general objective was to flesh out and complete the main
 
 The overall goal was to be able to be able to run through the average experience for each user (a happy-path test, essentially) without encountering any problems (major bugs, missing features, etc.). The specific, programming tasks created for this milestone can be found in our [issues section](https://github.com/SENG-350-2024-fall/Team-8/issues?q=is%3Aissue+label%3A%22Milestone+4%22+).
 
-In previous milestones (milestone 3), we had the goal of implementing all of the desgin patterns (singleton, state machine, factory method, decorator, chain of responsibility) as well as basic backend tools such as databases, queues, and a logging framework to allow our system to store important data. We achieved the goal of implementing all of these systems. However, they were not complete by any means. We had discussed having hospital-specific triage queues, but the time constraints and the cross-class work that would need to be done to implement this required us to reduce our scope from "fully working" to "functional, but expandable" when it came to the triage process. So, most of the location-specific functionality was moved to milestone 4 instead.
+In milestone 3, we created a [list of programming tasks](https://github.com/SENG-350-2024-fall/Team-8/wiki/Programming-tasks) for each of the miletones. All of the programming tasks for milestone 3 were completed within that milestone; nothing had to be shifted into milestone 4. As a matter of fact, some of the tasks for milestone 4, such as the triage queue, were completed in milestone 3 instead.
 
+However, there were some tasks made for milestone 4 that ended up being dropped due to time constraints:
+- Decorator pattern for triage results
+- Different notification classes
 
+These fall under the "design patterns we wanted to implement, but didn't need to" section. In future milestones, these design patters could be safely implemented into our system, but for milestone 4 they weren't necessary. Thus, they were never implemented.
 
-In this milestone, we had to change the structure of the nurse and doctor classes to include their hopital. In addition, we needed to implement location-specific functionality to the triage queue. This was the majority of the work done to the framework laid out in milestone 3 to implement a location-specific triage.
+By reducing our scope in this way, we were able to create a system that is closer to a working prototype than an incomplete dev environment. We were able to implement a working triage system, support tickets, appointment booking, and EMT dispatch. Other than a basic-looking UI, there is no stand-out problems that indicate that our application is a work-in-progress from a user perspective. Some immediate considerations for the next milestone would be implementing the dropped tasks from milestone 4 to ensure our system is scaleable. In the far future, 
 
 
