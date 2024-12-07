@@ -10,7 +10,7 @@
 ### Allocation Views
 [Deployment View](./Deployment-View)
 
-### View Documentation Structure
+# View Documentation Structure
 #### Primary Presentation
 graphical representation of the view showing elements and how they relate to each other.
 #### Element Catalog
