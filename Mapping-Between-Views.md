@@ -35,7 +35,7 @@ The DFD Level 0 View provides a functional flow of data within the system, which
 
 ## Mapping Between component View and Deployment View
 
-The Component View outlines the building blocks of the system, while the Deployment View shows where and how these components are deployed. The relationship between the two views ensures that the logical structure of the system aligns with its physical implementation
+The Component View outlines the building blocks of the system, while the Deployment View shows where and how these components are deployed. The relationship between the two views ensures that the structure of the system is in line with its implementation.
 
 | component View   | Deployment view                    |
 |----------------|-------------------------------------|
