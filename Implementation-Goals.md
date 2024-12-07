@@ -7,7 +7,7 @@
 
 ## Implementation Goals for Milestone 4
 For this milestone, our general objective was to flesh out and complete the main functionalities of the Mister Ed. system:
-- Requesting and Performing Triages
+- Triages
 - User Support Tickets
 - Appointment Booking
 - EMT Dispatch
