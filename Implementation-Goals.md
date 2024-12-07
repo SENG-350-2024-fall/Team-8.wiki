@@ -24,6 +24,8 @@ However, there were some tasks made for milestone 4 that ended up being dropped 
 
 These fall under the "design patterns we wanted to implement, but didn't need to" section. In future milestones, these design patters could be safely implemented into our system, but for milestone 4 they weren't necessary. Thus, they were never implemented.
 
+## Comments on Milestone 4 implementation
+
 By reducing our scope in this way, we were able to create a system that is closer to a working prototype than an incomplete dev environment. We were able to implement a working triage system, support tickets, appointment booking, and EMT dispatch. Other than a basic-looking UI, there is no stand-out problems that indicate that our application is a work-in-progress from a user perspective. Some immediate considerations for the next milestone would be implementing the dropped tasks from milestone 4 to ensure our system is scaleable. In the far future, 
 
 
