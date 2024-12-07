@@ -5,7 +5,7 @@ For this milestone, our general objective was to flesh out and complete the main
 - Appointment Booking
 - EMT Dispatch
 
-The overall goal was to be able to be able to run through the average experience for each user (a happy-path test, essentially) without encountering any problems (major bugs, missing features, etc.). The specific, programming tasks created for this milestone can be found in our [issues section](https://github.com/SENG-350-2024-fall/Team-8/issues?q=is%3Aissue+label%3A%22Milestone+4%22+).
+The overall goal was to be able to be able to run through the average experience for each user (a happy-path test, essentially) without encountering any problems (major bugs, missing features, etc.). The specific, programming tasks created for this milestone can be found in our [issues section](https://github.com/SENG-350-2024-fall/Team-8/issues?q=is%3Aissue+label%3A%22Milestone+4%22).
 
 ## Previous Milstones
 
