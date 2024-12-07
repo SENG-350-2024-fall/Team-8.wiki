@@ -1,6 +1,10 @@
 # Sequence Diagrams
 Feel free to right click the diagrams and open the image in a new tab for better visibility!
 
+## Patient Booking Triage
+
+![](https://www.plantuml.com/plantuml/png/ZPBFRl8m3C3lUGgB-_S2FNnYmD1ssXyOTzEwA29DkZZPjBTVcc2rT6ZQ0UJ8F-TdErroG1zYPnJMmNbuO_AgHnzqhNkq0HPxh_54p-ct06JO3z4rSK2Z6mpQsGUqZI6VmSFbSCrkCE0HcTP6amqPtApAuPRs9LAyU7EerD0W_FjV-gZWgISBA-VEK0eWjvUJ0pNG5MmqzmQ_1Dawt_suQAkD0HU3GA_q7ed3U9NCKy5btf514oG6pIMl041gacSKZTk2NQnhOcwZKHaN5yXAAjYHRMOjGN0WQynbGayj0i1TVRRkqr1pwX8oyvIb5ilq-XNMPt2jY3DLAdCu4PNSRnPvXBMphVPTcTora-5JUEmqSqeeCapJNJxQZxzkyzvxvs-PvVddBAiqjbgcl-7x_mO0)
+
 ## Nurse Triage
 
 This sequence diagram shows the triage process, starting with the patient creating a triage request and ending with an appropriate action from the nurse. The nurse and patient were both primary actors in this use case, hence the use of multiple actors. The patient begins with creating a triage request. The nurse then gets their request from a queue and begins to evaluate based on the patient's decription of symptoms. The nurse adds their own notes to the request before choosing another course of action. If the symptoms are serious, the nurse can send an emergency response team to the patient. If the symptoms are less serious, but still require attention, the nurse can book an ER appointment for the patient. If the symptoms are minor, the nurse can finish conclude the appointment, where their notes will be sent to the patient as a recommendation of further actions (e.g. see a pharmacist).
