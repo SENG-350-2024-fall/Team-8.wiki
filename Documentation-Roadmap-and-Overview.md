@@ -19,10 +19,10 @@ The system architecture comprises of the structure of the software, the software
 
 - The Documentation Roadmap contains an overview of the entire document and a roadmap to other sections of the document.
 - [Architecture Background](./Architecture-Background) Describes the software architecture. Explains the the background and rationale of the architecture as well as the major architectural approaches of the software. provides information about the software architecture. It describes the background and rationale for the software architecture. It explains the constraints and influences that led to the current architecture, and it describes the major architectural approaches that have been utilized in the architecture.
-[Views](./Views) The views depict different systems structures.
-[Mapping Between Views](./Mapping-Between-Views) demonstrates how different views map to each other.
-[Referenced Materials](./Referenced-Materials) List of outside documents referenced by the SAD
-[Glossary and Acronyms](./Glossary-and-Acronyms) index of definitions of technical terms and architectural elements
+- [Views](./Views) The views depict different systems structures.
+- [Mapping Between Views](./Mapping-Between-Views) demonstrates how different views map to each other.
+- [Referenced Materials](./Referenced-Materials) List of outside documents referenced by the SAD
+- [Glossary and Acronyms](./Glossary-and-Acronyms) index of definitions of technical terms and architectural elements
 
 
 ## How a View Is Documented (not used in [The Java Pet Store](https://wiki.sei.cmu.edu/confluence/display/SAD/PetStore+DocumentRoadmap))
