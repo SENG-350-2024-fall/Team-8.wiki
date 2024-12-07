@@ -6,7 +6,7 @@ Sub-parts of this section provide information that will help readers or users of
 - How a view is documented explains how architectural views are documented in this SAD.
 
 ## Purpose and Scope of the SAD
-This document describes the architecture of the Mister Ed application developed by Team 8 for the SENG 350 project at UVIC. Mister Ed is a javascript application containing 71 source files set up using React. A thorough description of Mister Ed can be found in the [Wiki](https://github.com/SENG-350-2024-fall/Team-8/wiki)
+This document describes the architecture of the Mister Ed hospital triage application developed by Team 8 for the SENG 350 project at UVIC. Mister Ed is a javascript application containing 71 source files set up using React. A thorough description of Mister Ed can be found in the [Wiki](https://github.com/SENG-350-2024-fall/Team-8/wiki)
 
 This documents structure follows the [Software Architecture Documentation Template](https://wiki.sei.cmu.edu/confluence/display/SAD/Documentation+Roadmap+and+Overview) and the [Java Pet store document example](https://wiki.sei.cmu.edu/confluence/display/SAD/PetStore+DocumentRoadmapoutlined) provided by the instructor.
 
